@@ -59,7 +59,13 @@ function throwHint(i18n, x, y, s = 1) {
 
 const FIRS = [[20, 300, 96], [52, 300, 64], [334, 296, 104], [300, 300, 70]];
 function firSvg(x, base, h) {
-  let out = '';
+  // Trunk first, so the lowest branches overlap its top. It reaches down to the hill
+  // (the ground curve M-200 330 Q180 296 560 330), so the tree stands on the snow.
+  const tw = h * 0.09;
+  const t = (x + 200) / 760;
+  const ground = 330 - 68 * t * (1 - t);
+  const top = base - h * 0.06;
+  let out = `<rect x="${x - tw / 2}" y="${top}" width="${tw}" height="${ground - top}" fill="var(--scene-fir-trunk)"/>`;
   for (let i = 0; i < 3; i += 1) {
     const top = base - h + i * h * 0.26;
     const bot = base - h * 0.62 + i * h * 0.3;
