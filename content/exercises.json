@@ -1,142 +1,68 @@
 {
   "exercises": [
     {
-      "id": "cat-cow",
+      "id": "o1",
       "name": {
-        "de": "Katze-Kuh",
-        "en": "Cat-cow"
+        "de": "Knie-Kreisen im Stand",
+        "en": "Standing knee circles"
       },
       "description": {
-        "de": "Im Vierfüßlerstand den Rücken im Atemrhythmus abwechselnd rund machen und sinken lassen.",
-        "en": "On all fours, round then arch your back slowly with each breath."
+        "de": "Auf einem Bein stehen, das andere Knie hochziehen, zur Seite und zurück kreisen. Dann andersherum. Bein wechseln. Bei Bedarf an der Wand festhalten.",
+        "en": "Stand on one leg, lift the other knee high, circle it out to the side and back. Then circle the other way. Switch legs. Hold a wall if needed."
       },
       "images": [
         {
-          "src": "img/exercises/cat-cow-1.svg",
+          "src": "img/exercises/o1-1.svg",
           "alt": {
-            "de": "Schritt 1: im Vierfüßlerstand einatmen, Bauch sinken lassen, Blick nach vorn oben",
-            "en": "Step 1: on all fours, breathe in, let the belly sink, look up"
+            "de": "Schritt 1: auf einem Bein stehen, das andere Knie vorn hochziehen",
+            "en": "Step 1: stand on one leg, lift the other knee high in front"
           }
         },
         {
-          "src": "img/exercises/cat-cow-2.svg",
+          "src": "img/exercises/o1-2.svg",
           "alt": {
-            "de": "Schritt 2: ausatmen, Rücken rund machen, Kinn zur Brust",
-            "en": "Step 2: breathe out, round the back up, chin to chest"
+            "de": "Schritt 2: das Knie zur Seite öffnen",
+            "en": "Step 2: open the knee out to the side"
+          }
+        },
+        {
+          "src": "img/exercises/o1-3.svg",
+          "alt": {
+            "de": "Schritt 3: Bein absetzen, dann andersherum kreisen und Bein wechseln",
+            "en": "Step 3: lower the leg, then circle the other way and switch legs"
           }
         }
       ]
     },
     {
-      "id": "child",
+      "id": "o2",
       "name": {
-        "de": "Kindhaltung",
-        "en": "Child’s pose"
+        "de": "Seitliches Gewichtverlagern im breiten Stand",
+        "en": "Wide squat side shift"
       },
       "description": {
-        "de": "Knie weit, Gesäß Richtung Fersen, Arme lang nach vorn. Ruhig atmen.",
-        "en": "Knees wide, sit back towards your heels, arms long in front. Breathe slowly."
+        "de": "Breiter Stand, tief in die Hocke gehen. Das Gewicht zu einer Seite verlagern, sodass sich dieses Knie beugt und das andere Bein streckt. Langsam zur anderen Seite schaukeln.",
+        "en": "Wide stance, sink into a low squat. Shift your weight to one side so that knee bends and the other leg goes straight. Rock slowly to the other side."
       },
       "images": [
         {
-          "src": "img/exercises/child-1.svg",
+          "src": "img/exercises/o2-1.svg",
           "alt": {
-            "de": "Schritt 1: knien, Knie weit, Gesäß auf die Fersen",
-            "en": "Step 1: kneel, knees wide, sit back on your heels"
+            "de": "Schritt 1: breiter Stand, tief gehen und das Gewicht zu einer Seite verlagern, dieses Knie gebeugt, das andere Bein gestreckt",
+            "en": "Step 1: wide stance, sink low and shift your weight to one side, that knee bent, the other leg straight"
           }
         },
         {
-          "src": "img/exercises/child-2.svg",
+          "src": "img/exercises/o2-2.svg",
           "alt": {
-            "de": "Schritt 2: nach vorn ablegen, Arme lang, Stirn ablegen, ruhig atmen",
-            "en": "Step 2: fold forward, arms long, forehead down, breathe slowly"
+            "de": "Schritt 2: langsam zur anderen Seite schaukeln",
+            "en": "Step 2: rock slowly over to the other side"
           }
         }
       ]
     },
     {
-      "id": "hipflexor",
-      "name": {
-        "de": "Hüftbeuger-Dehnung",
-        "en": "Hip flexor stretch"
-      },
-      "description": {
-        "de": "Im Halbkniestand die Hüfte sanft nach vorn schieben. Nach der Hälfte Seite wechseln.",
-        "en": "Half-kneeling, gently push your hips forward. Switch sides halfway."
-      },
-      "images": [
-        {
-          "src": "img/exercises/hipflexor-1.svg",
-          "alt": {
-            "de": "Schritt 1: Halbkniestand, vorderes Knie über dem Knöchel, hinteres Knie am Boden",
-            "en": "Step 1: half-kneel, front knee over the ankle, back knee down"
-          }
-        },
-        {
-          "src": "img/exercises/hipflexor-2.svg",
-          "alt": {
-            "de": "Schritt 2: Hüfte sanft nach vorn schieben, hinterer Arm nach oben, nach der Hälfte wechseln",
-            "en": "Step 2: gently push the hips forward, back arm up, switch sides halfway"
-          }
-        }
-      ]
-    },
-    {
-      "id": "hamstring",
-      "name": {
-        "de": "Beinrückseite dehnen",
-        "en": "Hamstring stretch"
-      },
-      "description": {
-        "de": "Im Sitzen ein Bein lang, aus der Hüfte nach vorn neigen, bis du eine Dehnung spürst.",
-        "en": "Sit with one leg long and hinge forward from the hips until you feel a stretch."
-      },
-      "images": [
-        {
-          "src": "img/exercises/hamstring-1.svg",
-          "alt": {
-            "de": "Schritt 1: aufrecht sitzen, ein Bein lang, der andere Fuß angestellt",
-            "en": "Step 1: sit tall, one leg long, the other foot in"
-          }
-        },
-        {
-          "src": "img/exercises/hamstring-2.svg",
-          "alt": {
-            "de": "Schritt 2: aus der Hüfte nach vorn neigen, bis du eine Dehnung spürst, atmen",
-            "en": "Step 2: hinge forward from the hips until you feel a stretch, breathe"
-          }
-        }
-      ]
-    },
-    {
-      "id": "figure4",
-      "name": {
-        "de": "Vierer-Dehnung",
-        "en": "Figure-four stretch"
-      },
-      "description": {
-        "de": "In Rückenlage einen Knöchel aufs andere Knie legen und das Bein sanft heranziehen.",
-        "en": "Lying on your back, cross one ankle over the other knee and gently pull the leg in."
-      },
-      "images": [
-        {
-          "src": "img/exercises/figure4-1.svg",
-          "alt": {
-            "de": "Schritt 1: auf den Rücken legen, Knie gebeugt, Füße am Boden",
-            "en": "Step 1: lie on your back, knees bent, feet on the floor"
-          }
-        },
-        {
-          "src": "img/exercises/figure4-2.svg",
-          "alt": {
-            "de": "Schritt 2: einen Knöchel aufs andere Knie legen, Beine sanft heranziehen, dann wechseln",
-            "en": "Step 2: cross one ankle over the other knee and gently draw the legs in, then switch"
-          }
-        }
-      ]
-    },
-    {
-      "id": "squat",
+      "id": "m1",
       "name": {
         "de": "Kniebeuge",
         "en": "Squat"
@@ -147,14 +73,14 @@
       },
       "images": [
         {
-          "src": "img/exercises/squat-1.svg",
+          "src": "img/exercises/m1-1.svg",
           "alt": {
             "de": "Schritt 1: aufrecht stehen, Füße hüftbreit",
             "en": "Step 1: stand tall, feet hip-width apart"
           }
         },
         {
-          "src": "img/exercises/squat-2.svg",
+          "src": "img/exercises/m1-2.svg",
           "alt": {
             "de": "Schritt 2: Gesäß nach hinten unten, Brust aufrecht, dann wieder hochdrücken",
             "en": "Step 2: sit back and down, chest up, then push back up"
@@ -163,7 +89,7 @@
       ]
     },
     {
-      "id": "lunge",
+      "id": "m2",
       "name": {
         "de": "Ausfallschritt rückwärts",
         "en": "Reverse lunge"
@@ -174,14 +100,14 @@
       },
       "images": [
         {
-          "src": "img/exercises/lunge-1.svg",
+          "src": "img/exercises/m2-1.svg",
           "alt": {
             "de": "Schritt 1: aufrecht stehen, Hände an der Hüfte",
             "en": "Step 1: stand tall, hands on hips"
           }
         },
         {
-          "src": "img/exercises/lunge-2.svg",
+          "src": "img/exercises/m2-2.svg",
           "alt": {
             "de": "Schritt 2: einen Schritt zurück, hinteres Knie Richtung Boden, vorderes Knie über dem Knöchel",
             "en": "Step 2: step back and lower the back knee towards the floor, front knee over the ankle"
@@ -190,34 +116,88 @@
       ]
     },
     {
-      "id": "pushup",
+      "id": "m4",
       "name": {
-        "de": "Liegestütz (gern auf Knien)",
-        "en": "Push-up (knees are fine)"
+        "de": "Brücke",
+        "en": "Glute bridge"
       },
       "description": {
-        "de": "Hände unter den Schultern, Brust absenken und wieder hochdrücken.",
-        "en": "Hands under shoulders, lower your chest and push back up."
+        "de": "Rückenlage, Füße flach aufstellen, Hüfte heben, langsam senken.",
+        "en": "Lie on your back, feet flat, lift your hips, lower slowly."
       },
       "images": [
         {
-          "src": "img/exercises/pushup-1.svg",
+          "src": "img/exercises/m4-1.svg",
           "alt": {
-            "de": "Schritt 1: Hände unter den Schultern, Knie am Boden (oder auf den Zehen)",
-            "en": "Step 1: hands under the shoulders, knees down (or on toes)"
+            "de": "Schritt 1: Rückenlage, Knie gebeugt, Füße flach, Arme neben dem Körper",
+            "en": "Step 1: lie on your back, knees bent, feet flat, arms by your sides"
           }
         },
         {
-          "src": "img/exercises/pushup-2.svg",
+          "src": "img/exercises/m4-2.svg",
           "alt": {
-            "de": "Schritt 2: Brust Richtung Boden senken, dann wieder hochdrücken",
-            "en": "Step 2: lower the chest towards the floor, then push back up"
+            "de": "Schritt 2: Hüfte heben, bis Schultern, Hüfte und Knie eine Linie bilden, dann langsam senken",
+            "en": "Step 2: lift your hips until shoulders, hips and knees form a line, then lower slowly"
           }
         }
       ]
     },
     {
-      "id": "plank",
+      "id": "m5",
+      "name": {
+        "de": "Wadenheben",
+        "en": "Calf raises"
+      },
+      "description": {
+        "de": "Auf die Zehenspitzen hochdrücken, als würdest du dich am Weihnachtsmann vorbeischleichen, langsam senken.",
+        "en": "Rise onto your toes as if sneaking past Santa, lower slowly."
+      },
+      "images": [
+        {
+          "src": "img/exercises/m5-1.svg",
+          "alt": {
+            "de": "Schritt 1: aufrecht stehen, Füße hüftbreit",
+            "en": "Step 1: stand tall, feet hip-width apart"
+          }
+        },
+        {
+          "src": "img/exercises/m5-2.svg",
+          "alt": {
+            "de": "Schritt 2: auf die Zehenspitzen hochdrücken, dann langsam senken",
+            "en": "Step 2: rise onto your toes, then lower slowly"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "name": {
+        "de": "Esel-Tritte",
+        "en": "Donkey kicks"
+      },
+      "description": {
+        "de": "Im Vierfüßlerstand ein gebeugtes Bein Richtung Decke drücken. Bein wechseln.",
+        "en": "On all fours, kick one bent leg up towards the ceiling. Switch."
+      },
+      "images": [
+        {
+          "src": "img/exercises/m7-1.svg",
+          "alt": {
+            "de": "Schritt 1: Vierfüßlerstand, Hände unter den Schultern, Knie unter der Hüfte",
+            "en": "Step 1: on all fours, hands under the shoulders, knees under the hips"
+          }
+        },
+        {
+          "src": "img/exercises/m7-2.svg",
+          "alt": {
+            "de": "Schritt 2: ein gebeugtes Bein Richtung Decke drücken, dann wechseln",
+            "en": "Step 2: kick one bent leg up towards the ceiling, then switch"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m8",
       "name": {
         "de": "Unterarmstütz",
         "en": "Forearm plank"
@@ -228,14 +208,14 @@
       },
       "images": [
         {
-          "src": "img/exercises/plank-1.svg",
+          "src": "img/exercises/m8-1.svg",
           "alt": {
             "de": "Schritt 1: Unterarme unter den Schultern, Knie am Boden",
             "en": "Step 1: forearms under the shoulders, knees on the floor"
           }
         },
         {
-          "src": "img/exercises/plank-2.svg",
+          "src": "img/exercises/m8-2.svg",
           "alt": {
             "de": "Schritt 2: Knie anheben, Körper in einer Linie von Kopf bis Fersen, weiteratmen",
             "en": "Step 2: lift the knees, body in one line from head to heels, keep breathing"
@@ -244,28 +224,501 @@
       ]
     },
     {
-      "id": "march",
+      "id": "m9",
       "name": {
-        "de": "Marschieren mit hohen Knien",
-        "en": "High-knee march"
+        "de": "Toter Käfer",
+        "en": "Dead bug"
       },
       "description": {
-        "de": "Auf der Stelle marschieren, Knie hoch. Ohne Springen.",
-        "en": "March on the spot, lifting your knees high. No jumping."
+        "de": "Rückenlage, Arme und Knie nach oben, gegenüberliegenden Arm und Bein absenken, wechseln.",
+        "en": "On your back, arms and knees up, lower opposite arm and leg, swap."
       },
       "images": [
         {
-          "src": "img/exercises/march-1.svg",
+          "src": "img/exercises/m9-1.svg",
           "alt": {
-            "de": "Schritt 1: ein Knie hoch, Gegenarm nach vorn",
-            "en": "Step 1: lift one knee high, opposite arm forward"
+            "de": "Schritt 1: Rückenlage, Arme nach oben, Knie im rechten Winkel über der Hüfte",
+            "en": "Step 1: on your back, arms up, knees bent at a right angle above your hips"
           }
         },
         {
-          "src": "img/exercises/march-2.svg",
+          "src": "img/exercises/m9-2.svg",
           "alt": {
-            "de": "Schritt 2: Seite wechseln, auf der Stelle marschieren, ohne zu springen",
-            "en": "Step 2: switch sides, march on the spot without jumping"
+            "de": "Schritt 2: einen Arm nach hinten und das gegenüberliegende Bein lang ausstrecken, dann wechseln",
+            "en": "Step 2: lower one arm back and stretch the opposite leg out, then swap"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m11",
+      "name": {
+        "de": "Bird Dog",
+        "en": "Bird dog"
+      },
+      "description": {
+        "de": "Im Vierfüßlerstand einen Arm nach vorn und das gegenüberliegende Bein nach hinten strecken. Wechseln.",
+        "en": "On all fours, reach one arm forward and the opposite leg back. Swap."
+      },
+      "images": [
+        {
+          "src": "img/exercises/m11-1.svg",
+          "alt": {
+            "de": "Schritt 1: Vierfüßlerstand, Rücken gerade",
+            "en": "Step 1: on all fours, back flat"
+          }
+        },
+        {
+          "src": "img/exercises/m11-2.svg",
+          "alt": {
+            "de": "Schritt 2: einen Arm nach vorn und das gegenüberliegende Bein nach hinten strecken, dann wechseln",
+            "en": "Step 2: reach one arm forward and the opposite leg back, then swap"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m12",
+      "name": {
+        "de": "Superman",
+        "en": "Superman"
+      },
+      "description": {
+        "de": "Bauchlage, Arme und Beine leicht vom Boden heben, senken.",
+        "en": "On your belly, lift arms and legs a little off the floor, lower."
+      },
+      "images": [
+        {
+          "src": "img/exercises/m12-1.svg",
+          "alt": {
+            "de": "Schritt 1: Bauchlage, Arme lang nach vorn",
+            "en": "Step 1: lie on your belly, arms long in front"
+          }
+        },
+        {
+          "src": "img/exercises/m12-2.svg",
+          "alt": {
+            "de": "Schritt 2: Arme und Beine leicht vom Boden heben, dann senken",
+            "en": "Step 2: lift arms and legs a little off the floor, then lower"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m14",
+      "name": {
+        "de": "Liegestütz (gern auf Knien)",
+        "en": "Push-up (knees are fine)"
+      },
+      "description": {
+        "de": "Hände unter den Schultern, Brust absenken und wieder hochdrücken.",
+        "en": "Hands under shoulders, lower your chest and push back up."
+      },
+      "images": [
+        {
+          "src": "img/exercises/m14-1.svg",
+          "alt": {
+            "de": "Schritt 1: Hände unter den Schultern, Knie am Boden (oder auf den Zehen)",
+            "en": "Step 1: hands under the shoulders, knees down (or on toes)"
+          }
+        },
+        {
+          "src": "img/exercises/m14-2.svg",
+          "alt": {
+            "de": "Schritt 2: Brust Richtung Boden senken, dann wieder hochdrücken",
+            "en": "Step 2: lower the chest towards the floor, then push back up"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m17",
+      "name": {
+        "de": "Russischer Twist",
+        "en": "Russian twist"
+      },
+      "description": {
+        "de": "Sitzen, Knie gebeugt, Füße am Boden, leicht zurücklehnen. Hände von Seite zu Seite drehen, als würdest du den Schlitten lenken.",
+        "en": "Sit, knees bent, feet on the floor, lean back a little. Turn your hands from side to side as if steering the sleigh."
+      },
+      "images": [
+        {
+          "src": "img/exercises/m17-1.svg",
+          "alt": {
+            "de": "Schritt 1: sitzen, Knie gebeugt, Füße am Boden, leicht zurücklehnen, Hände zusammen",
+            "en": "Step 1: sit, knees bent, feet on the floor, lean back a little, hands together"
+          }
+        },
+        {
+          "src": "img/exercises/m17-2.svg",
+          "alt": {
+            "de": "Schritt 2: Oberkörper und Hände zu einer Seite drehen",
+            "en": "Step 2: turn your upper body and hands to one side"
+          }
+        },
+        {
+          "src": "img/exercises/m17-3.svg",
+          "alt": {
+            "de": "Schritt 3: Oberkörper und Hände zur anderen Seite drehen, als würdest du den Schlitten lenken",
+            "en": "Step 3: turn your upper body and hands to the other side, as if steering the sleigh"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r1",
+      "name": {
+        "de": "Seitliche Nackendehnung",
+        "en": "Neck side stretch"
+      },
+      "description": {
+        "de": "Ein Ohr Richtung Schulter neigen, als würdest du auf Schlittenglocken lauschen. Seite wechseln.",
+        "en": "Tilt one ear towards your shoulder as if listening for sleigh bells. Switch."
+      },
+      "images": [
+        {
+          "src": "img/exercises/r1-1.svg",
+          "alt": {
+            "de": "Schritt 1: ein Ohr Richtung Schulter neigen und atmen",
+            "en": "Step 1: tilt one ear towards your shoulder and breathe"
+          }
+        },
+        {
+          "src": "img/exercises/r1-2.svg",
+          "alt": {
+            "de": "Schritt 2: zur anderen Seite wechseln",
+            "en": "Step 2: switch to the other side"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "name": {
+        "de": "Schulterkreisen",
+        "en": "Shoulder rolls"
+      },
+      "description": {
+        "de": "Schultern in großen, langsamen Kreisen hoch, nach hinten und nach unten rollen.",
+        "en": "Roll your shoulders up, back and down in big slow circles."
+      },
+      "images": [
+        {
+          "src": "img/exercises/r2-1.svg",
+          "alt": {
+            "de": "Schritt 1: Schultern locker und tief",
+            "en": "Step 1: shoulders relaxed and low"
+          }
+        },
+        {
+          "src": "img/exercises/r2-2.svg",
+          "alt": {
+            "de": "Schritt 2: Schultern Richtung Ohren hochziehen",
+            "en": "Step 2: pull your shoulders up towards your ears"
+          }
+        },
+        {
+          "src": "img/exercises/r2-3.svg",
+          "alt": {
+            "de": "Schritt 3: nach hinten und unten rollen, in einem großen, langsamen Kreis",
+            "en": "Step 3: roll them back and down in a big, slow circle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "name": {
+        "de": "Brustöffner",
+        "en": "Chest opener"
+      },
+      "description": {
+        "de": "Hände hinter dem Rücken verschränken, Brust heben und Schulterblätter zusammenziehen.",
+        "en": "Clasp your hands behind your back, lift your chest and squeeze your shoulder blades."
+      },
+      "images": [
+        {
+          "src": "img/exercises/r3-1.svg",
+          "alt": {
+            "de": "Schritt 1: aufrecht stehen, Arme locker",
+            "en": "Step 1: stand tall, arms relaxed"
+          }
+        },
+        {
+          "src": "img/exercises/r3-2.svg",
+          "alt": {
+            "de": "Schritt 2: Hände hinter dem Rücken verschränken, Brust heben und atmen",
+            "en": "Step 2: clasp your hands behind your back, lift your chest and breathe"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r4",
+      "name": {
+        "de": "Seitbeuge im Stand",
+        "en": "Standing side bend"
+      },
+      "description": {
+        "de": "Einen Arm über den Kopf, sanft zur anderen Seite neigen wie ein Baum im Wind. Seite wechseln.",
+        "en": "One arm overhead, lean gently to the other side like a tree in the wind. Switch."
+      },
+      "images": [
+        {
+          "src": "img/exercises/r4-1.svg",
+          "alt": {
+            "de": "Schritt 1: einen Arm über den Kopf, sanft zur Seite neigen",
+            "en": "Step 1: one arm overhead, lean gently to the side"
+          }
+        },
+        {
+          "src": "img/exercises/r4-2.svg",
+          "alt": {
+            "de": "Schritt 2: Arm wechseln und zur anderen Seite neigen",
+            "en": "Step 2: switch arms and lean to the other side"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r8",
+      "name": {
+        "de": "Hüftbeuger-Dehnung",
+        "en": "Hip flexor stretch"
+      },
+      "description": {
+        "de": "Im Halbkniestand die Hüfte sanft nach vorn schieben. Nach der Hälfte Seite wechseln.",
+        "en": "Half-kneeling, gently push your hips forward. Switch sides halfway."
+      },
+      "images": [
+        {
+          "src": "img/exercises/r8-1.svg",
+          "alt": {
+            "de": "Schritt 1: Halbkniestand, vorderes Knie über dem Knöchel, hinteres Knie am Boden",
+            "en": "Step 1: half-kneel, front knee over the ankle, back knee down"
+          }
+        },
+        {
+          "src": "img/exercises/r8-2.svg",
+          "alt": {
+            "de": "Schritt 2: Hüfte sanft nach vorn schieben, hinterer Arm nach oben, nach der Hälfte wechseln",
+            "en": "Step 2: gently push the hips forward, back arm up, switch sides halfway"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r9",
+      "name": {
+        "de": "Herabschauender Hund",
+        "en": "Downward dog"
+      },
+      "description": {
+        "de": "Hände und Füße am Boden, Hüfte hoch, der Körper bildet ein umgedrehtes V.",
+        "en": "Hands and feet on the floor, hips high, body in an upside-down V."
+      },
+      "images": [
+        {
+          "src": "img/exercises/r9-1.svg",
+          "alt": {
+            "de": "Schritt 1: im Vierfüßlerstand beginnen",
+            "en": "Step 1: start on all fours"
+          }
+        },
+        {
+          "src": "img/exercises/r9-2.svg",
+          "alt": {
+            "de": "Schritt 2: Hüfte hoch, der Körper bildet ein umgedrehtes V, atmen",
+            "en": "Step 2: lift your hips high, body in an upside-down V, breathe"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r10",
+      "name": {
+        "de": "Katze-Kuh",
+        "en": "Cat-cow"
+      },
+      "description": {
+        "de": "Im Vierfüßlerstand den Rücken im Atemrhythmus abwechselnd rund machen und sinken lassen.",
+        "en": "On all fours, round then arch your back slowly with each breath."
+      },
+      "images": [
+        {
+          "src": "img/exercises/r10-1.svg",
+          "alt": {
+            "de": "Schritt 1: im Vierfüßlerstand einatmen, Bauch sinken lassen, Blick nach vorn oben",
+            "en": "Step 1: on all fours, breathe in, let the belly sink, look up"
+          }
+        },
+        {
+          "src": "img/exercises/r10-2.svg",
+          "alt": {
+            "de": "Schritt 2: ausatmen, Rücken rund machen, Kinn zur Brust",
+            "en": "Step 2: breathe out, round the back up, chin to chest"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r12",
+      "name": {
+        "de": "Kindhaltung",
+        "en": "Child’s pose"
+      },
+      "description": {
+        "de": "Knie weit, Gesäß Richtung Fersen, Arme lang nach vorn. Ruhig atmen.",
+        "en": "Knees wide, sit back towards your heels, arms long in front. Breathe slowly."
+      },
+      "images": [
+        {
+          "src": "img/exercises/r12-1.svg",
+          "alt": {
+            "de": "Schritt 1: knien, Knie weit, Gesäß auf die Fersen",
+            "en": "Step 1: kneel, knees wide, sit back on your heels"
+          }
+        },
+        {
+          "src": "img/exercises/r12-2.svg",
+          "alt": {
+            "de": "Schritt 2: nach vorn ablegen, Arme lang, Stirn ablegen, ruhig atmen",
+            "en": "Step 2: fold forward, arms long, forehead down, breathe slowly"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r13",
+      "name": {
+        "de": "Sphinx",
+        "en": "Sphinx"
+      },
+      "description": {
+        "de": "Bauchlage, auf die Unterarme stützen, Brust öffnen.",
+        "en": "On your belly, prop yourself up on your forearms, chest open."
+      },
+      "images": [
+        {
+          "src": "img/exercises/r13-1.svg",
+          "alt": {
+            "de": "Schritt 1: Bauchlage, Stirn ablegen",
+            "en": "Step 1: lie on your belly, forehead down"
+          }
+        },
+        {
+          "src": "img/exercises/r13-2.svg",
+          "alt": {
+            "de": "Schritt 2: auf die Unterarme stützen, Brust öffnen, atmen",
+            "en": "Step 2: prop yourself up on your forearms, chest open, breathe"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r14",
+      "name": {
+        "de": "Beinrückseite dehnen",
+        "en": "Hamstring stretch"
+      },
+      "description": {
+        "de": "Im Sitzen ein Bein lang, aus der Hüfte nach vorn neigen, bis du eine Dehnung spürst.",
+        "en": "Sit with one leg long and hinge forward from the hips until you feel a stretch."
+      },
+      "images": [
+        {
+          "src": "img/exercises/r14-1.svg",
+          "alt": {
+            "de": "Schritt 1: aufrecht sitzen, ein Bein lang, der andere Fuß angestellt",
+            "en": "Step 1: sit tall, one leg long, the other foot in"
+          }
+        },
+        {
+          "src": "img/exercises/r14-2.svg",
+          "alt": {
+            "de": "Schritt 2: aus der Hüfte nach vorn neigen, bis du eine Dehnung spürst, atmen",
+            "en": "Step 2: hinge forward from the hips until you feel a stretch, breathe"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r15",
+      "name": {
+        "de": "Schmetterlingssitz",
+        "en": "Butterfly"
+      },
+      "description": {
+        "de": "Sitzen, Fußsohlen aneinander, Knie sanft sinken lassen.",
+        "en": "Sit with the soles of your feet together, let your knees sink gently."
+      },
+      "images": [
+        {
+          "src": "img/exercises/r15-1.svg",
+          "alt": {
+            "de": "Schritt 1: sitzen, Fußsohlen aneinander, Knie sinken lassen",
+            "en": "Step 1: sit with the soles of your feet together, let your knees sink"
+          }
+        },
+        {
+          "src": "img/exercises/r15-2.svg",
+          "alt": {
+            "de": "Schritt 2: sanft aus der Hüfte nach vorn neigen, atmen",
+            "en": "Step 2: lean forward gently from the hips, breathe"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r16",
+      "name": {
+        "de": "Vierer-Dehnung",
+        "en": "Figure-four stretch"
+      },
+      "description": {
+        "de": "In Rückenlage einen Knöchel aufs andere Knie legen und das Bein sanft heranziehen.",
+        "en": "Lying on your back, cross one ankle over the other knee and gently pull the leg in."
+      },
+      "images": [
+        {
+          "src": "img/exercises/r16-1.svg",
+          "alt": {
+            "de": "Schritt 1: auf den Rücken legen, Knie gebeugt, Füße am Boden",
+            "en": "Step 1: lie on your back, knees bent, feet on the floor"
+          }
+        },
+        {
+          "src": "img/exercises/r16-2.svg",
+          "alt": {
+            "de": "Schritt 2: einen Knöchel aufs andere Knie legen, Beine sanft heranziehen, dann wechseln",
+            "en": "Step 2: cross one ankle over the other knee and gently draw the legs in, then switch"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r20",
+      "name": {
+        "de": "Box-Atmung",
+        "en": "Box breathing"
+      },
+      "description": {
+        "de": "4 Sekunden einatmen, 4 halten, 4 ausatmen, 4 halten, als würdest du die vier Seiten eines Geschenks nachfahren.",
+        "en": "Breathe in 4, hold 4, out 4, hold 4, like tracing the four sides of a present."
+      },
+      "images": [
+        {
+          "src": "img/exercises/r20-1.svg",
+          "alt": {
+            "de": "Schritt 1: aufrecht sitzen, 4 Sekunden einatmen, 4 halten",
+            "en": "Step 1: sit tall, breathe in for 4, hold for 4"
+          }
+        },
+        {
+          "src": "img/exercises/r20-2.svg",
+          "alt": {
+            "de": "Schritt 2: 4 Sekunden ausatmen, 4 halten",
+            "en": "Step 2: breathe out for 4, hold for 4"
           }
         }
       ]
