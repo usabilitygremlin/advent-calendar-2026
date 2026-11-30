@@ -35,9 +35,11 @@ test('day 1 resolves from JSON in both modes and languages', () => {
   const rec = c.routine(1, 'recovery', 'de');
   assert.equal(rec.name, 'Sanfter Start');
   assert.equal(rec.exercises[0].name, 'Seitliche Nackendehnung');
-  assert.equal(c.routine(17, 'moderate', 'en'), null);
+  assert.equal(c.routine(24, 'moderate', 'en'), null); // day 24 has no regular modes
   assert.equal(c.day24('en').cards.length, 5);
   assert.equal(c.day24('de').cards[0].name, 'Den Schlitten beladen');
+  assert.equal(c.day24('en').cards[0].images.length, 2);
+  assert.match(c.day24('de').cards[0].images[0].alt, /^Schritt 1/);
 });
 
 test('a broken exercise reference is an error', () => {
@@ -69,6 +71,17 @@ test('images: 2–4 per exercise, in img/exercises/, and the files must exist', 
     ['exercises.json exercise "o1" image 1: file not found: img/exercises/nope.svg']);
 });
 
+test('day-24 cards: images are optional, 2–4, in img/santa/', () => {
+  assert.deepEqual(errorsOf((d) => { delete d.routines.days[24].day24.cards[0].images; }), []);
+  assert.deepEqual(errorsOf((d) => { d.routines.days[24].day24.cards[0].images.length = 1; }),
+    ['routines.json day 24 day24 card 1: needs 2–4 images']);
+  assert.deepEqual(errorsOf((d) => { d.routines.days[24].day24.cards[0].images[0].src = 'img/exercises/m1-1.svg'; }),
+    ['routines.json day 24 day24 card 1 image 1: src must be img/santa/<name>.svg']);
+  assert.deepEqual(validateContent(real(), { imageExists: (src) => !src.startsWith('img/santa/santa-m8') }).errors,
+    ['routines.json day 24 day24 card 3 image 1: file not found: img/santa/santa-m8-1.svg',
+      'routines.json day 24 day24 card 3 image 2: file not found: img/santa/santa-m8-2.svg']);
+});
+
 test('typos are caught: unknown fields, modes, days and duplicate ids', () => {
   assert.deepEqual(errorsOf((d) => { d.routines.days[1].moderat = d.routines.days[1].moderate; }), ['routines.json day 1.moderat: unknown field']);
   assert.deepEqual(errorsOf((d) => { d.routines.days['25'] = {}; }), ['routines.json day "25": days must be "1"–"24"']);
@@ -95,7 +108,8 @@ test('createContent fails fast on invalid content', () => {
 test('the script passes on the repo and exits non-zero with a clear message on broken content', () => {
   const script = fileURLToPath(new URL('../scripts/validate-content.mjs', import.meta.url));
   const ok = execFileSync(process.execPath, [script], { encoding: 'utf8' });
-  assert.match(ok, /✔ Content is valid\.\n {2}Days without content yet: 17–23/);
+  assert.match(ok, /✔ Content is valid\./);
+  assert.doesNotMatch(ok, /Days without content/); // all 24 days are authored
 
   const dir = mkdtempSync(join(tmpdir(), 'fn-content-'));
   try {

@@ -3,7 +3,8 @@
 // exercises.json  { "exercises": [ { id, name {de,en}, description {de,en}, images: [ { src, alt {de,en} } ] (2–4) } ] }
 // routines.json   { "days": {
 //                     "1"…"23": { "moderate": Routine, "recovery": Routine },   Routine = { name {de,en}, exercises: [ { id, amount {de,en} } ] }
-//                     "24":     { "day24": { name {de,en}, cards: [ { name, story, move, easier, harder } ] } }   (each {de,en})
+//                     "24":     { "day24": { name {de,en}, cards: [ { name, story, move, easier, harder, images? } ] } }
+//                               (texts each {de,en}; optional images as for exercises, but in img/santa/)
 //                 } }
 // Days without content are allowed until launch (reported as missing); anything else that's wrong is an error.
 
@@ -32,6 +33,18 @@ export function validateContent({ exercises, routines }, { imageExists } = {}) {
   function onlyKeys(where, obj, allowed) {
     for (const key of Object.keys(obj)) if (!allowed.includes(key)) err(`${where}.${key}`, 'unknown field');
   }
+  // 2–4 images [ { src, alt {de,en} } ], src matching `pattern` (described as `shape`).
+  function images(where, list, pattern, shape) {
+    if (!Array.isArray(list) || list.length < 2 || list.length > 4) { err(where, 'needs 2–4 images'); return; }
+    list.forEach((img, k) => {
+      const w = `${where} image ${k + 1}`;
+      if (!isObject(img)) { err(w, 'must be an object'); return; }
+      onlyKeys(w, img, ['src', 'alt']);
+      if (typeof img.src !== 'string' || !pattern.test(img.src)) err(w, `src must be ${shape}`);
+      else if (imageExists && !imageExists(img.src)) err(w, `file not found: ${img.src}`);
+      text(`${w} alt`, img.alt);
+    });
+  }
 
   // Exercises
   const ids = new Set();
@@ -47,18 +60,7 @@ export function validateContent({ exercises, routines }, { imageExists } = {}) {
       else ids.add(ex.id);
       text(`${where} name`, ex.name);
       text(`${where} description`, ex.description);
-      if (!Array.isArray(ex.images) || ex.images.length < 2 || ex.images.length > 4) {
-        err(where, 'needs 2–4 images');
-        return;
-      }
-      ex.images.forEach((img, k) => {
-        const w = `${where} image ${k + 1}`;
-        if (!isObject(img)) { err(w, 'must be an object'); return; }
-        onlyKeys(w, img, ['src', 'alt']);
-        if (typeof img.src !== 'string' || !/^img\/exercises\/[a-z0-9-]+\.svg$/.test(img.src)) err(w, 'src must be img/exercises/<name>.svg');
-        else if (imageExists && !imageExists(img.src)) err(w, `file not found: ${img.src}`);
-        text(`${w} alt`, img.alt);
-      });
+      images(where, ex.images, /^img\/exercises\/[a-z0-9-]+\.svg$/, 'img/exercises/<name>.svg');
     });
   }
 
@@ -88,8 +90,9 @@ export function validateContent({ exercises, routines }, { imageExists } = {}) {
       r.cards.forEach((card, k) => {
         const w = `${where} day24 card ${k + 1}`;
         if (!isObject(card)) { err(w, 'must be an object'); return; }
-        onlyKeys(w, card, DAY24_CARD_FIELDS);
+        onlyKeys(w, card, [...DAY24_CARD_FIELDS, 'images']);
         for (const f of DAY24_CARD_FIELDS) text(`${w} ${f}`, card[f]);
+        if (card.images !== undefined) images(w, card.images, /^img\/santa\/[a-z0-9-]+\.svg$/, 'img/santa/<name>.svg');
       });
       continue;
     }
@@ -158,7 +161,10 @@ export function createContent(data) {
       if (!r) return null;
       return {
         name: r.name[lang],
-        cards: r.cards.map((c) => Object.fromEntries(DAY24_CARD_FIELDS.map((f) => [f, c[f][lang]]))),
+        cards: r.cards.map((c) => ({
+          ...Object.fromEntries(DAY24_CARD_FIELDS.map((f) => [f, c[f][lang]])),
+          images: (c.images || []).map((img) => ({ src: img.src, alt: img.alt[lang] })),
+        })),
       };
     },
   };

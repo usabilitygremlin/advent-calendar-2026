@@ -1688,6 +1688,755 @@
         ]
       }
     },
+    "17": {
+      "moderate": {
+        "name": {
+          "de": "Stütz-Kette",
+          "en": "Plank chain"
+        },
+        "exercises": [
+          {
+            "id": "o5",
+            "amount": {
+              "de": "30 s",
+              "en": "30 s"
+            }
+          },
+          {
+            "id": "m8",
+            "amount": {
+              "de": "40 s",
+              "en": "40 s"
+            }
+          },
+          {
+            "id": "m15",
+            "amount": {
+              "de": "12 pro Seite",
+              "en": "12 per side"
+            }
+          },
+          {
+            "id": "m13",
+            "amount": {
+              "de": "40 s, langsam",
+              "en": "40 s, slow"
+            }
+          },
+          {
+            "id": "m17",
+            "amount": {
+              "de": "12 pro Seite",
+              "en": "12 per side"
+            }
+          },
+          {
+            "id": "m19",
+            "amount": {
+              "de": "40 s",
+              "en": "40 s"
+            }
+          },
+          {
+            "id": "m20",
+            "amount": {
+              "de": "15 Wdh.",
+              "en": "15 reps"
+            }
+          }
+        ]
+      },
+      "recovery": {
+        "name": {
+          "de": "Tief durchatmen",
+          "en": "Deep breath"
+        },
+        "exercises": [
+          {
+            "id": "r5",
+            "amount": {
+              "de": "45 s",
+              "en": "45 s"
+            }
+          },
+          {
+            "id": "r6",
+            "amount": {
+              "de": "30 s pro Seite",
+              "en": "30 s per side"
+            }
+          },
+          {
+            "id": "r9",
+            "amount": {
+              "de": "45 s",
+              "en": "45 s"
+            }
+          },
+          {
+            "id": "r17",
+            "amount": {
+              "de": "45 s",
+              "en": "45 s"
+            }
+          },
+          {
+            "id": "r18",
+            "amount": {
+              "de": "45 s pro Seite",
+              "en": "45 s per side"
+            }
+          },
+          {
+            "id": "r20",
+            "amount": {
+              "de": "2 Min.",
+              "en": "2 min"
+            }
+          }
+        ]
+      }
+    },
+    "18": {
+      "moderate": {
+        "name": {
+          "de": "Ganz oben auf der Leiter",
+          "en": "Top of the ladder"
+        },
+        "exercises": [
+          {
+            "id": "o6",
+            "amount": {
+              "de": "8 pro Seite",
+              "en": "8 per side"
+            }
+          },
+          {
+            "id": "m24",
+            "amount": {
+              "de": "10 Wdh.",
+              "en": "10 reps"
+            }
+          },
+          {
+            "id": "m25",
+            "amount": {
+              "de": "8 Wdh.",
+              "en": "8 reps"
+            }
+          },
+          {
+            "id": "m14-slow",
+            "amount": {
+              "de": "5 Wdh.",
+              "en": "5 reps"
+            }
+          },
+          {
+            "id": "m27",
+            "amount": {
+              "de": "40 s",
+              "en": "40 s"
+            }
+          },
+          {
+            "id": "m28",
+            "amount": {
+              "de": "je 10",
+              "en": "10 of each"
+            }
+          },
+          {
+            "id": "m16",
+            "amount": {
+              "de": "6 Wdh.",
+              "en": "6 reps"
+            }
+          }
+        ]
+      },
+      "recovery": {
+        "name": {
+          "de": "Elfen-Nickerchen",
+          "en": "Elf nap"
+        },
+        "exercises": [
+          {
+            "id": "r1",
+            "amount": {
+              "de": "30 s pro Seite",
+              "en": "30 s per side"
+            }
+          },
+          {
+            "id": "r7",
+            "amount": {
+              "de": "30 s pro Seite",
+              "en": "30 s per side"
+            }
+          },
+          {
+            "id": "r10",
+            "amount": {
+              "de": "60 s",
+              "en": "60 s"
+            }
+          },
+          {
+            "id": "r13",
+            "amount": {
+              "de": "45 s",
+              "en": "45 s"
+            }
+          },
+          {
+            "id": "r19",
+            "amount": {
+              "de": "45 s",
+              "en": "45 s"
+            }
+          },
+          {
+            "id": "r20",
+            "amount": {
+              "de": "2 Min.",
+              "en": "2 min"
+            }
+          }
+        ]
+      }
+    },
+    "19": {
+      "moderate": {
+        "name": {
+          "de": "Hin und her",
+          "en": "Side to side"
+        },
+        "exercises": [
+          {
+            "id": "o1",
+            "amount": {
+              "de": "5 je Richtung pro Bein",
+              "en": "5 each way per leg"
+            }
+          },
+          {
+            "id": "m3",
+            "amount": {
+              "de": "10 pro Seite",
+              "en": "10 per side"
+            }
+          },
+          {
+            "id": "m3-pulse",
+            "amount": {
+              "de": "15 s pro Seite",
+              "en": "15 s per side"
+            }
+          },
+          {
+            "id": "m21",
+            "amount": {
+              "de": "10 pro Bein",
+              "en": "10 per leg"
+            }
+          },
+          {
+            "id": "m7",
+            "amount": {
+              "de": "12 pro Bein",
+              "en": "12 per leg"
+            }
+          },
+          {
+            "id": "m23",
+            "amount": {
+              "de": "8 pro Bein",
+              "en": "8 per leg"
+            }
+          },
+          {
+            "id": "m5",
+            "amount": {
+              "de": "20 Wdh.",
+              "en": "20 reps"
+            }
+          }
+        ]
+      },
+      "recovery": {
+        "name": {
+          "de": "Nordische Ruhe",
+          "en": "Northern calm"
+        },
+        "exercises": [
+          {
+            "id": "r2",
+            "amount": {
+              "de": "45 s",
+              "en": "45 s"
+            }
+          },
+          {
+            "id": "r3",
+            "amount": {
+              "de": "30 s",
+              "en": "30 s"
+            }
+          },
+          {
+            "id": "r11",
+            "amount": {
+              "de": "45 s pro Seite",
+              "en": "45 s per side"
+            }
+          },
+          {
+            "id": "r14",
+            "amount": {
+              "de": "45 s pro Seite",
+              "en": "45 s per side"
+            }
+          },
+          {
+            "id": "r15",
+            "amount": {
+              "de": "60 s",
+              "en": "60 s"
+            }
+          },
+          {
+            "id": "r20",
+            "amount": {
+              "de": "2 Min.",
+              "en": "2 min"
+            }
+          }
+        ]
+      }
+    },
+    "20": {
+      "moderate": {
+        "name": {
+          "de": "Alle packen an",
+          "en": "All hands"
+        },
+        "exercises": [
+          {
+            "id": "o2",
+            "amount": {
+              "de": "8 pro Seite",
+              "en": "8 per side"
+            }
+          },
+          {
+            "id": "m1",
+            "amount": {
+              "de": "15 Wdh.",
+              "en": "15 reps"
+            }
+          },
+          {
+            "id": "m23",
+            "amount": {
+              "de": "8 pro Bein",
+              "en": "8 per leg"
+            }
+          },
+          {
+            "id": "m8",
+            "amount": {
+              "de": "40 s",
+              "en": "40 s"
+            }
+          },
+          {
+            "id": "m20",
+            "amount": {
+              "de": "15 Wdh.",
+              "en": "15 reps"
+            }
+          },
+          {
+            "id": "m14",
+            "amount": {
+              "de": "10 Wdh.",
+              "en": "10 reps"
+            }
+          },
+          {
+            "id": "m16",
+            "amount": {
+              "de": "6 Wdh.",
+              "en": "6 reps"
+            }
+          }
+        ]
+      },
+      "recovery": {
+        "name": {
+          "de": "Neuschnee",
+          "en": "Fresh snow"
+        },
+        "exercises": [
+          {
+            "id": "r4",
+            "amount": {
+              "de": "30 s pro Seite",
+              "en": "30 s per side"
+            }
+          },
+          {
+            "id": "r5",
+            "amount": {
+              "de": "45 s",
+              "en": "45 s"
+            }
+          },
+          {
+            "id": "r12",
+            "amount": {
+              "de": "90 s",
+              "en": "90 s"
+            }
+          },
+          {
+            "id": "r16",
+            "amount": {
+              "de": "45 s pro Seite",
+              "en": "45 s per side"
+            }
+          },
+          {
+            "id": "r17",
+            "amount": {
+              "de": "45 s",
+              "en": "45 s"
+            }
+          },
+          {
+            "id": "r20",
+            "amount": {
+              "de": "2 Min.",
+              "en": "2 min"
+            }
+          }
+        ]
+      }
+    },
+    "21": {
+      "moderate": {
+        "name": {
+          "de": "Schwere Säcke",
+          "en": "Heavy sacks"
+        },
+        "exercises": [
+          {
+            "id": "o3",
+            "amount": {
+              "de": "10 Wdh.",
+              "en": "10 reps"
+            }
+          },
+          {
+            "id": "m24",
+            "amount": {
+              "de": "10 Wdh.",
+              "en": "10 reps"
+            }
+          },
+          {
+            "id": "m26",
+            "amount": {
+              "de": "12 Wdh.",
+              "en": "12 reps"
+            }
+          },
+          {
+            "id": "m15",
+            "amount": {
+              "de": "12 pro Seite",
+              "en": "12 per side"
+            }
+          },
+          {
+            "id": "m28",
+            "amount": {
+              "de": "je 10",
+              "en": "10 of each"
+            }
+          },
+          {
+            "id": "m27",
+            "amount": {
+              "de": "40 s",
+              "en": "40 s"
+            }
+          }
+        ]
+      },
+      "recovery": {
+        "name": {
+          "de": "Kuschelecke",
+          "en": "Cosy corner"
+        },
+        "exercises": [
+          {
+            "id": "r6",
+            "amount": {
+              "de": "30 s pro Seite",
+              "en": "30 s per side"
+            }
+          },
+          {
+            "id": "r7",
+            "amount": {
+              "de": "30 s pro Seite",
+              "en": "30 s per side"
+            }
+          },
+          {
+            "id": "r8",
+            "amount": {
+              "de": "45 s pro Seite",
+              "en": "45 s per side"
+            }
+          },
+          {
+            "id": "r18",
+            "amount": {
+              "de": "45 s pro Seite",
+              "en": "45 s per side"
+            }
+          },
+          {
+            "id": "r19",
+            "amount": {
+              "de": "45 s",
+              "en": "45 s"
+            }
+          },
+          {
+            "id": "r20",
+            "amount": {
+              "de": "2 Min.",
+              "en": "2 min"
+            }
+          }
+        ]
+      }
+    },
+    "22": {
+      "moderate": {
+        "name": {
+          "de": "Brückenfeuer",
+          "en": "Bridge burner"
+        },
+        "exercises": [
+          {
+            "id": "o4",
+            "amount": {
+              "de": "10 pro Bein",
+              "en": "10 per leg"
+            }
+          },
+          {
+            "id": "m4",
+            "amount": {
+              "de": "15 Wdh.",
+              "en": "15 reps"
+            }
+          },
+          {
+            "id": "m4-pulse",
+            "amount": {
+              "de": "15 s",
+              "en": "15 s"
+            }
+          },
+          {
+            "id": "m1",
+            "amount": {
+              "de": "15 Wdh.",
+              "en": "15 reps"
+            }
+          },
+          {
+            "id": "m2",
+            "amount": {
+              "de": "10 pro Bein",
+              "en": "10 per leg"
+            }
+          },
+          {
+            "id": "m22",
+            "amount": {
+              "de": "12 pro Bein",
+              "en": "12 per leg"
+            }
+          },
+          {
+            "id": "m6",
+            "amount": {
+              "de": "40 s",
+              "en": "40 s"
+            }
+          }
+        ]
+      },
+      "recovery": {
+        "name": {
+          "de": "Wintersonne",
+          "en": "Winter sun"
+        },
+        "exercises": [
+          {
+            "id": "r1",
+            "amount": {
+              "de": "30 s pro Seite",
+              "en": "30 s per side"
+            }
+          },
+          {
+            "id": "r2",
+            "amount": {
+              "de": "45 s",
+              "en": "45 s"
+            }
+          },
+          {
+            "id": "r9",
+            "amount": {
+              "de": "45 s",
+              "en": "45 s"
+            }
+          },
+          {
+            "id": "r13",
+            "amount": {
+              "de": "45 s",
+              "en": "45 s"
+            }
+          },
+          {
+            "id": "r14",
+            "amount": {
+              "de": "45 s pro Seite",
+              "en": "45 s per side"
+            }
+          },
+          {
+            "id": "r20",
+            "amount": {
+              "de": "2 Min.",
+              "en": "2 min"
+            }
+          }
+        ]
+      }
+    },
+    "23": {
+      "moderate": {
+        "name": {
+          "de": "Bereit für die Fahrt",
+          "en": "Ready for the ride"
+        },
+        "exercises": [
+          {
+            "id": "o5",
+            "amount": {
+              "de": "30 s",
+              "en": "30 s"
+            }
+          },
+          {
+            "id": "m8",
+            "amount": {
+              "de": "40 s",
+              "en": "40 s"
+            }
+          },
+          {
+            "id": "m9",
+            "amount": {
+              "de": "10 pro Seite",
+              "en": "10 per side"
+            }
+          },
+          {
+            "id": "m17",
+            "amount": {
+              "de": "12 pro Seite",
+              "en": "12 per side"
+            }
+          },
+          {
+            "id": "m19",
+            "amount": {
+              "de": "40 s",
+              "en": "40 s"
+            }
+          },
+          {
+            "id": "m20",
+            "amount": {
+              "de": "15 Wdh.",
+              "en": "15 reps"
+            }
+          }
+        ]
+      },
+      "recovery": {
+        "name": {
+          "de": "Fast geschafft",
+          "en": "Almost there"
+        },
+        "exercises": [
+          {
+            "id": "r3",
+            "amount": {
+              "de": "30 s",
+              "en": "30 s"
+            }
+          },
+          {
+            "id": "r4",
+            "amount": {
+              "de": "30 s pro Seite",
+              "en": "30 s per side"
+            }
+          },
+          {
+            "id": "r10",
+            "amount": {
+              "de": "60 s",
+              "en": "60 s"
+            }
+          },
+          {
+            "id": "r15",
+            "amount": {
+              "de": "60 s",
+              "en": "60 s"
+            }
+          },
+          {
+            "id": "r16",
+            "amount": {
+              "de": "45 s pro Seite",
+              "en": "45 s per side"
+            }
+          },
+          {
+            "id": "r20",
+            "amount": {
+              "de": "2 Min.",
+              "en": "2 min"
+            }
+          }
+        ]
+      }
+    },
     "24": {
       "day24": {
         "name": {
@@ -1697,113 +2446,207 @@
         "cards": [
           {
             "name": {
-              "en": "Load the sleigh",
-              "de": "Den Schlitten beladen"
+              "de": "Den Schlitten beladen",
+              "en": "Load the sleigh"
             },
             "story": {
-              "en": "The presents are piled up high. Time to lift them onto the sleigh.",
-              "de": "Die Geschenke stapeln sich. Ab damit auf den Schlitten."
+              "de": "Die letzten Geschenke kommen drauf. Heb mit den Beinen.",
+              "en": "The last presents go on. Lift with your legs."
             },
             "move": {
-              "en": "Squats",
-              "de": "Kniebeugen"
+              "de": "Kniebeugen",
+              "en": "Squats"
             },
             "easier": {
-              "en": "Half squats, 2 × 10",
-              "de": "Halbe Kniebeugen, 2 × 10"
+              "de": "Kniebeugen, 2 × 10",
+              "en": "Squats, 2 × 10"
             },
             "harder": {
-              "en": "Slow squats, 3 × 15",
-              "de": "Langsame Kniebeugen, 3 × 15"
-            }
+              "de": "Kniebeugen, 2 × 15, dann 15 s Kniebeugen-Pulse",
+              "en": "Squats, 2 × 15, then a 15 s squat pulse"
+            },
+            "images": [
+              {
+                "src": "img/santa/santa-m1-1.svg",
+                "alt": {
+                  "de": "Schritt 1: aufrecht stehen, Füße hüftbreit",
+                  "en": "Step 1: stand tall, feet hip-width apart"
+                }
+              },
+              {
+                "src": "img/santa/santa-m1-2.svg",
+                "alt": {
+                  "de": "Schritt 2: Gesäß nach hinten unten, Brust aufrecht, dann wieder hochdrücken",
+                  "en": "Step 2: sit back and down, chest up, then push back up"
+                }
+              }
+            ]
           },
           {
             "name": {
-              "en": "Climb onto the roof",
-              "de": "Aufs Dach klettern"
+              "de": "Aufs Dach klettern",
+              "en": "Up onto the roof"
             },
             "story": {
-              "en": "First stop. Up we go.",
-              "de": "Erste Station. Hoch geht’s."
+              "de": "Hoch geht’s, Schritt für Schritt.",
+              "en": "Up we go, one step at a time."
             },
             "move": {
-              "en": "Step-ups or lunges",
-              "de": "Step-ups oder Ausfallschritte"
+              "de": "Ausfallschritte",
+              "en": "Lunges"
             },
             "easier": {
-              "en": "Step-ups on a low step, 2 × 8 per leg",
-              "de": "Step-ups auf eine niedrige Stufe, 2 × 8 pro Bein"
+              "de": "Ausfallschritte rückwärts, 2 × 8 pro Bein",
+              "en": "Reverse lunges, 2 × 8 per leg"
             },
             "harder": {
-              "en": "Reverse lunges, 3 × 10 per leg",
-              "de": "Ausfallschritte rückwärts, 3 × 10 pro Bein"
-            }
+              "de": "Knicks-Ausfallschritte, 3 × 10 pro Bein",
+              "en": "Curtsy lunges, 3 × 10 per leg"
+            },
+            "images": [
+              {
+                "src": "img/santa/santa-m2-1.svg",
+                "alt": {
+                  "de": "Schritt 1: aufrecht stehen, Hände an der Hüfte",
+                  "en": "Step 1: stand tall, hands on hips"
+                }
+              },
+              {
+                "src": "img/santa/santa-m2-2.svg",
+                "alt": {
+                  "de": "Schritt 2: einen Schritt zurück, hinteres Knie Richtung Boden, vorderes Knie über dem Knöchel",
+                  "en": "Step 2: step back and lower the back knee towards the floor, front knee over the ankle"
+                }
+              },
+              {
+                "src": "img/santa/santa-m21-2.svg",
+                "alt": {
+                  "de": "Schritt 2: einen Fuß diagonal hinter den anderen setzen und beide Knie beugen, wie bei einem Knicks",
+                  "en": "Step 2: step one foot diagonally behind the other and bend both knees, as in a curtsy"
+                }
+              }
+            ]
           },
           {
             "name": {
-              "en": "Squeeze down the chimney",
-              "de": "Durch den Schornstein"
+              "de": "Durch den Schornstein",
+              "en": "Squeeze down the chimney"
             },
             "story": {
-              "en": "It’s a tight fit. Stay low and steady.",
-              "de": "Ganz schön eng. Tief und ruhig bleiben."
+              "de": "Ganz schön eng. Tief und ruhig bleiben.",
+              "en": "It’s a tight fit. Stay low and steady."
             },
             "move": {
-              "en": "Low plank hold",
-              "de": "Tiefer Unterarmstütz"
+              "de": "Unterarmstütz",
+              "en": "Forearm plank"
             },
             "easier": {
-              "en": "Plank on knees, 3 × 20 s",
-              "de": "Stütz auf den Knien, 3 × 20 s"
+              "de": "Auf den Knien, 3 × 20 s",
+              "en": "On your knees, 3 × 20 s"
             },
             "harder": {
-              "en": "Forearm plank, 3 × 40 s",
-              "de": "Unterarmstütz, 3 × 40 s"
-            }
+              "de": "Auf den Zehen, 3 × 40 s",
+              "en": "On your toes, 3 × 40 s"
+            },
+            "images": [
+              {
+                "src": "img/santa/santa-m8-1.svg",
+                "alt": {
+                  "de": "Schritt 1: Unterarme unter den Schultern, Knie am Boden",
+                  "en": "Step 1: forearms under the shoulders, knees on the floor"
+                }
+              },
+              {
+                "src": "img/santa/santa-m8-2.svg",
+                "alt": {
+                  "de": "Schritt 2: Knie anheben, Körper in einer Linie von Kopf bis Fersen, weiteratmen",
+                  "en": "Step 2: lift the knees, body in one line from head to heels, keep breathing"
+                }
+              }
+            ]
           },
           {
             "name": {
-              "en": "Deliver the presents",
-              "de": "Geschenke verteilen"
+              "de": "Geschenke verteilen",
+              "en": "Deliver the presents"
             },
             "story": {
-              "en": "One under the tree, one by the sofa, one in the far corner…",
-              "de": "Eins unter den Baum, eins neben das Sofa, eins in die Ecke…"
+              "de": "Eins unter den Baum, eins neben das Sofa, eins in die Ecke…",
+              "en": "One under the tree, one by the sofa, one in the far corner…"
             },
             "move": {
-              "en": "Reaching side lunges",
-              "de": "Seitliche Ausfallschritte mit Greifen"
+              "de": "Seitliche Ausfallschritte",
+              "en": "Side lunges"
             },
             "easier": {
-              "en": "Small side steps with a reach, 2 × 8 per side",
-              "de": "Kleine Seitschritte mit Greifen, 2 × 8 pro Seite"
+              "de": "Kleine seitliche Ausfallschritte, 2 × 8 pro Seite",
+              "en": "Small side lunges, 2 × 8 per side"
             },
             "harder": {
-              "en": "Deep side lunges with a reach, 3 × 10 per side",
-              "de": "Tiefe Seitausfallschritte mit Greifen, 3 × 10 pro Seite"
-            }
+              "de": "Tiefe seitliche Ausfallschritte, 3 × 10 pro Seite, dann 10 s Pulse pro Seite",
+              "en": "Deep side lunges, 3 × 10 per side, then a 10 s pulse per side"
+            },
+            "images": [
+              {
+                "src": "img/santa/santa-m3-1.svg",
+                "alt": {
+                  "de": "Schritt 1: aufrecht stehen, Füße zusammen",
+                  "en": "Step 1: stand tall, feet together"
+                }
+              },
+              {
+                "src": "img/santa/santa-m3-2.svg",
+                "alt": {
+                  "de": "Schritt 2: großer Schritt zur Seite, dieses Knie beugen, dann zurück in die Mitte",
+                  "en": "Step 2: take a big step to the side and bend that knee, then push back to the middle"
+                }
+              }
+            ]
           },
           {
             "name": {
-              "en": "Rest by the tree",
-              "de": "Ausruhen am Baum"
+              "de": "Ausruhen am Baum",
+              "en": "Rest by the tree"
             },
             "story": {
-              "en": "All delivered. Sit by the lights for a moment.",
-              "de": "Alles verteilt. Kurz bei den Lichtern sitzen."
+              "de": "Alles verteilt. Kurz bei den Lichtern sitzen.",
+              "en": "All delivered. Sit by the lights for a moment."
             },
             "move": {
-              "en": "Stretch & breathing",
-              "de": "Dehnen & Atmen"
+              "de": "Dehnen & Atmen",
+              "en": "Stretch & breathing"
             },
             "easier": {
-              "en": "Child’s pose, then 2 min breathing",
-              "de": "Kindhaltung, dann 2 Min. atmen"
+              "de": "Kindhaltung, dann 2 Min. Box-Atmung",
+              "en": "Child’s pose, then 2 min box breathing"
             },
             "harder": {
-              "en": "Child’s pose + figure-four, then 3 min breathing",
-              "de": "Kindhaltung + Vierer-Dehnung, dann 3 Min. atmen"
-            }
+              "de": "Kindhaltung + Vierer-Dehnung, dann 3 Min. Box-Atmung",
+              "en": "Child’s pose + figure-four stretch, then 3 min box breathing"
+            },
+            "images": [
+              {
+                "src": "img/santa/santa-r12-2.svg",
+                "alt": {
+                  "de": "Schritt 2: nach vorn ablegen, Arme lang, Stirn ablegen, ruhig atmen",
+                  "en": "Step 2: fold forward, arms long, forehead down, breathe slowly"
+                }
+              },
+              {
+                "src": "img/santa/santa-r16-2.svg",
+                "alt": {
+                  "de": "Schritt 2: einen Knöchel aufs andere Knie legen, Beine sanft heranziehen, dann wechseln",
+                  "en": "Step 2: cross one ankle over the other knee and gently draw the legs in, then switch"
+                }
+              },
+              {
+                "src": "img/santa/santa-r20-1.svg",
+                "alt": {
+                  "de": "Schritt 1: aufrecht sitzen, 4 Sekunden einatmen, 4 halten",
+                  "en": "Step 1: sit tall, breathe in for 4, hold for 4"
+                }
+              }
+            ]
           }
         ]
       }
