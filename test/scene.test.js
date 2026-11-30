@@ -5,7 +5,7 @@ import { slotPos, missedPos, sceneLayout, statusLine, flick, throwDuration, SLOT
 const at = (month, day, h = 12) => new Date(2026, month - 1, day, h, 0);
 const progress = (done = []) => ({ done });
 
-test('23 slots in rows of 6–5–5–4–3, centred, bottom row first', () => {
+test('23 slots stacked in rows of 6–5–5–4–3 on the deck, centred, bottom row first', () => {
   assert.equal(SLOTS, 23);
   const rows = {};
   for (let i = 0; i < SLOTS; i += 1) {
@@ -14,12 +14,13 @@ test('23 slots in rows of 6–5–5–4–3, centred, bottom row first', () => {
   }
   const ys = Object.keys(rows).map(Number).sort((a, b) => b - a);
   assert.deepEqual(ys.map((y) => rows[y].length), [6, 5, 5, 4, 3]);
-  assert.deepEqual(ys, [298, 265, 232, 199, 166]);
+  assert.deepEqual(ys, [300, 269, 238, 207, 176]); // bottom row sits on the deck (y = 330)
   for (const y of ys) {
     const xs = rows[y];
     assert.equal(xs[0] + (xs.at(-1) + 36) - 170 * 2, 0, `row at ${y} is centred on x = 170`);
   }
-  assert.deepEqual(slotPos(0), [52, 298]);
+  assert.deepEqual(slotPos(0), [59.5, 300]);
+  assert.equal(slotPos(5)[0] + 36, 280.5, 'a row of 6 fills the deck (x 59–281)');
   assert.throws(() => slotPos(23), RangeError);
 });
 
