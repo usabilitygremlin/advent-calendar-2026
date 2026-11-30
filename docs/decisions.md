@@ -1,9 +1,9 @@
-# Feliz Navisquad – product decisions (as of 15 Nov 2026)
+# Advent Calendar 2026 – product decisions (as of 15 Nov 2026)
 
 Copied from the PRD, which lives in the owner's Claude project and isn't reachable from here. If something isn't covered here or in `prototype.html`, ask the owner.
 
 ## Basics
-- Name / repo: **Feliz Navisquad** (`advent-calendar-2026`). Final name must be fixed before the link is shared (1 Dec): renaming the repo breaks its GitHub Pages URL (no redirect).
+- Name / repo: **Advent Calendar 2026** (`advent-calendar-2026`; decided 30 Nov, was "Feliz Navisquad"). Final name must be fixed before the link is shared (1 Dec): renaming the repo breaks its GitHub Pages URL (no redirect).
 - Audience: owner + 2–3 friends; public on GitHub Pages, shared on LinkedIn (link preview only).
 - Content: bodyweight only; two modes per day: **Recovery** (stretching/yoga) and **Moderate**.
 - Story: the elves train and load Santa's sleigh all December; on the 24th the boss (Santa) shows up for his once-a-year workout, the sleigh run.
@@ -50,7 +50,7 @@ Copied from the PRD, which lives in the owner's Claude project and isn't reachab
 
 ## Visual language
 - Goals: cozy, sporty/motivating, Scandinavian design.
-- No title / app bar on the calendar; round menu button (⋯) top right → language, About, workshop shelf, health note. "Feliz Navisquad" in the browser tab, link preview and menu header.
+- No title / app bar on the calendar; round menu button (⋯) top right → language, About, workshop shelf, health note. "Advent Calendar 2026" in the browser tab, link preview and menu header.
 - Context on the snow bank at the bottom: line 1 tagline, line 2 status. Text #1C2733 on snow (5.9:1).
 - Background: night sky, dim hill and fir trees, light snowfall, ground #93A3B4, caps #B4C0CC. No moon on the main screen.
 - Theme "winter night" (all pairs checked against WCAG AA):
