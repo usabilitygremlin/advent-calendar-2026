@@ -90,7 +90,8 @@ export function sleighSvg(i18n, L, modes, pending, opts = {}) {
   let front = '';
   if (ride && !takeoff) front = `<g class="ride-santa" data-act="ride">${santaBig(262, 378, 46)}</g>`;
   return `<svg class="sl-svg" viewBox="0 140 360 360" preserveAspectRatio="xMidYMax meet" role="group" aria-label="${i18n.t('tagline')}">
-      <path d="M-200 330 Q180 296 560 330 L560 520 L-200 520 Z" fill="var(--track)"/>
+      <!-- Ground: the hill continues along its slope past the viewBox so it fills wide screens. -->
+      <path d="M-3000 580.5 L-200 330 Q180 296 560 330 L3360 580.5 L3360 700 L-3000 700 Z" fill="var(--track)"/>
       ${FIRS.map(([x, b, h]) => firSvg(x, b, h)).join('')}
       <g class="sl-ride${ride ? ' ride' : ''}"${rideAttrs}>
         ${ride ? `<path class="ride-glow" d="${SLEIGH_BODY}" fill="none" stroke="var(--brass)" stroke-width="10" stroke-linejoin="round" opacity=".6"/>` : ''}
