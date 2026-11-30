@@ -1266,6 +1266,428 @@
         ]
       }
     },
+    "13": {
+      "moderate": {
+        "name": {
+          "de": "Kniebeugen-Stapel",
+          "en": "Squat stack"
+        },
+        "exercises": [
+          {
+            "id": "o1",
+            "amount": {
+              "de": "5 je Richtung pro Bein",
+              "en": "5 each way per leg"
+            }
+          },
+          {
+            "id": "m1",
+            "amount": {
+              "de": "12 Wdh.",
+              "en": "12 reps"
+            }
+          },
+          {
+            "id": "m1-pulse",
+            "amount": {
+              "de": "15 s",
+              "en": "15 s"
+            }
+          },
+          {
+            "id": "m6",
+            "amount": {
+              "de": "30 s",
+              "en": "30 s"
+            }
+          },
+          {
+            "id": "m3",
+            "amount": {
+              "de": "8 pro Seite",
+              "en": "8 per side"
+            }
+          },
+          {
+            "id": "m22",
+            "amount": {
+              "de": "10 pro Bein",
+              "en": "10 per leg"
+            }
+          },
+          {
+            "id": "m5",
+            "amount": {
+              "de": "15 Wdh.",
+              "en": "15 reps"
+            }
+          }
+        ]
+      },
+      "recovery": {
+        "name": {
+          "de": "Mondschein",
+          "en": "Moonlight"
+        },
+        "exercises": [
+          {
+            "id": "r4",
+            "amount": {
+              "de": "30 s pro Seite",
+              "en": "30 s per side"
+            }
+          },
+          {
+            "id": "r5",
+            "amount": {
+              "de": "45 s",
+              "en": "45 s"
+            }
+          },
+          {
+            "id": "r10",
+            "amount": {
+              "de": "60 s",
+              "en": "60 s"
+            }
+          },
+          {
+            "id": "r16",
+            "amount": {
+              "de": "45 s pro Seite",
+              "en": "45 s per side"
+            }
+          },
+          {
+            "id": "r17",
+            "amount": {
+              "de": "45 s",
+              "en": "45 s"
+            }
+          },
+          {
+            "id": "r20",
+            "amount": {
+              "de": "2 Min.",
+              "en": "2 min"
+            }
+          }
+        ]
+      }
+    },
+    "14": {
+      "moderate": {
+        "name": {
+          "de": "Schneesturm",
+          "en": "Snowstorm core"
+        },
+        "exercises": [
+          {
+            "id": "o2",
+            "amount": {
+              "de": "8 pro Seite",
+              "en": "8 per side"
+            }
+          },
+          {
+            "id": "m10",
+            "amount": {
+              "de": "20 s pro Seite",
+              "en": "20 s per side"
+            }
+          },
+          {
+            "id": "m11",
+            "amount": {
+              "de": "8 pro Seite",
+              "en": "8 per side"
+            }
+          },
+          {
+            "id": "m18",
+            "amount": {
+              "de": "10 pro Seite",
+              "en": "10 per side"
+            }
+          },
+          {
+            "id": "m12",
+            "amount": {
+              "de": "10 Wdh.",
+              "en": "10 reps"
+            }
+          },
+          {
+            "id": "m9",
+            "amount": {
+              "de": "8 pro Seite",
+              "en": "8 per side"
+            }
+          }
+        ]
+      },
+      "recovery": {
+        "name": {
+          "de": "Wärmflasche",
+          "en": "Hot-water bottle"
+        },
+        "exercises": [
+          {
+            "id": "r6",
+            "amount": {
+              "de": "30 s pro Seite",
+              "en": "30 s per side"
+            }
+          },
+          {
+            "id": "r7",
+            "amount": {
+              "de": "30 s pro Seite",
+              "en": "30 s per side"
+            }
+          },
+          {
+            "id": "r11",
+            "amount": {
+              "de": "45 s pro Seite",
+              "en": "45 s per side"
+            }
+          },
+          {
+            "id": "r18",
+            "amount": {
+              "de": "45 s pro Seite",
+              "en": "45 s per side"
+            }
+          },
+          {
+            "id": "r19",
+            "amount": {
+              "de": "45 s",
+              "en": "45 s"
+            }
+          },
+          {
+            "id": "r20",
+            "amount": {
+              "de": "2 Min.",
+              "en": "2 min"
+            }
+          }
+        ]
+      }
+    },
+    "15": {
+      "moderate": {
+        "name": {
+          "de": "Schornstein-Arme",
+          "en": "Chimney arms"
+        },
+        "exercises": [
+          {
+            "id": "o3",
+            "amount": {
+              "de": "10 Wdh.",
+              "en": "10 reps"
+            }
+          },
+          {
+            "id": "m14",
+            "amount": {
+              "de": "10 Wdh.",
+              "en": "10 reps"
+            }
+          },
+          {
+            "id": "m27",
+            "amount": {
+              "de": "40 s",
+              "en": "40 s"
+            }
+          },
+          {
+            "id": "m28",
+            "amount": {
+              "de": "je 10",
+              "en": "10 of each"
+            }
+          },
+          {
+            "id": "m25",
+            "amount": {
+              "de": "8 Wdh.",
+              "en": "8 reps"
+            }
+          },
+          {
+            "id": "m16",
+            "amount": {
+              "de": "6 Wdh.",
+              "en": "6 reps"
+            }
+          }
+        ]
+      },
+      "recovery": {
+        "name": {
+          "de": "Stille Nacht",
+          "en": "Silent night"
+        },
+        "exercises": [
+          {
+            "id": "r1",
+            "amount": {
+              "de": "30 s pro Seite",
+              "en": "30 s per side"
+            }
+          },
+          {
+            "id": "r2",
+            "amount": {
+              "de": "45 s",
+              "en": "45 s"
+            }
+          },
+          {
+            "id": "r12",
+            "amount": {
+              "de": "90 s",
+              "en": "90 s"
+            }
+          },
+          {
+            "id": "r13",
+            "amount": {
+              "de": "45 s",
+              "en": "45 s"
+            }
+          },
+          {
+            "id": "r14",
+            "amount": {
+              "de": "45 s pro Seite",
+              "en": "45 s per side"
+            }
+          },
+          {
+            "id": "r20",
+            "amount": {
+              "de": "2 Min.",
+              "en": "2 min"
+            }
+          }
+        ]
+      }
+    },
+    "16": {
+      "moderate": {
+        "name": {
+          "de": "Volle Ladung",
+          "en": "Full load"
+        },
+        "exercises": [
+          {
+            "id": "o4",
+            "amount": {
+              "de": "10 pro Bein",
+              "en": "10 per leg"
+            }
+          },
+          {
+            "id": "m3",
+            "amount": {
+              "de": "10 pro Seite",
+              "en": "10 per side"
+            }
+          },
+          {
+            "id": "m7",
+            "amount": {
+              "de": "12 pro Bein",
+              "en": "12 per leg"
+            }
+          },
+          {
+            "id": "m18",
+            "amount": {
+              "de": "12 pro Seite",
+              "en": "12 per side"
+            }
+          },
+          {
+            "id": "m12",
+            "amount": {
+              "de": "12 Wdh.",
+              "en": "12 reps"
+            }
+          },
+          {
+            "id": "m27",
+            "amount": {
+              "de": "40 s",
+              "en": "40 s"
+            }
+          },
+          {
+            "id": "m15",
+            "amount": {
+              "de": "12 pro Seite",
+              "en": "12 per side"
+            }
+          }
+        ]
+      },
+      "recovery": {
+        "name": {
+          "de": "Schneekugel",
+          "en": "Snow globe"
+        },
+        "exercises": [
+          {
+            "id": "r3",
+            "amount": {
+              "de": "30 s",
+              "en": "30 s"
+            }
+          },
+          {
+            "id": "r4",
+            "amount": {
+              "de": "30 s pro Seite",
+              "en": "30 s per side"
+            }
+          },
+          {
+            "id": "r8",
+            "amount": {
+              "de": "45 s pro Seite",
+              "en": "45 s per side"
+            }
+          },
+          {
+            "id": "r15",
+            "amount": {
+              "de": "60 s",
+              "en": "60 s"
+            }
+          },
+          {
+            "id": "r16",
+            "amount": {
+              "de": "45 s pro Seite",
+              "en": "45 s per side"
+            }
+          },
+          {
+            "id": "r20",
+            "amount": {
+              "de": "2 Min.",
+              "en": "2 min"
+            }
+          }
+        ]
+      }
+    },
     "24": {
       "day24": {
         "name": {

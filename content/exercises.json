@@ -1574,6 +1574,33 @@
           }
         }
       ]
+    },
+    {
+      "id": "m1-pulse",
+      "name": {
+        "de": "Kniebeugen-Pulse",
+        "en": "Squat pulse"
+      },
+      "description": {
+        "de": "Unten in der Kniebeuge bleiben und ein paar Zentimeter auf und ab wippen.",
+        "en": "Stay low in the squat and move up and down a few centimetres."
+      },
+      "images": [
+        {
+          "src": "img/exercises/m1-1.svg",
+          "alt": {
+            "de": "Schritt 1: aufrecht stehen, Füße hüftbreit",
+            "en": "Step 1: stand tall, feet hip-width apart"
+          }
+        },
+        {
+          "src": "img/exercises/m1-2.svg",
+          "alt": {
+            "de": "Schritt 2: Gesäß nach hinten unten, Brust aufrecht, dann wieder hochdrücken",
+            "en": "Step 2: sit back and down, chest up, then push back up"
+          }
+        }
+      ]
     }
   ]
 }
