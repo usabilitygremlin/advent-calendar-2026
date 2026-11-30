@@ -3,7 +3,7 @@
 // handlers) and the day-24 ride (rideOpen branch of sleighHtml, bigSanta). The ⋯ menu is in menu.js.
 
 import { LAST_DAY, daysUntilStart, phase } from '../dates.js';
-import { GIFT, MISSED_SCALE, TODAY_POS, TODAY_SCALE, flick, sceneLayout, snowbank, throwDuration } from '../scene.js';
+import { GIFT, MISSED_SCALE, READY_POS, READY_SCALE, SLEIGH, TODAY_SCALE, flick, sceneLayout, snowbank, throwDuration } from '../scene.js';
 import { icon } from '../icons.js';
 import { santaBig, santaSmall } from '../santa.js';
 import { handleMenuAction, menuHtml } from './menu.js';
@@ -50,11 +50,10 @@ function giftSvg(i18n, modes, day, x, y, state, rot = 0, s = 1) {
 }
 
 function throwHint(i18n, x, y, s = 1) {
+  // The arrow points up at the sleigh; the label goes under the present so it never covers the sleigh.
   const cx = x + (GIFT.w * s) / 2;
-  // Near the right edge the label ends at the edge instead of centring on the arrow (German is long).
-  const label = cx + 56 > 356 ? 'x="356" text-anchor="end"' : `x="${cx}" text-anchor="middle"`;
   return `<g class="throw-hint" aria-hidden="true"><path d="M${cx} ${y - 14} l0 -22 M${cx - 7} ${y - 29} l7 -7 l7 7" fill="none" stroke="var(--moonlight)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-      <text ${label} y="${y - 46}" font-family="Figtree, sans-serif" font-weight="700" font-size="12" fill="var(--moonlight)">${i18n.t('swipeHint')}</text></g>`;
+      <text x="${cx}" text-anchor="middle" y="${y + GIFT.h * s + 18}" font-family="Figtree, sans-serif" font-weight="700" font-size="12" fill="var(--moonlight)" stroke="var(--sky)" stroke-width="4" stroke-linejoin="round" paint-order="stroke">${i18n.t('swipeHint')}</text></g>`;
 }
 
 const FIRS = [[20, 300, 96], [52, 300, 64], [334, 296, 104], [300, 300, 70]];
@@ -75,7 +74,21 @@ function firSvg(x, base, h) {
   return out;
 }
 
-const SLEIGH_BODY = 'M52 362 L262 362 Q300 362 302 322 L302 300 L272 300 L272 324 Q272 338 256 338 L52 338 Z';
+// Scandinavian folk sleigh (img/sleigh.svg, viewBox 0 0 310 110), front to the right.
+// Presents stack on its flat deck (y 50, x 40–262); see slotPos in scene.js.
+const SLEIGH_BODY = 'M8 82 L8 22 Q8 10 20 10 L28 10 Q40 10 40 22 L40 50 L262 50 Q276 50 282 40 Q288 30 295 32 Q301 36 295 44 Q289 54 289 70 Q289 82 279 82 Z';
+const LEAVES = [57, 83, 109, 135, 161, 187, 213, 239];
+const FLOWERS = [70, 122, 174, 226];
+const SLEIGH_RUNNERS = `<g fill="none" stroke="var(--sleigh-runner)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 104 L274 104 Q304 104 304 88 Q304 78 296 79"/><path d="M12 104 Q3 104 5 96"/><path d="M30 82 V104 M100 82 V104 M170 82 V104 M240 82 V104"/></g>`;
+const SLEIGH_FRONT = `<path fill="var(--sleigh-red)" d="${SLEIGH_BODY}"/>
+      <path fill="var(--sleigh-red-deep)" d="M8 75 L289 75 Q289 82 279 82 L8 82 Z"/>
+      <path fill="none" stroke="var(--sleigh-red-deep)" stroke-width="2" d="M40 56 H286"/>
+      <path fill="var(--sleigh-snow)" d="M8 22 Q8 10 20 10 L28 10 Q40 10 40 22 Q36 17 31 18 Q25 14 19 18 Q13 16 8 22 Z"/>
+      <path fill="var(--sleigh-folk)" d="M24 44 C13 36 15 27 20 27 C22 27 24 29 24 31 C24 29 26 27 28 27 C33 27 35 36 24 44 Z"/>
+      ${LEAVES.map((x) => `<ellipse cx="${x}" cy="66" rx="6" ry="2.2" fill="var(--sleigh-leaf)"/>`).join('')}
+      ${FLOWERS.map((x) => `<circle cx="${x}" cy="66" r="4.5" fill="var(--sleigh-folk)"/><circle cx="${x}" cy="66" r="1.6" fill="var(--sleigh-flower)"/>`).join('')}`;
+const sleighAt = (inner) => `<g transform="translate(${SLEIGH.x} ${SLEIGH.y})">${inner}</g>`;
 
 /**
  * The scene. `opts.ride`: day 24 waits (big Santa next to the sleigh, sleigh pulses in brass and
@@ -100,14 +113,12 @@ export function sleighSvg(i18n, L, modes, pending, opts = {}) {
       <path d="M-3000 580.5 L-200 330 Q180 296 560 330 L3360 580.5 L3360 700 L-3000 700 Z" fill="var(--track)"/>
       ${FIRS.map(([x, b, h]) => firSvg(x, b, h)).join('')}
       <g class="sl-ride${ride ? ' ride' : ''}"${rideAttrs}>
-        ${ride ? `<path class="ride-glow" d="${SLEIGH_BODY}" fill="none" stroke="var(--brass)" stroke-width="10" stroke-linejoin="round" opacity=".6"/>` : ''}
-        ${takeoff ? santaSmall(282, 336, 0.62, true) : ''}
-        <path d="${SLEIGH_BODY}" fill="var(--santa-red)"/>
-        <path d="M44 384 L272 384 Q310 384 310 358" fill="none" stroke="var(--brass)" stroke-width="5" stroke-linecap="round"/>
-        <path d="M84 362 L84 384 M232 362 L232 384" stroke="var(--brass)" stroke-width="4"/>
+        ${ride ? sleighAt(`<path class="ride-glow" d="${SLEIGH_BODY}" fill="none" stroke="var(--brass)" stroke-width="10" stroke-linejoin="round" opacity=".6"/>`) : ''}
+        ${takeoff ? santaSmall(294, 340, 0.62, true) : ''}
+        ${sleighAt(SLEIGH_RUNNERS + SLEIGH_FRONT)}
         <g class="pile">${pile}</g>
       </g>
-      <g class="ground">${ground}</g>
+      <g class="ground${pending && !takeoff ? ' ground--dim' : ''}">${ground}</g>
       ${front}
       <g class="puff"></g>
     </svg>`;
@@ -122,14 +133,12 @@ function countdown(i18n, now) {
 
 /**
  * A workout is finished: the day counts as done right away (saved). If it's newly done
- * (days 1–23), its present waits where it lay, in its mode colour, to be thrown onto the
+ * (days 1–23), its present waits big in the middle of the snow, in its mode colour, to be thrown onto the
  * sleigh (`app.pending`). Leaving the calendar drops `pending`; the present is loaded anyway.
  */
 export function finishDay(app, day, mode) {
-  const L = sceneLayout(app.now(), { done: app.storage.done });
-  const isMissed = L.missed.includes(day);
-  const from = isMissed ? L.pos[day] : [...TODAY_POS];
-  const scale = isMissed ? 1 : TODAY_SCALE; // today's present is the big one
+  const from = [...READY_POS]; // today's or a missed present: it always waits big in the middle
+  const scale = READY_SCALE;
   const isNew = app.storage.markDone(day, day < LAST_DAY ? mode : undefined);
   app.pending = isNew && day < LAST_DAY ? { day, from, scale } : null;
 }

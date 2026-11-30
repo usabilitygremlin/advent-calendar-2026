@@ -8,22 +8,32 @@ export const GIFT = Object.freeze({ w: 36, h: 30 });
 /** 23 slots on the sleigh, bottom row first. */
 export const ROWS = Object.freeze([6, 5, 5, 4, 3]);
 export const SLOTS = ROWS.reduce((a, b) => a + b, 0);
+/** Where the sleigh drawing (img: viewBox 0 0 310 110) sits in the scene: its top-left corner. */
+export const SLEIGH = Object.freeze({ x: 19, y: 280 });
+/** The sleigh's flat loading deck in scene units: top edge and centre (deck spans x 40–262 of the drawing). */
+const DECK_TOP = SLEIGH.y + 50;
+const DECK_CX = SLEIGH.x + 151;
+/** Gap between stacked presents (a row of 6 just fills the 222-unit deck). */
+const GAP = 1;
 /** Where today's present waits (top-left corner), right of the presents in the snow. */
 export const TODAY_POS = Object.freeze([280, 420]);
 /** Today's present (waiting, or done and waiting to be thrown) is drawn this much bigger. */
 export const TODAY_SCALE = 1.5;
+/** A finished present waits to be thrown here, always: really big, in the middle of the snow (top-left corner). */
+export const READY_SCALE = 2.4;
+export const READY_POS = Object.freeze([180 - (GIFT.w * READY_SCALE) / 2, 420 - (GIFT.h * READY_SCALE) / 2]);
 /** Missed presents lie in the snow at 80 % size. */
 export const MISSED_SCALE = 0.8;
 
-/** Top-left corner of slot `i` (0 = first loaded) on the sleigh. */
+/** Top-left corner of slot `i` (0 = first loaded) on the sleigh: stacked in a pyramid on the deck. */
 export function slotPos(i) {
   if (!Number.isInteger(i) || i < 0 || i >= SLOTS) throw new RangeError(`Slot must be 0–${SLOTS - 1}, got ${i}`);
   let row = 0;
   let k = i;
   while (k >= ROWS[row]) { k -= ROWS[row]; row += 1; }
   const n = ROWS[row];
-  const cx = 170;
-  return [cx - (n * (GIFT.w + 4) - 4) / 2 + k * (GIFT.w + 4), 298 - row * (GIFT.h + 3)];
+  const step = GIFT.w + GAP;
+  return [DECK_CX - (n * step - GAP) / 2 + k * step, DECK_TOP - GIFT.h - row * (GIFT.h + GAP)];
 }
 
 /** Top-left corner of the `i`-th missed present in the snow: rows of 7, left of today's present. */

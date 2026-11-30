@@ -75,6 +75,13 @@
   --scene-fir: #2a4433; /* fir trees behind the sleigh */
   --scene-fir-trunk: #56463e; /* their trunks */
   --brass-tint: #efe8d8; /* day-24 image area (prototype's .img-area--day24) */
+  --sleigh-red: var(--santa-red); /* sleigh body */
+  --sleigh-red-deep: #8e352d; /* sleigh base band and trim line */
+  --sleigh-runner: #9a6440; /* wooden runners */
+  --sleigh-snow: #dde3ea; /* snow on the sleigh's back */
+  --sleigh-folk: #eef1f3; /* folk heart and flowers on the side */
+  --sleigh-leaf: var(--elf-fir); /* folk leaves */
+  --sleigh-flower: var(--elf-moderate); /* folk flower centres */
   --scene-shadow: #000; /* ground shadows, drawn at ~14 % opacity */
   --santa-nose: #c9705f; /* named in tokens.json under character-nose */
   --santa-moustache-line: #d9d4cc; /* outline of Santa's moustache */
