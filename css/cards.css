@@ -28,16 +28,14 @@
 .story { font: var(--type-body); color: var(--ink-secondary); font-style: italic; margin-top: var(--space-1); }
 .fn-desc { font: var(--type-body); color: var(--ink-body); margin: var(--space-1) 0 var(--space-3); }
 .card-foot { display: flex; justify-content: space-between; align-items: center; margin-top: var(--space-2); }
-/* Amount on regular cards: labelled box in the mode colour */
+/* Amount on regular cards: tinted box in the mode colour */
 .amt-box {
-  display: flex; flex-direction: column; gap: 2px;
-  margin: var(--space-3) 0 var(--space-2); padding: 10px 14px;
-  background: var(--surface); border-radius: var(--radius-tile); border-left: 4px solid;
+  width: fit-content; margin: var(--space-3) 0 var(--space-2); padding: 8px 14px;
+  border-radius: var(--radius-tile); color: var(--sky);
+  font: var(--type-exercise-name); letter-spacing: var(--tracking-tight);
 }
-.amt-box__label { font: var(--type-label); color: var(--ink-secondary); text-transform: uppercase; letter-spacing: 0.06em; }
-.amt-box__value { font: var(--type-exercise-name); letter-spacing: var(--tracking-tight); }
-.amt-box--moderate { border-color: var(--clementine); color: var(--clementine); }
-.amt-box--recovery { border-color: var(--lavender); color: var(--lavender); }
+.amt-box--moderate { background: var(--clementine-tint); }
+.amt-box--recovery { background: var(--lavender-tint); }
 .card-foot .fn-dots { margin-left: auto; }
 
 .amt { font: var(--type-body-strong); }
