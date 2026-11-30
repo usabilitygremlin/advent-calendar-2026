@@ -28,6 +28,16 @@
 .story { font: var(--type-body); color: var(--ink-secondary); font-style: italic; margin-top: var(--space-1); }
 .fn-desc { font: var(--type-body); color: var(--ink-body); margin: var(--space-1) 0 var(--space-3); }
 .card-foot { display: flex; justify-content: space-between; align-items: center; margin-top: var(--space-2); }
+/* Amount on regular cards: tinted box in the mode colour */
+.amt-box {
+  width: fit-content; margin: var(--space-3) 0 var(--space-2); padding: 6px 16px;
+  border-radius: var(--radius-pill); color: var(--sky);
+  font: var(--type-tagline);
+}
+.amt-box--moderate { background: color-mix(in srgb, var(--clementine) 50%, var(--clementine-tint)); }
+.amt-box--recovery { background: color-mix(in srgb, var(--lavender) 50%, var(--lavender-tint)); }
+.card-foot .fn-dots { margin-left: auto; }
+
 .amt { font: var(--type-body-strong); }
 .amt--moderate { color: var(--clementine); }
 .amt--recovery { color: var(--lavender); }
