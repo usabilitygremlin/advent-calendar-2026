@@ -3,7 +3,7 @@
 // handlers) and the day-24 ride (rideOpen branch of sleighHtml, bigSanta). The ⋯ menu is in menu.js.
 
 import { LAST_DAY, daysUntilStart, phase } from '../dates.js';
-import { GIFT, MISSED_SCALE, SLEIGH, TODAY_POS, TODAY_SCALE, flick, sceneLayout, snowbank, throwDuration } from '../scene.js';
+import { GIFT, MISSED_SCALE, READY_POS, READY_SCALE, SLEIGH, TODAY_SCALE, flick, sceneLayout, snowbank, throwDuration } from '../scene.js';
 import { icon } from '../icons.js';
 import { santaBig, santaSmall } from '../santa.js';
 import { handleMenuAction, menuHtml } from './menu.js';
@@ -50,11 +50,10 @@ function giftSvg(i18n, modes, day, x, y, state, rot = 0, s = 1) {
 }
 
 function throwHint(i18n, x, y, s = 1) {
+  // The arrow points up at the sleigh; the label goes under the present so it never covers the sleigh.
   const cx = x + (GIFT.w * s) / 2;
-  // Near the right edge the label ends at the edge instead of centring on the arrow (German is long).
-  const label = cx + 56 > 356 ? 'x="356" text-anchor="end"' : `x="${cx}" text-anchor="middle"`;
   return `<g class="throw-hint" aria-hidden="true"><path d="M${cx} ${y - 14} l0 -22 M${cx - 7} ${y - 29} l7 -7 l7 7" fill="none" stroke="var(--moonlight)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-      <text ${label} y="${y - 46}" font-family="Figtree, sans-serif" font-weight="700" font-size="12" fill="var(--moonlight)">${i18n.t('swipeHint')}</text></g>`;
+      <text x="${cx}" text-anchor="middle" y="${y + GIFT.h * s + 18}" font-family="Figtree, sans-serif" font-weight="700" font-size="12" fill="var(--moonlight)" stroke="var(--sky)" stroke-width="4" stroke-linejoin="round" paint-order="stroke">${i18n.t('swipeHint')}</text></g>`;
 }
 
 const FIRS = [[20, 300, 96], [52, 300, 64], [334, 296, 104], [300, 300, 70]];
@@ -119,7 +118,7 @@ export function sleighSvg(i18n, L, modes, pending, opts = {}) {
         ${sleighAt(SLEIGH_RUNNERS + SLEIGH_FRONT)}
         <g class="pile">${pile}</g>
       </g>
-      <g class="ground">${ground}</g>
+      <g class="ground${pending && !takeoff ? ' ground--dim' : ''}">${ground}</g>
       ${front}
       <g class="puff"></g>
     </svg>`;
@@ -134,14 +133,12 @@ function countdown(i18n, now) {
 
 /**
  * A workout is finished: the day counts as done right away (saved). If it's newly done
- * (days 1–23), its present waits where it lay, in its mode colour, to be thrown onto the
+ * (days 1–23), its present waits big in the middle of the snow, in its mode colour, to be thrown onto the
  * sleigh (`app.pending`). Leaving the calendar drops `pending`; the present is loaded anyway.
  */
 export function finishDay(app, day, mode) {
-  const L = sceneLayout(app.now(), { done: app.storage.done });
-  const isMissed = L.missed.includes(day);
-  const from = isMissed ? L.pos[day] : [...TODAY_POS];
-  const scale = isMissed ? 1 : TODAY_SCALE; // today's present is the big one
+  const from = [...READY_POS]; // today's or a missed present: it always waits big in the middle
+  const scale = READY_SCALE;
   const isNew = app.storage.markDone(day, day < LAST_DAY ? mode : undefined);
   app.pending = isNew && day < LAST_DAY ? { day, from, scale } : null;
 }

@@ -42,6 +42,8 @@
 .gift-ready:active { cursor: grabbing; }
 .gift-ready .glow { animation: fn-giftpulse var(--dur-pulse-ready) var(--ease-in-out) infinite; }
 .throw-hint { animation: fn-hintbob var(--dur-hint-bob) var(--ease-in-out) infinite; pointer-events: none; }
+/* While a present waits to be thrown, the other presents in the snow step back. */
+.ground--dim > .gift:not(.gift-ready), .ground--dim > g:not(.gift):not(.throw-hint) { opacity: .35; }
 @keyframes fn-hintbob { 50% { transform: translateY(-6px); } }
 
 @media (prefers-reduced-motion: reduce) {

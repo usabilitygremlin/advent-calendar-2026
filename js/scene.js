@@ -19,6 +19,9 @@ const GAP = 1;
 export const TODAY_POS = Object.freeze([280, 420]);
 /** Today's present (waiting, or done and waiting to be thrown) is drawn this much bigger. */
 export const TODAY_SCALE = 1.5;
+/** A finished present waits to be thrown here, always: really big, in the middle of the snow (top-left corner). */
+export const READY_SCALE = 2.4;
+export const READY_POS = Object.freeze([180 - (GIFT.w * READY_SCALE) / 2, 420 - (GIFT.h * READY_SCALE) / 2]);
 /** Missed presents lie in the snow at 80 % size. */
 export const MISSED_SCALE = 0.8;
 
