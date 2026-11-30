@@ -204,6 +204,108 @@
         ]
       }
     },
+    "3": {
+      "moderate": {
+        "name": {
+          "de": "Geschenke stemmen",
+          "en": "Lifting presents"
+        },
+        "exercises": [
+          {
+            "id": "o3",
+            "amount": {
+              "de": "10 Wdh.",
+              "en": "10 reps"
+            }
+          },
+          {
+            "id": "m14",
+            "amount": {
+              "de": "6 Wdh.",
+              "en": "6 reps"
+            }
+          },
+          {
+            "id": "m28",
+            "amount": {
+              "de": "je 6",
+              "en": "6 of each"
+            }
+          },
+          {
+            "id": "m26",
+            "amount": {
+              "de": "8 Wdh.",
+              "en": "8 reps"
+            }
+          },
+          {
+            "id": "m15",
+            "amount": {
+              "de": "8 pro Seite",
+              "en": "8 per side"
+            }
+          },
+          {
+            "id": "m16",
+            "amount": {
+              "de": "4 Wdh.",
+              "en": "4 reps"
+            }
+          }
+        ]
+      },
+      "recovery": {
+        "name": {
+          "de": "Schneetag",
+          "en": "Snow day"
+        },
+        "exercises": [
+          {
+            "id": "r5",
+            "amount": {
+              "de": "45 s",
+              "en": "45 s"
+            }
+          },
+          {
+            "id": "r6",
+            "amount": {
+              "de": "30 s pro Seite",
+              "en": "30 s per side"
+            }
+          },
+          {
+            "id": "r10",
+            "amount": {
+              "de": "60 s",
+              "en": "60 s"
+            }
+          },
+          {
+            "id": "r17",
+            "amount": {
+              "de": "45 s",
+              "en": "45 s"
+            }
+          },
+          {
+            "id": "r18",
+            "amount": {
+              "de": "45 s pro Seite",
+              "en": "45 s per side"
+            }
+          },
+          {
+            "id": "r20",
+            "amount": {
+              "de": "2 Min.",
+              "en": "2 min"
+            }
+          }
+        ]
+      }
+    },
     "24": {
       "day24": {
         "name": {
