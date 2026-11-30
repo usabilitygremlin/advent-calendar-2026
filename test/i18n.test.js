@@ -40,8 +40,8 @@ test('copy never ties exercise to food, calories or earning', () => {
 
 test('translate fills placeholders and resolves nested keys', () => {
   assert.equal(translate(strings.en, 'statusOpen', { day: 7, count: 4 }), 'Present 7 is waiting · 4 loaded');
-  assert.equal(translate(strings.de, 'statusAfter', { count: 20 }), 'Frohe Weihnachten · 20 von 23 Geschenken geladen');
-  assert.equal(translate(strings.de, 'state.missed'), 'liegt im Schnee, noch nicht geladen');
+  assert.equal(translate(strings.de, 'statusAfter', { count: 20 }), 'Frohe Weihnachten · 20 von 23 Geschenken auf dem Schlitten');
+  assert.equal(translate(strings.de, 'state.missed'), 'liegt in der Werkstatt: hole das Workout nach');
 });
 
 test('translate fails loudly on a missing key or parameter', () => {
