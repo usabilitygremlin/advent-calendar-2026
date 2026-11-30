@@ -6,8 +6,6 @@
   "rideLabel": "Day 24: ride the sleigh with Santa",
   "statusReady": "Present {day} is ready · swipe it onto the sleigh",
   "readyLabel": "Present {day}, ready. Swipe up, tap or press Enter to throw it onto the sleigh",
-  "workshop": "Still in the workshop",
-  "workshopEmpty": "Nothing left in the workshop. Every present is out.",
   "statusPre": "Starts on 1 December · then the first present is waiting",
   "preTitle": "The calendar starts on 1 December",
   "preCountTomorrow": "Window 1 opens tomorrow",
@@ -24,8 +22,6 @@
     "done": "loaded"
   },
   "day": "Day {day}",
-  "opensOn": "Opens on {date}",
-  "shelfDate": "{day}.12.",
   "menu": "Menu",
   "close": "Close",
   "language": "Language",

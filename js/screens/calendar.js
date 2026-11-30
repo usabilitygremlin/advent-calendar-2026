@@ -288,7 +288,7 @@ export function renderCalendar(root, view, app) {
       ${storage.available ? '' : `<div class="storage-note">${icon('info')}<span>${i18n.t('storageNote')}</span></div>`}
       <button class="fn-menu-btn" data-act="menu" aria-label="${i18n.t('menu')}" aria-haspopup="dialog"
         aria-expanded="${Boolean(view.menu)}"${view.menu ? ' aria-controls="menu"' : ''}>${icon('ellipsis')}</button>
-      ${menuHtml(view, i18n, now)}
+      ${menuHtml(view, i18n)}
       ${bankHtml}
     </div>`;
 

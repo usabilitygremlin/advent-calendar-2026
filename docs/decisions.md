@@ -15,7 +15,7 @@ Copied from the PRD, which lives in the owner's Claude project and isn't reachab
 - Missed day (past, not done): its present lies in the snow beside the sleigh (up to 3 rows of 7, 80 % size, slightly tilted), still tappable and loadable.
 - Today: the present glows (moonlight, soft pulse) next to an elf; tapping it opens the mode choice.
 - Re-opening: tap a missed present → mode choice. Tap a loaded present → its workout in the mode done before (Back leads to the mode choice, with that mode picked, to switch). Re-doing a loaded day doesn't move it.
-- Future days are NOT on the main screen: "Still in the workshop" shelf inside the menu (⋯): grid of locked days with date; tap → "Opens on …" toast; text when empty.
+- Future days are NOT shown anywhere: not on the main screen, and (decided 30 Nov) no "Still in the workshop" shelf in the menu either. The countdown covers the time before 1 Dec.
 - **Done moment = throw the present onto the sleigh:** after the workout, back on the main screen, the present waits in its mode colour with a "Swipe up" hint; swipe up / flick throws it. It can't fail (any upward flick lands; a stronger flick = higher arc, ~0.9–1.2 s, small bounce, snow puff, elf hops). The workout already counts when it's finished; throwing is only the ritual (leaving the screen loads it anyway). Alternatives: tap the present, or Enter/Space. Reduced motion: no flight, it appears on the sleigh. Status: "Present 14 is ready · swipe it onto the sleigh" → "Present 14 loaded · see you tomorrow".
 - **Day 24 is not a present but the ride:** a big bauble Santa stands in front of the sleigh, cut off at the bottom by the snow bank, waving; the sleigh pulses with a soft brass outline. Snow bank that day: "Santa is here" / "Der Weihnachtsmann ist da" and a brass button "Tap to ride" / "Tippen zum Losfahren" (no tagline). Button, Santa or sleigh (or Enter) starts the day-24 routine. When done, the sleigh takes off with Santa on board. Missed day 24 (e.g. opened on 27 Dec): Santa keeps waiting. After Christmas: "Merry Christmas · N of 23 presents loaded".
 - All-24 finale: the full sleigh with Santa on board takes off up and to the right, then "24 of 24".
@@ -50,7 +50,7 @@ Copied from the PRD, which lives in the owner's Claude project and isn't reachab
 
 ## Visual language
 - Goals: cozy, sporty/motivating, Scandinavian design.
-- No title / app bar on the calendar; round menu button (⋯) top right → language, About, workshop shelf, health note. "Advent Calendar 2026" in the browser tab, link preview and menu header.
+- No title / app bar on the calendar; round menu button (⋯) top right → language, About, health note. "Advent Calendar 2026" in the browser tab, link preview and menu header.
 - Context on the snow bank at the bottom: line 1 tagline, line 2 status. Text #1C2733 on snow (5.9:1).
 - Background: night sky, dim hill and fir trees, light snowfall, ground #93A3B4, caps #B4C0CC. No moon on the main screen.
 - Theme "winter night" (all pairs checked against WCAG AA):

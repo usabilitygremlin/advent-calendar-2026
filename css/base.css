@@ -129,24 +129,6 @@ button { font: inherit; color: inherit; }
 }
 .fn-toggle button[aria-pressed="true"] { background: var(--moonlight); color: var(--on-moonlight); }
 
-/* ----- Toast (js/toast.js; the live region #toast is in index.html) ----- */
-.toast-wrap {
-  position: fixed; z-index: 20;
-  left: max(var(--space-4), calc(50% - 260px)); right: max(var(--space-4), calc(50% - 260px)); bottom: 24px;
-  opacity: 0; transform: translateY(8px);
-  transition: opacity var(--dur-quick), transform var(--dur-quick);
-  pointer-events: none;
-}
-.toast-wrap.show { opacity: 1; transform: none; }
-.fn-toast {
-  display: flex; gap: var(--space-3); align-items: center;
-  background: var(--surface); border-radius: var(--radius-tile);
-  padding: var(--space-3) var(--space-4);
-  color: var(--ink); font-size: 15px;
-  box-shadow: var(--menu-shadow);
-}
-.fn-toast .fn-icon { width: 20px; height: 20px; color: var(--moonlight); }
-
 /* ----- Snow bank (bottom of the calendar: tagline + status) ----- */
 .fn-snowbank {
   position: absolute; left: 0; right: 0; bottom: 0; z-index: 3;
