@@ -266,7 +266,11 @@ export function renderCalendar(root, view, app) {
       ${bankHtml}
     </div>`;
 
-  const open = (el) => app.go({ name: 'mode', day: Number(el.dataset.day) });
+  // Re-doing a done day starts the workout in the mode chosen before; Back leads to the mode choice.
+  const open = (el) => {
+    const day = Number(el.dataset.day);
+    app.go(modes[day] ? { name: 'workout', day, mode: modes[day] } : { name: 'mode', day });
+  };
   const ride = () => app.go({ name: 'day24' });
   root.onclick = (e) => {
     const el = e.target.closest('[data-act]');
