@@ -89,6 +89,60 @@
       ]
     },
     {
+      "id": "o4",
+      "name": {
+        "de": "Beinschwingen",
+        "en": "Leg swings"
+      },
+      "description": {
+        "de": "Mit einer Hand an der Wand festhalten. Das äußere Bein locker vor und zurück schwingen. Seite wechseln.",
+        "en": "Hold a wall with one hand. Swing the outside leg loosely forwards and back. Switch."
+      },
+      "images": [
+        {
+          "src": "img/exercises/o4-1.svg",
+          "alt": {
+            "de": "Schritt 1: mit einer Hand an der Wand festhalten, das äußere Bein locker nach vorn schwingen",
+            "en": "Step 1: hold a wall with one hand, swing the outside leg loosely forward"
+          }
+        },
+        {
+          "src": "img/exercises/o4-2.svg",
+          "alt": {
+            "de": "Schritt 2: nach hinten schwingen, dann Bein wechseln",
+            "en": "Step 2: swing it back, then switch legs"
+          }
+        }
+      ]
+    },
+    {
+      "id": "o5",
+      "name": {
+        "de": "Rumpfdrehen im Stand",
+        "en": "Standing twists"
+      },
+      "description": {
+        "de": "Füße fest am Boden, den Oberkörper von Seite zu Seite drehen und die Arme locker mitschwingen lassen wie einen Schal.",
+        "en": "Feet planted, turn your upper body from side to side and let your arms swing loosely like a scarf."
+      },
+      "images": [
+        {
+          "src": "img/exercises/o5-1.svg",
+          "alt": {
+            "de": "Schritt 1: Füße fest, Oberkörper zu einer Seite drehen und die Arme mitschwingen lassen",
+            "en": "Step 1: feet planted, turn your upper body to one side and let the arms swing"
+          }
+        },
+        {
+          "src": "img/exercises/o5-2.svg",
+          "alt": {
+            "de": "Schritt 2: zur anderen Seite drehen, Arme locker wie ein Schal",
+            "en": "Step 2: turn to the other side, arms loose like a scarf"
+          }
+        }
+      ]
+    },
+    {
       "id": "m1",
       "name": {
         "de": "Kniebeuge",
@@ -278,6 +332,33 @@
       ]
     },
     {
+      "id": "m10",
+      "name": {
+        "de": "Seitstütz auf den Knien",
+        "en": "Side plank on knees"
+      },
+      "description": {
+        "de": "Auf einem Unterarm und beiden Knien die Hüfte anheben, bis der Körper eine gerade Linie bildet, halten.",
+        "en": "On one forearm and both knees, lift your hips into a straight line, hold."
+      },
+      "images": [
+        {
+          "src": "img/exercises/m10-1.svg",
+          "alt": {
+            "de": "Schritt 1: auf einem Unterarm und beiden Knien, Hüfte unten",
+            "en": "Step 1: on one forearm and both knees, hips down"
+          }
+        },
+        {
+          "src": "img/exercises/m10-2.svg",
+          "alt": {
+            "de": "Schritt 2: Hüfte in eine gerade Linie heben und halten, dann Seite wechseln",
+            "en": "Step 2: lift your hips into a straight line and hold, then switch sides"
+          }
+        }
+      ]
+    },
+    {
       "id": "m11",
       "name": {
         "de": "Bird Dog",
@@ -456,6 +537,87 @@
           "alt": {
             "de": "Schritt 3: Oberkörper und Hände zur anderen Seite drehen, als würdest du den Schlitten lenken",
             "en": "Step 3: turn your upper body and hands to the other side, as if steering the sleigh"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m18",
+      "name": {
+        "de": "Fahrrad-Crunch",
+        "en": "Bicycle crunch"
+      },
+      "description": {
+        "de": "Rückenlage, Hände am Kopf. Langsam einen Ellbogen zum gegenüberliegenden Knie führen, während sich das andere Bein streckt. Wechseln.",
+        "en": "On your back, hands by your head. Slowly bring one elbow towards the opposite knee while the other leg stretches out. Swap."
+      },
+      "images": [
+        {
+          "src": "img/exercises/m18-1.svg",
+          "alt": {
+            "de": "Schritt 1: Rückenlage, Hände am Kopf, einen Ellbogen zum gegenüberliegenden Knie führen",
+            "en": "Step 1: on your back, hands by your head, bring one elbow towards the opposite knee"
+          }
+        },
+        {
+          "src": "img/exercises/m18-2.svg",
+          "alt": {
+            "de": "Schritt 2: langsam zur anderen Seite wechseln, das andere Bein streckt sich",
+            "en": "Step 2: swap slowly to the other side while the other leg stretches out"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m19",
+      "name": {
+        "de": "Schwimmer",
+        "en": "Swimming legs"
+      },
+      "description": {
+        "de": "Bauchlage, Arme lang nach vorn. Einen Arm und das gegenüberliegende Bein leicht anheben, im langsamen Wechsel paddeln.",
+        "en": "On your belly, arms long in front. Lift one arm and the opposite leg a little, swap in a slow flutter."
+      },
+      "images": [
+        {
+          "src": "img/exercises/m19-1.svg",
+          "alt": {
+            "de": "Schritt 1: Bauchlage, einen Arm und das gegenüberliegende Bein leicht anheben",
+            "en": "Step 1: on your belly, lift one arm and the opposite leg a little"
+          }
+        },
+        {
+          "src": "img/exercises/m19-2.svg",
+          "alt": {
+            "de": "Schritt 2: langsam im Wechsel flattern",
+            "en": "Step 2: swap in a slow flutter"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m20",
+      "name": {
+        "de": "Good Morning",
+        "en": "Good morning"
+      },
+      "description": {
+        "de": "Stehen, Hände am Kopf, Knie locker. Mit geradem Rücken aus der Hüfte nach vorn verbeugen, wieder aufrichten.",
+        "en": "Stand, hands by your head, soft knees. Bow forward from the hips with a flat back, stand up tall."
+      },
+      "images": [
+        {
+          "src": "img/exercises/m20-1.svg",
+          "alt": {
+            "de": "Schritt 1: stehen, Hände am Kopf, Knie locker",
+            "en": "Step 1: stand, hands by your head, soft knees"
+          }
+        },
+        {
+          "src": "img/exercises/m20-2.svg",
+          "alt": {
+            "de": "Schritt 2: aus der Hüfte mit geradem Rücken nach vorn beugen, dann aufrichten",
+            "en": "Step 2: bow forward from the hips with a flat back, then stand up tall"
           }
         }
       ]
@@ -691,6 +853,33 @@
       ]
     },
     {
+      "id": "r7",
+      "name": {
+        "de": "Wadendehnung an der Wand",
+        "en": "Calf stretch at the wall"
+      },
+      "description": {
+        "de": "Hände an die Wand, ein Bein nach hinten, Ferse am Boden, nach vorn lehnen. Seite wechseln.",
+        "en": "Hands on the wall, one leg back with the heel down, lean in. Switch."
+      },
+      "images": [
+        {
+          "src": "img/exercises/r7-1.svg",
+          "alt": {
+            "de": "Schritt 1: Hände an die Wand, ein Bein nach hinten, Ferse am Boden, nach vorn lehnen",
+            "en": "Step 1: hands on the wall, one leg back with the heel down, lean in"
+          }
+        },
+        {
+          "src": "img/exercises/r7-2.svg",
+          "alt": {
+            "de": "Schritt 2: Bein wechseln",
+            "en": "Step 2: switch legs"
+          }
+        }
+      ]
+    },
+    {
       "id": "r8",
       "name": {
         "de": "Hüftbeuger-Dehnung",
@@ -767,6 +956,33 @@
           "alt": {
             "de": "Schritt 2: ausatmen, Rücken rund machen, Kinn zur Brust",
             "en": "Step 2: breathe out, round the back up, chin to chest"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r11",
+      "name": {
+        "de": "Nadel einfädeln",
+        "en": "Thread the needle"
+      },
+      "description": {
+        "de": "Im Vierfüßlerstand einen Arm unter dem anderen durchschieben und die Schulter ablegen.",
+        "en": "On all fours, slide one arm under the other and rest your shoulder down."
+      },
+      "images": [
+        {
+          "src": "img/exercises/r11-1.svg",
+          "alt": {
+            "de": "Schritt 1: im Vierfüßlerstand beginnen",
+            "en": "Step 1: start on all fours"
+          }
+        },
+        {
+          "src": "img/exercises/r11-2.svg",
+          "alt": {
+            "de": "Schritt 2: einen Arm unter dem anderen durchschieben, Schulter und Wange ablegen, dann wechseln",
+            "en": "Step 2: slide one arm under the other and rest your shoulder and cheek down, then switch"
           }
         }
       ]
@@ -956,6 +1172,33 @@
           "alt": {
             "de": "Schritt 2: zur anderen Seite wechseln",
             "en": "Step 2: switch to the other side"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r19",
+      "name": {
+        "de": "Arme gleiten im Liegen",
+        "en": "Floor angels"
+      },
+      "description": {
+        "de": "Rückenlage, die Arme am Boden entlang hoch und runter gleiten lassen, wie beim Schnee-Engel.",
+        "en": "On your back, slide your arms up and down along the floor like making a snow angel."
+      },
+      "images": [
+        {
+          "src": "img/exercises/r19-1.svg",
+          "alt": {
+            "de": "Schritt 1: Rückenlage, Arme tief am Boden",
+            "en": "Step 1: on your back, arms low along the floor"
+          }
+        },
+        {
+          "src": "img/exercises/r19-2.svg",
+          "alt": {
+            "de": "Schritt 2: Arme am Boden nach oben gleiten lassen, wie beim Schnee-Engel",
+            "en": "Step 2: slide your arms up along the floor, like making a snow angel"
           }
         }
       ]

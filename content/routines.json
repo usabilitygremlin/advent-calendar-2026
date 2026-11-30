@@ -306,6 +306,217 @@
         ]
       }
     },
+    "4": {
+      "moderate": {
+        "name": {
+          "de": "Ganze Werkstatt",
+          "en": "Whole workshop"
+        },
+        "exercises": [
+          {
+            "id": "o4",
+            "amount": {
+              "de": "10 pro Bein",
+              "en": "10 per leg"
+            }
+          },
+          {
+            "id": "m1",
+            "amount": {
+              "de": "10 Wdh.",
+              "en": "10 reps"
+            }
+          },
+          {
+            "id": "m4",
+            "amount": {
+              "de": "10 Wdh.",
+              "en": "10 reps"
+            }
+          },
+          {
+            "id": "m8",
+            "amount": {
+              "de": "20 s",
+              "en": "20 s"
+            }
+          },
+          {
+            "id": "m11",
+            "amount": {
+              "de": "6 pro Seite",
+              "en": "6 per side"
+            }
+          },
+          {
+            "id": "m14",
+            "amount": {
+              "de": "6 Wdh.",
+              "en": "6 reps"
+            }
+          },
+          {
+            "id": "m20",
+            "amount": {
+              "de": "10 Wdh.",
+              "en": "10 reps"
+            }
+          }
+        ]
+      },
+      "recovery": {
+        "name": {
+          "de": "Stille Werkstatt",
+          "en": "Quiet workshop"
+        },
+        "exercises": [
+          {
+            "id": "r1",
+            "amount": {
+              "de": "30 s pro Seite",
+              "en": "30 s per side"
+            }
+          },
+          {
+            "id": "r7",
+            "amount": {
+              "de": "30 s pro Seite",
+              "en": "30 s per side"
+            }
+          },
+          {
+            "id": "r11",
+            "amount": {
+              "de": "45 s pro Seite",
+              "en": "45 s per side"
+            }
+          },
+          {
+            "id": "r13",
+            "amount": {
+              "de": "45 s",
+              "en": "45 s"
+            }
+          },
+          {
+            "id": "r19",
+            "amount": {
+              "de": "45 s",
+              "en": "45 s"
+            }
+          },
+          {
+            "id": "r20",
+            "amount": {
+              "de": "2 Min.",
+              "en": "2 min"
+            }
+          }
+        ]
+      }
+    },
+    "5": {
+      "moderate": {
+        "name": {
+          "de": "Stabiler Schlitten",
+          "en": "Steady sleigh"
+        },
+        "exercises": [
+          {
+            "id": "o5",
+            "amount": {
+              "de": "30 s",
+              "en": "30 s"
+            }
+          },
+          {
+            "id": "m8",
+            "amount": {
+              "de": "20 s",
+              "en": "20 s"
+            }
+          },
+          {
+            "id": "m19",
+            "amount": {
+              "de": "20 s",
+              "en": "20 s"
+            }
+          },
+          {
+            "id": "m18",
+            "amount": {
+              "de": "8 pro Seite",
+              "en": "8 per side"
+            }
+          },
+          {
+            "id": "m20",
+            "amount": {
+              "de": "10 Wdh.",
+              "en": "10 reps"
+            }
+          },
+          {
+            "id": "m10",
+            "amount": {
+              "de": "15 s pro Seite",
+              "en": "15 s per side"
+            }
+          }
+        ]
+      },
+      "recovery": {
+        "name": {
+          "de": "Kerzenschein",
+          "en": "Candlelight"
+        },
+        "exercises": [
+          {
+            "id": "r2",
+            "amount": {
+              "de": "45 s",
+              "en": "45 s"
+            }
+          },
+          {
+            "id": "r3",
+            "amount": {
+              "de": "30 s",
+              "en": "30 s"
+            }
+          },
+          {
+            "id": "r12",
+            "amount": {
+              "de": "90 s",
+              "en": "90 s"
+            }
+          },
+          {
+            "id": "r14",
+            "amount": {
+              "de": "45 s pro Seite",
+              "en": "45 s per side"
+            }
+          },
+          {
+            "id": "r15",
+            "amount": {
+              "de": "60 s",
+              "en": "60 s"
+            }
+          },
+          {
+            "id": "r20",
+            "amount": {
+              "de": "2 Min.",
+              "en": "2 min"
+            }
+          }
+        ]
+      }
+    },
     "24": {
       "day24": {
         "name": {
