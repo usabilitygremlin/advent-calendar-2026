@@ -66,6 +66,7 @@
   "easier": "Easier",
   "harder": "Harder",
   "of": "{current} / {total}",
+  "target": "Target",
   "img": "Santa {current}/{total}",
   "momentTitle": "Day {day} done",
   "momentMeta": "{count} of 24 · nice rhythm",

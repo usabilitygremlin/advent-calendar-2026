@@ -39,8 +39,9 @@ export function renderCards(root, view, app) {
         ${imgs}
         <h2 class="ex-name">${c.title}</h2>
         ${c.story ? `<p class="story">${c.story}</p>` : ''}
+        ${mode === 'day24' ? '' : `<p class="amt-box amt-box--${mode}"><span class="amt-box__label">${i18n.t('target')}</span><span class="amt-box__value">${c.amount}</span></p>`}
         ${c.desc ? `<p class="fn-desc">${c.desc}</p>` : ''}
-        <div class="card-foot"><span class="amt amt--${mode}">${c.amount}</span>
+        <div class="card-foot">${mode === 'day24' ? `<span class="amt amt--${mode}">${c.amount}</span>` : ''}
           <span class="fn-dots fn-dots--${mode}" aria-hidden="true">${dots}<span class="fn-meta">${i18n.t('of', { current: i + 1, total: n })}</span></span></div>
         ${c.easier ? `<div class="opts"><div><strong>${i18n.t('easier')}</strong>${c.easier}</div><div><strong>${i18n.t('harder')}</strong>${c.harder}</div></div>` : ''}
       </section>`;

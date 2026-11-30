@@ -66,6 +66,7 @@
   "easier": "Leichter",
   "harder": "Schwerer",
   "of": "{current} / {total}",
+  "target": "Ziel",
   "img": "Santa {current}/{total}",
   "momentTitle": "Tag {day} geschafft",
   "momentMeta": "{count} von 24 · guter Rhythmus",
