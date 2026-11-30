@@ -1601,6 +1601,60 @@
           }
         }
       ]
+    },
+    {
+      "id": "m3-pulse",
+      "name": {
+        "de": "Seitschritt-Pulse",
+        "en": "Side lunge pulse"
+      },
+      "description": {
+        "de": "Unten im seitlichen Ausfallschritt bleiben und ein paar Zentimeter auf und ab wippen. Dann Seite wechseln.",
+        "en": "Stay low in the side lunge and move up and down a few centimetres. Then switch sides."
+      },
+      "images": [
+        {
+          "src": "img/exercises/m3-1.svg",
+          "alt": {
+            "de": "Schritt 1: aufrecht stehen, Füße zusammen",
+            "en": "Step 1: stand tall, feet together"
+          }
+        },
+        {
+          "src": "img/exercises/m3-2.svg",
+          "alt": {
+            "de": "Schritt 2: großer Schritt zur Seite, dieses Knie beugen, dann zurück in die Mitte",
+            "en": "Step 2: take a big step to the side and bend that knee, then push back to the middle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m4-pulse",
+      "name": {
+        "de": "Brücken-Pulse",
+        "en": "Bridge pulse"
+      },
+      "description": {
+        "de": "Oben in der Brücke bleiben und die Hüfte ein paar Zentimeter auf und ab bewegen.",
+        "en": "Hold the bridge at the top and move your hips up and down a few centimetres."
+      },
+      "images": [
+        {
+          "src": "img/exercises/m4-1.svg",
+          "alt": {
+            "de": "Schritt 1: Rückenlage, Knie gebeugt, Füße flach, Arme neben dem Körper",
+            "en": "Step 1: lie on your back, knees bent, feet flat, arms by your sides"
+          }
+        },
+        {
+          "src": "img/exercises/m4-2.svg",
+          "alt": {
+            "de": "Schritt 2: Hüfte heben, bis Schultern, Hüfte und Knie eine Linie bilden, dann langsam senken",
+            "en": "Step 2: lift your hips until shoulders, hips and knees form a line, then lower slowly"
+          }
+        }
+      ]
     }
   ]
 }

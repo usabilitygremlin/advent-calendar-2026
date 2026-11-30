@@ -14,7 +14,7 @@ function cardsFor(app, day, mode) {
   if (day === LAST_DAY) {
     const r = content.day24(i18n.lang);
     if (!r) throw new Error('No content for day 24 yet');
-    return { name: r.name, cards: r.cards.map((c) => ({ title: c.name, story: c.story, amount: c.move, easier: c.easier, harder: c.harder, images: [] })) };
+    return { name: r.name, cards: r.cards.map((c) => ({ title: c.name, story: c.story, amount: c.move, easier: c.easier, harder: c.harder, images: c.images })) };
   }
   const r = content.routine(day, mode, i18n.lang);
   if (!r) throw new Error(`No ${mode} routine for day ${day} yet`);
