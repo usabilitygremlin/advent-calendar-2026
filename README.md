@@ -3,7 +3,7 @@
 **A bodyweight Advent calendar: 10 minutes of movement every day, 1–24 December 2026.**
 Ein Adventskalender mit 10 Minuten Bewegung pro Tag, auf Deutsch und Englisch.
 
-👉 **[Open the calendar](https://usabilitygremlin.github.io/feliz-navisquad/)**. It works best on your phone.
+👉 **[Open the calendar](https://usabilitygremlin.github.io/advent-calendar-2026/)**. It works best on your phone.
 
 ![A sleigh full of presents in the snow at night, next to the title Feliz Navisquad](img/og-image.png)
 
