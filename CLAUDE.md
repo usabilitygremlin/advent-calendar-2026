@@ -1,4 +1,4 @@
-# Feliz Navisquad
+# Advent Calendar 2026
 
 A mobile-first Advent calendar with a 10-minute bodyweight workout every day (1–24 December 2026), in German and English. Hosted on GitHub Pages and shared on LinkedIn. **Must be live by 1 December 2026.**
 
