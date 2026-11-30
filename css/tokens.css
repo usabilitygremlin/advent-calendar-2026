@@ -124,7 +124,7 @@
   --menu-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
 
   /* ----- Motion (from the prototype) ----- */
-  --dur-quick: 200ms;        /* toast in/out */
+  --dur-quick: 200ms;
   --dur-switch: 250ms;       /* mode switch thumb, card snap-back */
   --dur-land: 600ms;         /* landing bounce, snow puff, elf hop */
   --dur-fade-in: 800ms;      /* celebration messages */
@@ -136,7 +136,6 @@
   --dur-pulse-today: 2.4s;   /* today's present glow */
   --dur-takeoff: 2.6s;       /* sleigh take-off (finale) */
   --dur-sleigh-cross: 3s;    /* sleigh across the moon */
-  --dur-toast-visible: 3s;
   --ease-throw: cubic-bezier(0.3, 0.1, 0.3, 1);
   --ease-takeoff: cubic-bezier(0.5, 0, 0.75, 0);
   --ease-out: ease-out;

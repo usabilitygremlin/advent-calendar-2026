@@ -1,8 +1,8 @@
-/* The ⋯ menu on the calendar (ported from the prototype's .menu-wrap and .shelf).
+/* The ⋯ menu on the calendar (ported from the prototype's .menu-wrap).
    The panel itself (.fn-menu, __head, __item, __text) and the toggle are in base.css. */
 
 .menu-wrap { position: absolute; top: 60px; right: var(--space-3); z-index: 7; max-height: calc(100% - 72px); display: flex; }
-/* Scrolls when the open shelf doesn't fit (small phones before December: 24 locked days). */
+/* Scrolls when an open section doesn't fit (small phones). */
 .menu-wrap .fn-menu { max-height: 100%; overflow-y: auto; }
 .fn-menu__head .fn-link { min-width: 32px; min-height: 32px; justify-content: center; }
 .fn-menu__head .fn-link .fn-icon { width: 18px; height: 18px; }
@@ -10,14 +10,3 @@
 /* Full-width rows sit inside a scroll container, so draw their focus ring inside. */
 .fn-menu__item:focus-visible { outline-offset: -3px; }
 
-/* "Still in the workshop": locked days with their date; tap → "Opens on …" toast */
-.shelf { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; padding: 4px var(--space-4) var(--space-3); }
-.shelf button {
-  font: inherit; font-size: 12px; font-weight: 700;
-  color: var(--ink-secondary); background: var(--sky);
-  border: 1.5px dashed var(--window-locked-frame); border-radius: 10px;
-  padding: 8px 4px 6px;
-  display: flex; flex-direction: column; align-items: center; gap: 2px;
-  cursor: pointer;
-}
-.shelf button b { font-size: 15px; color: var(--ink); }

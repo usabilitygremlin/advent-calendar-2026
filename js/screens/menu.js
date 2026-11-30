@@ -1,39 +1,27 @@
 // The ⋯ menu on the calendar (ported from the prototype's renderCalendar menu part):
-// language, About, "Still in the workshop" shelf, health note.
-// Its state lives in the calendar view: { menu: true, section: 'about' | 'workshop' | 'health' | null }.
+// language, About, health note.
+// Its state lives in the calendar view: { menu: true, section: 'about' | 'health' | null }.
 
-import { lockedDays } from '../dates.js';
 import { icon } from '../icons.js';
 import { LANGS } from '../i18n.js';
-import { hideToast, toast } from '../toast.js';
 
 const SECTIONS = [
   { id: 'about', icon: 'info', label: 'about' },
-  { id: 'workshop', icon: 'lock', label: 'workshop' },
   { id: 'health', icon: 'heart', label: 'health' },
 ];
 
-function shelfHtml(i18n, now) {
-  const days = lockedDays(now);
-  if (!days.length) return `<p class="fn-menu__text">${i18n.t('workshopEmpty')}</p>`;
-  return `<div class="shelf">${days.map((d) => `<button data-act="shelf" data-day="${d}"
-      aria-label="${i18n.t('day', { day: d })}, ${i18n.t('opensOn', { date: i18n.formatDay(d) })}"><b>${d}</b>${i18n.t('shelfDate', { day: d })}</button>`).join('')}</div>`;
-}
-
-function sectionBody(id, i18n, now) {
-  if (id === 'about') return `<p class="fn-menu__text">${i18n.t('aboutText')}</p>`;
-  if (id === 'health') return `<p class="fn-menu__text">${i18n.t('healthText')}</p>`;
-  return shelfHtml(i18n, now);
+function sectionBody(id, i18n) {
+  return `<p class="fn-menu__text">${i18n.t(id === 'about' ? 'aboutText' : 'healthText')}</p>`;
 }
 
 /** The menu panel for `view` (empty string when the menu is closed). */
-export function menuHtml(view, i18n, now) {
+export function menuHtml(view, i18n) {
   if (!view.menu) return '';
   const sections = SECTIONS.map(({ id, icon: ic, label }) => {
     const open = view.section === id;
     return `<button class="fn-menu__item" data-act="menu-section" data-section="${id}"
         aria-expanded="${open}" aria-controls="menu-${id}">${icon(ic)}${i18n.t(label)}</button>
-      <div id="menu-${id}"${open ? '' : ' hidden'}>${open ? sectionBody(id, i18n, now) : ''}</div>`;
+      <div id="menu-${id}"${open ? '' : ' hidden'}>${open ? sectionBody(id, i18n) : ''}</div>`;
   }).join('');
   return `<div class="menu-wrap"><div class="fn-menu" id="menu" role="dialog" aria-modal="true" aria-labelledby="menu-title">
       <div class="fn-menu__head"><span id="menu-title">Advent Calendar 2026</span>
@@ -66,14 +54,8 @@ export function handleMenuAction(el, view, app) {
     }
     case 'lang':
       app.i18n.setLang(el.dataset.lang);
-      hideToast();
       calendar({ menu: true, section: view.section, focus: `[data-lang="${el.dataset.lang}"]` });
       return true;
-    case 'shelf': {
-      const day = Number(el.dataset.day);
-      toast('lock', app.i18n.t('opensOn', { date: app.i18n.formatDay(day) }));
-      return true;
-    }
     default:
       return false;
   }

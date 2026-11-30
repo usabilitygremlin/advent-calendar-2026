@@ -6,8 +6,6 @@
   "rideLabel": "Tag 24: Begleite den Weihnachtsmann bei seinem jährlichen Workout",
   "statusReady": "Geschenk {day} ist bereit · wirf es auf den Schlitten",
   "readyLabel": "Geschenk {day}, bereit. Nach oben wischen, tippen oder Enter drücken, um es auf den Schlitten zu werfen",
-  "workshop": "Noch in der Werkstatt",
-  "workshopEmpty": "Die Werkstatt ist leer. Alle Geschenke sind auf dem Schlitten.",
   "statusPre": "Startet am 1. Dezember - dann wartet das erste Workout",
   "preTitle": "Psst! Die Elfen schlafen noch. Komm am 1. Dezember wieder.",
   "preCountTomorrow": "Die Werkstatt öffnet morgen",
@@ -24,8 +22,6 @@
     "done": "auf dem Schlitten"
   },
   "day": "Tag {day}",
-  "opensOn": "Bereit am {date}",
-  "shelfDate": "{day}.12.",
   "menu": "Menü",
   "close": "Schließen",
   "language": "Sprache",

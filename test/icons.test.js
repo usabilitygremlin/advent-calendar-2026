@@ -15,7 +15,7 @@ test('every icon is a decorative 24×24 outline SVG with 2 px stroke', () => {
 });
 
 test('the icons the prototype uses are all there', () => {
-  for (const name of ['ellipsis', 'x', 'globe', 'info', 'lock', 'heart', 'flame', 'leaf', 'star',
+  for (const name of ['ellipsis', 'x', 'globe', 'info', 'heart', 'flame', 'leaf', 'star',
     'check', 'arrow-left', 'arrow-right', 'circle-alert', 'snowflake', 'refresh-cw']) {
     assert.ok(ICON_NAMES.includes(name), name);
   }
