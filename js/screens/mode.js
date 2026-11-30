@@ -103,6 +103,7 @@ export function renderMode(root, view, app) {
   };
   // Radio group: arrows move (and pick), Space/Enter pick the focused option.
   root.onkeydown = (e) => {
+    if (e.key === 'Escape') { e.preventDefault(); app.go({ name: 'calendar', focusDay: day }); return; } // like cards and menu
     const radio = e.target.closest?.('[role="radio"]');
     if (!radio) return;
     if (['ArrowLeft', 'ArrowUp'].includes(e.key)) { e.preventDefault(); set('moderate', true); }

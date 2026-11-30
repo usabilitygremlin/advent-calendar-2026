@@ -218,6 +218,17 @@ function bindThrow(root, app) {
   root.onpointercancel = end;
 }
 
+/** The open menu is a modal dialog: Tab / Shift+Tab wrap around inside it. */
+function keepFocusInMenu(root, e) {
+  const items = [...root.querySelectorAll('.fn-menu button')].filter((b) => !b.disabled && b.offsetParent !== null);
+  if (!items.length) return;
+  const first = items[0];
+  const last = items[items.length - 1];
+  const inside = root.querySelector('.fn-menu').contains(document.activeElement);
+  if (e.shiftKey && (document.activeElement === first || !inside)) { e.preventDefault(); last.focus(); }
+  else if (!e.shiftKey && (document.activeElement === last || !inside)) { e.preventDefault(); first.focus(); }
+}
+
 // Esc closes the menu wherever focus is (also on <body> after a tap on plain text).
 let escape = null;
 document.addEventListener('keydown', (e) => {
@@ -276,6 +287,7 @@ export function renderCalendar(root, view, app) {
   };
   escape = view.menu ? () => app.go({ name: 'calendar', focus: '.fn-menu-btn' }) : null;
   root.onkeydown = (e) => {
+    if (e.key === 'Tab' && view.menu) { keepFocusInMenu(root, e); return; }
     if (e.key !== 'Enter' && e.key !== ' ') return;
     const ready = e.target.closest?.('.gift-ready');
     // Native buttons handle Enter/Space themselves; only the SVG buttons need this.
