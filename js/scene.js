@@ -9,7 +9,7 @@ export const GIFT = Object.freeze({ w: 36, h: 30 });
 export const ROWS = Object.freeze([6, 5, 5, 4, 3]);
 export const SLOTS = ROWS.reduce((a, b) => a + b, 0);
 /** Where today's present waits (top-left corner), right of the presents in the snow. */
-export const TODAY_POS = Object.freeze([274, 404]);
+export const TODAY_POS = Object.freeze([280, 420]);
 /** Today's present (waiting, or done and waiting to be thrown) is drawn this much bigger. */
 export const TODAY_SCALE = 1.5;
 /** Missed presents lie in the snow at 80 % size. */

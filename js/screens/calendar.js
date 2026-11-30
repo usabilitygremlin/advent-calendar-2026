@@ -51,8 +51,10 @@ function giftSvg(i18n, modes, day, x, y, state, rot = 0, s = 1) {
 
 function throwHint(i18n, x, y, s = 1) {
   const cx = x + (GIFT.w * s) / 2;
+  // Near the right edge the label ends at the edge instead of centring on the arrow (German is long).
+  const label = cx + 56 > 356 ? 'x="356" text-anchor="end"' : `x="${cx}" text-anchor="middle"`;
   return `<g class="throw-hint" aria-hidden="true"><path d="M${cx} ${y - 14} l0 -22 M${cx - 7} ${y - 29} l7 -7 l7 7" fill="none" stroke="var(--moonlight)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-      <text x="${cx}" y="${y - 46}" text-anchor="middle" font-family="Figtree, sans-serif" font-weight="700" font-size="12" fill="var(--moonlight)">${i18n.t('swipeHint')}</text></g>`;
+      <text ${label} y="${y - 46}" font-family="Figtree, sans-serif" font-weight="700" font-size="12" fill="var(--moonlight)">${i18n.t('swipeHint')}</text></g>`;
 }
 
 const FIRS = [[20, 300, 96], [52, 300, 64], [334, 296, 104], [300, 300, 70]];
