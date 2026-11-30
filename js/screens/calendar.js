@@ -1,9 +1,9 @@
 // Calendar: the sleigh in the snow at night (ported from the prototype's renderCalendar,
-// sleighHtml, giftSvg, firSvg, ELF, flakes, finishDay, throwGift, puffAt and the pointer
+// sleighHtml, giftSvg, firSvg, flakes, finishDay, throwGift, puffAt and the pointer
 // handlers) and the day-24 ride (rideOpen branch of sleighHtml, bigSanta). The ⋯ menu is in menu.js.
 
 import { LAST_DAY, daysUntilStart, phase } from '../dates.js';
-import { GIFT, MISSED_SCALE, TODAY_POS, flick, sceneLayout, snowbank, throwDuration } from '../scene.js';
+import { GIFT, MISSED_SCALE, TODAY_POS, TODAY_SCALE, flick, sceneLayout, snowbank, throwDuration } from '../scene.js';
 import { icon } from '../icons.js';
 import { santaBig, santaSmall } from '../santa.js';
 import { handleMenuAction, menuHtml } from './menu.js';
@@ -33,25 +33,28 @@ function giftColors(day, state, modes) {
   return MODE_GIFT[modes[day] || (day % 2 ? 'moderate' : 'recovery')];
 }
 
-function giftSvg(i18n, modes, day, x, y, state, rot = 0) {
+function giftSvg(i18n, modes, day, x, y, state, rot = 0, s = 1) {
   const [c, r] = giftColors(day, state, modes);
-  const { w, h } = GIFT;
+  const w = GIFT.w * s;
+  const h = GIFT.h * s;
   const ready = state === 'ready';
   const label = ready ? i18n.t('readyLabel', { day }) : `${i18n.t('day', { day })}, ${i18n.t(`state.${state}`)}`;
   const glow = state === 'today' || ready
-    ? `<circle class="glow" cx="${x + w / 2}" cy="${y + h / 2}" r="34" fill="var(--moonlight)" opacity=".16"/>` : '';
+    ? `<circle class="glow" cx="${x + w / 2}" cy="${y + h / 2}" r="${34 * Math.sqrt(s)}" fill="var(--moonlight)" opacity=".16"/>` : '';
   return `<g class="gift gift-${state}"${ready ? '' : ' data-act="open"'} data-day="${day}" role="button" tabindex="0" aria-label="${label}"${rot ? ` transform="rotate(${rot} ${x + w / 2} ${y + h / 2})"` : ''}>
       ${glow}<rect class="box" x="${x}" y="${y}" width="${w}" height="${h}" rx="3" fill="${c}"/>
-      <rect x="${x + w / 2 - 3}" y="${y}" width="6" height="${h}" fill="${r}"/><rect x="${x}" y="${y + h * 0.42}" width="${w}" height="4" fill="${r}"/>
-      <path d="M${x + w / 2} ${y} q-8 -8 -11 -2 q4 4 11 2 q8 -8 11 -2 q-4 4 -11 2" fill="${r}"/>
-      <circle cx="${x + w - 8}" cy="${y + h - 8}" r="7.5" fill="var(--character-white)"/>
-      <text x="${x + w - 8}" y="${y + h - 5}" text-anchor="middle" font-family="Figtree, sans-serif" font-weight="800" font-size="9" fill="var(--sky)">${day}</text></g>`;
+      <rect x="${x + w / 2 - 3 * s}" y="${y}" width="${6 * s}" height="${h}" fill="${r}"/><rect x="${x}" y="${y + h * 0.42}" width="${w}" height="${4 * s}" fill="${r}"/>
+      <path d="M${x + w / 2} ${y} q${-8 * s} ${-8 * s} ${-11 * s} ${-2 * s} q${4 * s} ${4 * s} ${11 * s} ${2 * s} q${8 * s} ${-8 * s} ${11 * s} ${-2 * s} q${-4 * s} ${4 * s} ${-11 * s} ${2 * s}" fill="${r}"/>
+      <circle cx="${x + w - 8 * s}" cy="${y + h - 8 * s}" r="${7.5 * s}" fill="var(--character-white)"/>
+      <text x="${x + w - 8 * s}" y="${y + h - 5 * s}" text-anchor="middle" font-family="Figtree, sans-serif" font-weight="800" font-size="${9 * s}" fill="var(--sky)">${day}</text></g>`;
 }
 
-function throwHint(i18n, x, y) {
-  const cx = x + GIFT.w / 2;
+function throwHint(i18n, x, y, s = 1) {
+  const cx = x + (GIFT.w * s) / 2;
+  // Near the right edge the label ends at the edge instead of centring on the arrow (German is long).
+  const label = cx + 56 > 356 ? 'x="356" text-anchor="end"' : `x="${cx}" text-anchor="middle"`;
   return `<g class="throw-hint" aria-hidden="true"><path d="M${cx} ${y - 14} l0 -22 M${cx - 7} ${y - 29} l7 -7 l7 7" fill="none" stroke="var(--moonlight)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-      <text x="${cx}" y="${y - 46}" text-anchor="middle" font-family="Figtree, sans-serif" font-weight="700" font-size="12" fill="var(--moonlight)">${i18n.t('swipeHint')}</text></g>`;
+      <text ${label} y="${y - 46}" font-family="Figtree, sans-serif" font-weight="700" font-size="12" fill="var(--moonlight)">${i18n.t('swipeHint')}</text></g>`;
 }
 
 const FIRS = [[20, 300, 96], [52, 300, 64], [334, 296, 104], [300, 300, 70]];
@@ -66,19 +69,11 @@ function firSvg(x, base, h) {
   return out;
 }
 
-// The Moderate elf (bauble style) standing next to today's present.
-const ELF = `<g class="sl-elf" transform="translate(-10 0)" aria-hidden="true"><ellipse cx="342" cy="436" rx="11" ry="2.6" fill="var(--scene-shadow)" opacity=".14"/>
-    <path d="M338.4 429.9 L337.9 436 M345.6 429.9 L346.1 436" stroke="var(--elf-fir-deep)" stroke-width="3" stroke-linecap="round"/>
-    <path d="M331.8 419.7 Q326.7 423.8 329.8 427.8 M352.2 419.7 Q357.3 413.6 355.3 408.5" fill="none" stroke="var(--elf-fir)" stroke-width="3.4" stroke-linecap="round"/>
-    <circle cx="342" cy="421.2" r="10.2" fill="var(--elf-fir)"/><rect x="334.4" y="410" width="15.3" height="3.6" rx="1.7" fill="var(--elf-moderate)"/>
-    <circle cx="342" cy="404.9" r="6.3" fill="var(--character-skin)"/><circle cx="339.8" cy="404.4" r="1.1" fill="var(--character-ink)"/><circle cx="344.2" cy="404.4" r="1.1" fill="var(--character-ink)"/>
-    <path d="M335.7 401.8 Q340 386 351.2 389.1 Q345.1 394.2 348.3 401.8 Z" fill="var(--elf-fir)"/><circle cx="351.7" cy="389.1" r="2" fill="var(--character-bell)"/></g>`;
-
 const SLEIGH_BODY = 'M52 362 L262 362 Q300 362 302 322 L302 300 L272 300 L272 324 Q272 338 256 338 L52 338 Z';
 
 /**
- * The scene. `opts.ride`: day 24 waits (big Santa instead of the elf, sleigh pulses in brass and
- * is a button). `opts.takeoff`: Santa rides on the sleigh, no elf, no waiting presents.
+ * The scene. `opts.ride`: day 24 waits (big Santa next to the sleigh, sleigh pulses in brass and
+ * is a button). `opts.takeoff`: Santa rides on the sleigh, no waiting presents.
  */
 export function sleighSvg(i18n, L, modes, pending, opts = {}) {
   const { ride = false, takeoff = false } = opts;
@@ -89,12 +84,11 @@ export function sleighSvg(i18n, L, modes, pending, opts = {}) {
     const [x, y] = L.pos[d];
     return `<g transform="translate(${x} ${y}) scale(${MISSED_SCALE}) translate(${-x} ${-y})">${giftSvg(i18n, modes, d, x, y, 'missed', i % 2 ? 4 : -4)}</g>`;
   }).join('');
-  if (L.today !== null && !takeoff) ground += giftSvg(i18n, modes, L.today, ...L.pos[L.today], 'today');
-  if (pending && !takeoff) ground += giftSvg(i18n, modes, pending.day, ...pending.from, 'ready') + throwHint(i18n, ...pending.from);
+  if (L.today !== null && !takeoff) ground += giftSvg(i18n, modes, L.today, ...L.pos[L.today], 'today', 0, TODAY_SCALE);
+  if (pending && !takeoff) ground += giftSvg(i18n, modes, pending.day, ...pending.from, 'ready', 0, pending.scale) + throwHint(i18n, ...pending.from, pending.scale);
   const rideAttrs = ride ? ` data-act="ride" role="button" tabindex="0" aria-label="${i18n.t('rideLabel')}"` : '';
-  let front = ELF;
-  if (takeoff) front = '';
-  else if (ride) front = `<g class="ride-santa" data-act="ride">${santaBig(262, 378, 46)}</g>`;
+  let front = '';
+  if (ride && !takeoff) front = `<g class="ride-santa" data-act="ride">${santaBig(262, 378, 46)}</g>`;
   return `<svg class="sl-svg" viewBox="0 140 360 360" preserveAspectRatio="xMidYMax meet" role="group" aria-label="${i18n.t('tagline')}">
       <path d="M-200 330 Q180 296 560 330 L560 520 L-200 520 Z" fill="var(--track)"/>
       ${FIRS.map(([x, b, h]) => firSvg(x, b, h)).join('')}
@@ -125,9 +119,12 @@ function countdown(i18n, now) {
  * sleigh (`app.pending`). Leaving the calendar drops `pending`; the present is loaded anyway.
  */
 export function finishDay(app, day, mode) {
-  const from = sceneLayout(app.now(), { done: app.storage.done }).pos[day] || [...TODAY_POS];
+  const L = sceneLayout(app.now(), { done: app.storage.done });
+  const isMissed = L.missed.includes(day);
+  const from = isMissed ? L.pos[day] : [...TODAY_POS];
+  const scale = isMissed ? 1 : TODAY_SCALE; // today's present is the big one
   const isNew = app.storage.markDone(day, day < LAST_DAY ? mode : undefined);
-  app.pending = isNew && day < LAST_DAY ? { day, from } : null;
+  app.pending = isNew && day < LAST_DAY ? { day, from, scale } : null;
 }
 
 function puffAt(root, cx, cy) {
@@ -147,7 +144,7 @@ function puffAt(root, cx, cy) {
 function throwGift(root, app, g, dx, dy, power) {
   if (!app.pending || g.dataset.thrown) return; // never double-load
   g.dataset.thrown = '1';
-  const { day, from } = app.pending;
+  const { day, from, scale } = app.pending;
   const to = sceneLayout(app.now(), { done: app.storage.done }).pos[day];
   const reduced = reducedMotion();
   let landed = false;
@@ -159,26 +156,25 @@ function throwGift(root, app, g, dx, dy, power) {
     app.go({ name: 'calendar', focusDay: day });
     if (reduced) return;
     puffAt(root, to[0] + GIFT.w / 2, to[1] + GIFT.h);
-    root.querySelector('.sl-elf')?.animate(
-      [{ transform: 'translate(-10px,0)' }, { transform: 'translate(-10px,-10px)', offset: 0.3 }, { transform: 'translate(-10px,0)' }],
-      { duration: 600, easing: 'ease-out' },
-    );
   };
   if (reduced) { land(); return; } // no flight: it appears on the sleigh
 
   root.querySelector('.throw-hint')?.remove();
-  const tx = to[0] - from[0];
-  const ty = to[1] - from[1];
+  // Centre to centre: the present shrinks from `scale` to slot size on the way.
+  const tx = to[0] + GIFT.w / 2 - (from[0] + (GIFT.w * scale) / 2);
+  const ty = to[1] + GIFT.h / 2 - (from[1] + (GIFT.h * scale) / 2);
+  const k = 1 / scale;
+  const mid = (1 + k) / 2;
   const lift = 50 + 70 * Math.min(1, power);
   const duration = throwDuration(power);
   g.style.transformBox = 'fill-box';
   g.style.transformOrigin = 'center';
   const a = g.animate([
-    { transform: `translate(${dx}px, ${dy}px) rotate(0deg)` },
-    { transform: `translate(${(dx + tx) * 0.5}px, ${Math.min(dy, ty) - lift}px) rotate(-18deg)`, offset: 0.5 },
-    { transform: `translate(${tx}px, ${ty - 6}px) rotate(4deg)`, offset: 0.86 },
-    { transform: `translate(${tx}px, ${ty + 3}px) rotate(0deg)`, offset: 0.94 },
-    { transform: `translate(${tx}px, ${ty}px) rotate(0deg)` },
+    { transform: `translate(${dx}px, ${dy}px) rotate(0deg) scale(1)` },
+    { transform: `translate(${(dx + tx) * 0.5}px, ${Math.min(dy, ty) - lift}px) rotate(-18deg) scale(${mid})`, offset: 0.5 },
+    { transform: `translate(${tx}px, ${ty - 6}px) rotate(4deg) scale(${k})`, offset: 0.86 },
+    { transform: `translate(${tx}px, ${ty + 3}px) rotate(0deg) scale(${k})`, offset: 0.94 },
+    { transform: `translate(${tx}px, ${ty}px) rotate(0deg) scale(${k})` },
   ], { duration, easing: 'cubic-bezier(.3,.1,.3,1)', fill: 'forwards' });
   a.onfinish = land;
   setTimeout(land, duration + 200); // safety net if onfinish doesn't fire (tab hidden etc.)
