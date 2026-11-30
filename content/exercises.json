@@ -143,6 +143,33 @@
       ]
     },
     {
+      "id": "o6",
+      "name": {
+        "de": "Windmühle",
+        "en": "Toe-touch windmill"
+      },
+      "description": {
+        "de": "Breiter Stand, Arme seitlich. Mit einer Hand zum gegenüberliegenden Fuß greifen, der andere Arm zeigt nach oben. Seite wechseln. Gebeugte Knie sind okay.",
+        "en": "Wide stance, arms out. Reach one hand down to the opposite foot, the other arm up. Swap sides. Bent knees are fine."
+      },
+      "images": [
+        {
+          "src": "img/exercises/o6-1.svg",
+          "alt": {
+            "de": "Schritt 1: breiter Stand, eine Hand zum gegenüberliegenden Fuß, der andere Arm nach oben",
+            "en": "Step 1: wide stance, reach one hand down to the opposite foot, the other arm up"
+          }
+        },
+        {
+          "src": "img/exercises/o6-2.svg",
+          "alt": {
+            "de": "Schritt 2: Seite wechseln; gebeugte Knie sind in Ordnung",
+            "en": "Step 2: swap sides; bent knees are fine"
+          }
+        }
+      ]
+    },
+    {
       "id": "m1",
       "name": {
         "de": "Kniebeuge",
@@ -197,6 +224,33 @@
       ]
     },
     {
+      "id": "m3",
+      "name": {
+        "de": "Seitlicher Ausfallschritt",
+        "en": "Side lunge"
+      },
+      "description": {
+        "de": "Großer Schritt zur Seite, dieses Knie beugen, zurück zur Mitte drücken.",
+        "en": "Big step to the side, bend that knee, push back to the middle."
+      },
+      "images": [
+        {
+          "src": "img/exercises/m3-1.svg",
+          "alt": {
+            "de": "Schritt 1: aufrecht stehen, Füße zusammen",
+            "en": "Step 1: stand tall, feet together"
+          }
+        },
+        {
+          "src": "img/exercises/m3-2.svg",
+          "alt": {
+            "de": "Schritt 2: großer Schritt zur Seite, dieses Knie beugen, dann zurück in die Mitte",
+            "en": "Step 2: take a big step to the side and bend that knee, then push back to the middle"
+          }
+        }
+      ]
+    },
+    {
       "id": "m4",
       "name": {
         "de": "Brücke",
@@ -246,6 +300,33 @@
           "alt": {
             "de": "Schritt 2: auf die Zehenspitzen hochdrücken, dann langsam senken",
             "en": "Step 2: rise onto your toes, then lower slowly"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m6",
+      "name": {
+        "de": "Wandsitzen",
+        "en": "Wall sit"
+      },
+      "description": {
+        "de": "Rücken an die Wand, nach unten gleiten, bis die Knie gebeugt sind, halten.",
+        "en": "Back against the wall, slide down until your knees are bent, hold."
+      },
+      "images": [
+        {
+          "src": "img/exercises/m6-1.svg",
+          "alt": {
+            "de": "Schritt 1: mit dem Rücken an die Wand stellen",
+            "en": "Step 1: stand with your back against the wall"
+          }
+        },
+        {
+          "src": "img/exercises/m6-2.svg",
+          "alt": {
+            "de": "Schritt 2: nach unten rutschen, bis die Knie gebeugt sind, und halten",
+            "en": "Step 2: slide down until your knees are bent and hold"
           }
         }
       ]
@@ -408,6 +489,40 @@
           "alt": {
             "de": "Schritt 2: Arme und Beine leicht vom Boden heben, dann senken",
             "en": "Step 2: lift arms and legs a little off the floor, then lower"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m13",
+      "name": {
+        "de": "Bergsteiger",
+        "en": "Mountain climbers"
+      },
+      "description": {
+        "de": "Im hohen Stütz ein Knie zur Brust ziehen, dann das andere. Langsam oder schnell.",
+        "en": "In a high plank, bring one knee to your chest, then the other. Slow or fast."
+      },
+      "images": [
+        {
+          "src": "img/exercises/m13-1.svg",
+          "alt": {
+            "de": "Schritt 1: hoher Stütz, Hände unter den Schultern",
+            "en": "Step 1: high plank, hands under the shoulders"
+          }
+        },
+        {
+          "src": "img/exercises/m13-2.svg",
+          "alt": {
+            "de": "Schritt 2: ein Knie Richtung Brust ziehen",
+            "en": "Step 2: bring one knee towards your chest"
+          }
+        },
+        {
+          "src": "img/exercises/m13-3.svg",
+          "alt": {
+            "de": "Schritt 3: dann das andere; langsam oder schnell",
+            "en": "Step 3: then the other one; slow or fast"
           }
         }
       ]
@@ -623,6 +738,148 @@
       ]
     },
     {
+      "id": "m21",
+      "name": {
+        "de": "Knicks-Ausfallschritt",
+        "en": "Curtsy lunge"
+      },
+      "description": {
+        "de": "Einen Fuß schräg hinter den anderen setzen, beide Knie beugen wie bei einem Knicks, zurück. Bein wechseln.",
+        "en": "Step one foot diagonally behind the other, bend both knees as in a curtsy, step back. Switch."
+      },
+      "images": [
+        {
+          "src": "img/exercises/m21-1.svg",
+          "alt": {
+            "de": "Schritt 1: aufrecht stehen, Arme neben dem Körper",
+            "en": "Step 1: stand tall, arms by your sides"
+          }
+        },
+        {
+          "src": "img/exercises/m21-2.svg",
+          "alt": {
+            "de": "Schritt 2: einen Fuß diagonal hinter den anderen setzen und beide Knie beugen, wie bei einem Knicks",
+            "en": "Step 2: step one foot diagonally behind the other and bend both knees, as in a curtsy"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m22",
+      "name": {
+        "de": "Hydrant",
+        "en": "Fire hydrant"
+      },
+      "description": {
+        "de": "Im Vierfüßlerstand ein gebeugtes Knie zur Seite heben wie eine Tür, die aufgeht, senken. Bein wechseln.",
+        "en": "On all fours, lift one bent knee out to the side like a door opening, lower. Switch."
+      },
+      "images": [
+        {
+          "src": "img/exercises/m22-1.svg",
+          "alt": {
+            "de": "Schritt 1: Vierfüßlerstand, Hände unter den Schultern, Knie unter der Hüfte",
+            "en": "Step 1: on all fours, hands under the shoulders, knees under the hips"
+          }
+        },
+        {
+          "src": "img/exercises/m22-2.svg",
+          "alt": {
+            "de": "Schritt 2: ein gebeugtes Knie wie eine sich öffnende Tür zur Seite heben, dann senken",
+            "en": "Step 2: lift one bent knee out to the side like a door opening, then lower"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m23",
+      "name": {
+        "de": "Regenbogen",
+        "en": "Rainbows"
+      },
+      "description": {
+        "de": "Im Vierfüßlerstand ein Bein gestreckt nach hinten. In einem großen Bogen zur anderen Seite und zurück führen, die Zehen tippen an jedem Ende auf den Boden. Bein wechseln.",
+        "en": "On all fours, one leg straight back. Sweep it in a big arc over to the other side and back, toes tapping the floor at each end. Switch."
+      },
+      "images": [
+        {
+          "src": "img/exercises/m23-1.svg",
+          "alt": {
+            "de": "Schritt 1: Vierfüßlerstand, ein Bein gestreckt nach hinten, Zehen tippen auf der anderen Seite auf",
+            "en": "Step 1: on all fours, one leg straight back, toes tap the floor on the far side"
+          }
+        },
+        {
+          "src": "img/exercises/m23-2.svg",
+          "alt": {
+            "de": "Schritt 2: das Bein in einem großen Bogen nach oben führen",
+            "en": "Step 2: sweep the leg up in a big arc"
+          }
+        },
+        {
+          "src": "img/exercises/m23-3.svg",
+          "alt": {
+            "de": "Schritt 3: auf dieser Seite auftippen, dann zurückschwingen",
+            "en": "Step 3: tap the toes on this side, then sweep back"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m24",
+      "name": {
+        "de": "Breiter Liegestütz",
+        "en": "Wide push-up"
+      },
+      "description": {
+        "de": "Wie ein Liegestütz, aber die Hände viel weiter als schulterbreit, wie ein Schneepflug. Leichter: Knie am Boden.",
+        "en": "Like a push-up, but hands much wider than the shoulders, like a snowplough. Easier: knees down."
+      },
+      "images": [
+        {
+          "src": "img/exercises/m24-1.svg",
+          "alt": {
+            "de": "Schritt 1: Hände deutlich breiter als die Schultern, Körper gerade (leichter: Knie am Boden)",
+            "en": "Step 1: hands much wider than the shoulders, body straight (easier: knees down)"
+          }
+        },
+        {
+          "src": "img/exercises/m24-2.svg",
+          "alt": {
+            "de": "Schritt 2: Ellbogen zur Seite beugen und absenken, dann hochdrücken",
+            "en": "Step 2: bend the elbows out to the sides to lower, then push up"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m25",
+      "name": {
+        "de": "Enger Liegestütz",
+        "en": "Close push-up"
+      },
+      "description": {
+        "de": "Wie ein Liegestütz, aber die Hände unter der Brust und die Ellbogen eng am Körper. Leichter: Knie am Boden.",
+        "en": "Like a push-up, but hands under your chest and elbows brushing your sides. Easier: knees down."
+      },
+      "images": [
+        {
+          "src": "img/exercises/m25-1.svg",
+          "alt": {
+            "de": "Schritt 1: Hände unter der Brust, Arme gestreckt (leichter: Knie am Boden)",
+            "en": "Step 1: hands under your chest, arms straight (easier: knees down)"
+          }
+        },
+        {
+          "src": "img/exercises/m25-2.svg",
+          "alt": {
+            "de": "Schritt 2: absenken, die Ellbogen streifen die Seiten, dann hochdrücken",
+            "en": "Step 2: lower with the elbows brushing your sides, then push up"
+          }
+        }
+      ]
+    },
+    {
       "id": "m26",
       "name": {
         "de": "Trizeps-Dips am Boden",
@@ -645,6 +902,40 @@
           "alt": {
             "de": "Schritt 2: Ellbogen beugen und absenken, dann wieder strecken",
             "en": "Step 2: bend your elbows to lower, then straighten them"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m27",
+      "name": {
+        "de": "Unterarmstütz hoch und runter",
+        "en": "Plank up-downs"
+      },
+      "description": {
+        "de": "Aus dem Unterarmstütz erst auf eine Hand, dann auf die andere hochdrücken; Arm für Arm wieder absenken. Auf den Knien ist okay.",
+        "en": "From a forearm plank, push up onto one hand, then the other; go back down one arm at a time. On knees is fine."
+      },
+      "images": [
+        {
+          "src": "img/exercises/m27-1.svg",
+          "alt": {
+            "de": "Schritt 1: Unterarmstütz (auf den Knien ist in Ordnung)",
+            "en": "Step 1: forearm plank (on knees is fine)"
+          }
+        },
+        {
+          "src": "img/exercises/m27-2.svg",
+          "alt": {
+            "de": "Schritt 2: auf eine Hand hochdrücken",
+            "en": "Step 2: push up onto one hand"
+          }
+        },
+        {
+          "src": "img/exercises/m27-3.svg",
+          "alt": {
+            "de": "Schritt 3: dann die andere Hand, und Arm für Arm wieder runter",
+            "en": "Step 3: then the other hand, and go back down one arm at a time"
           }
         }
       ]
