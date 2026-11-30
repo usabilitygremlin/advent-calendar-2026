@@ -35,7 +35,7 @@ test('day 1 resolves from JSON in both modes and languages', () => {
   const rec = c.routine(1, 'recovery', 'de');
   assert.equal(rec.name, 'Sanfter Start');
   assert.equal(rec.exercises[0].name, 'Seitliche Nackendehnung');
-  assert.equal(c.routine(6, 'moderate', 'en'), null);
+  assert.equal(c.routine(9, 'moderate', 'en'), null);
   assert.equal(c.day24('en').cards.length, 5);
   assert.equal(c.day24('de').cards[0].name, 'Den Schlitten beladen');
 });
@@ -95,7 +95,7 @@ test('createContent fails fast on invalid content', () => {
 test('the script passes on the repo and exits non-zero with a clear message on broken content', () => {
   const script = fileURLToPath(new URL('../scripts/validate-content.mjs', import.meta.url));
   const ok = execFileSync(process.execPath, [script], { encoding: 'utf8' });
-  assert.match(ok, /✔ Content is valid\.\n {2}Days without content yet: 6–23/);
+  assert.match(ok, /✔ Content is valid\.\n {2}Days without content yet: 9–23/);
 
   const dir = mkdtempSync(join(tmpdir(), 'fn-content-'));
   try {

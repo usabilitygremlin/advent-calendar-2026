@@ -517,6 +517,326 @@
         ]
       }
     },
+    "6": {
+      "moderate": {
+        "name": {
+          "de": "Werkstatt-Arme",
+          "en": "Workshop arms"
+        },
+        "exercises": [
+          {
+            "id": "o6",
+            "amount": {
+              "de": "8 pro Seite",
+              "en": "8 per side"
+            }
+          },
+          {
+            "id": "m24",
+            "amount": {
+              "de": "6 Wdh.",
+              "en": "6 reps"
+            }
+          },
+          {
+            "id": "m28",
+            "amount": {
+              "de": "je 6",
+              "en": "6 of each"
+            }
+          },
+          {
+            "id": "m27",
+            "amount": {
+              "de": "20 s",
+              "en": "20 s"
+            }
+          },
+          {
+            "id": "m26",
+            "amount": {
+              "de": "8 Wdh.",
+              "en": "8 reps"
+            }
+          },
+          {
+            "id": "m16",
+            "amount": {
+              "de": "4 Wdh.",
+              "en": "4 reps"
+            }
+          }
+        ]
+      },
+      "recovery": {
+        "name": {
+          "de": "Müdes Rentier",
+          "en": "Sleepy reindeer"
+        },
+        "exercises": [
+          {
+            "id": "r4",
+            "amount": {
+              "de": "30 s pro Seite",
+              "en": "30 s per side"
+            }
+          },
+          {
+            "id": "r5",
+            "amount": {
+              "de": "45 s",
+              "en": "45 s"
+            }
+          },
+          {
+            "id": "r8",
+            "amount": {
+              "de": "45 s pro Seite",
+              "en": "45 s per side"
+            }
+          },
+          {
+            "id": "r16",
+            "amount": {
+              "de": "45 s pro Seite",
+              "en": "45 s per side"
+            }
+          },
+          {
+            "id": "r17",
+            "amount": {
+              "de": "45 s",
+              "en": "45 s"
+            }
+          },
+          {
+            "id": "r20",
+            "amount": {
+              "de": "2 Min.",
+              "en": "2 min"
+            }
+          }
+        ]
+      }
+    },
+    "7": {
+      "moderate": {
+        "name": {
+          "de": "Vierfüßler-Trio",
+          "en": "All-fours trio"
+        },
+        "exercises": [
+          {
+            "id": "o1",
+            "amount": {
+              "de": "5 je Richtung pro Bein",
+              "en": "5 each way per leg"
+            }
+          },
+          {
+            "id": "m7",
+            "amount": {
+              "de": "8 pro Bein",
+              "en": "8 per leg"
+            }
+          },
+          {
+            "id": "m22",
+            "amount": {
+              "de": "8 pro Bein",
+              "en": "8 per leg"
+            }
+          },
+          {
+            "id": "m23",
+            "amount": {
+              "de": "5 pro Bein",
+              "en": "5 per leg"
+            }
+          },
+          {
+            "id": "m1",
+            "amount": {
+              "de": "10 Wdh.",
+              "en": "10 reps"
+            }
+          },
+          {
+            "id": "m21",
+            "amount": {
+              "de": "6 pro Bein",
+              "en": "6 per leg"
+            }
+          },
+          {
+            "id": "m4",
+            "amount": {
+              "de": "10 Wdh.",
+              "en": "10 reps"
+            }
+          }
+        ]
+      },
+      "recovery": {
+        "name": {
+          "de": "Weicher Schnee",
+          "en": "Soft snow"
+        },
+        "exercises": [
+          {
+            "id": "r6",
+            "amount": {
+              "de": "30 s pro Seite",
+              "en": "30 s per side"
+            }
+          },
+          {
+            "id": "r7",
+            "amount": {
+              "de": "30 s pro Seite",
+              "en": "30 s per side"
+            }
+          },
+          {
+            "id": "r9",
+            "amount": {
+              "de": "45 s",
+              "en": "45 s"
+            }
+          },
+          {
+            "id": "r18",
+            "amount": {
+              "de": "45 s pro Seite",
+              "en": "45 s per side"
+            }
+          },
+          {
+            "id": "r19",
+            "amount": {
+              "de": "45 s",
+              "en": "45 s"
+            }
+          },
+          {
+            "id": "r20",
+            "amount": {
+              "de": "2 Min.",
+              "en": "2 min"
+            }
+          }
+        ]
+      }
+    },
+    "8": {
+      "moderate": {
+        "name": {
+          "de": "Elfen-Zirkel",
+          "en": "Elf circuit"
+        },
+        "exercises": [
+          {
+            "id": "o2",
+            "amount": {
+              "de": "8 pro Seite",
+              "en": "8 per side"
+            }
+          },
+          {
+            "id": "m2",
+            "amount": {
+              "de": "8 pro Bein",
+              "en": "8 per leg"
+            }
+          },
+          {
+            "id": "m22",
+            "amount": {
+              "de": "10 pro Bein",
+              "en": "10 per leg"
+            }
+          },
+          {
+            "id": "m9",
+            "amount": {
+              "de": "8 pro Seite",
+              "en": "8 per side"
+            }
+          },
+          {
+            "id": "m19",
+            "amount": {
+              "de": "30 s",
+              "en": "30 s"
+            }
+          },
+          {
+            "id": "m26",
+            "amount": {
+              "de": "10 Wdh.",
+              "en": "10 reps"
+            }
+          },
+          {
+            "id": "m16",
+            "amount": {
+              "de": "5 Wdh.",
+              "en": "5 reps"
+            }
+          }
+        ]
+      },
+      "recovery": {
+        "name": {
+          "de": "Am Kamin",
+          "en": "Fireside"
+        },
+        "exercises": [
+          {
+            "id": "r1",
+            "amount": {
+              "de": "30 s pro Seite",
+              "en": "30 s per side"
+            }
+          },
+          {
+            "id": "r2",
+            "amount": {
+              "de": "45 s",
+              "en": "45 s"
+            }
+          },
+          {
+            "id": "r10",
+            "amount": {
+              "de": "60 s",
+              "en": "60 s"
+            }
+          },
+          {
+            "id": "r13",
+            "amount": {
+              "de": "45 s",
+              "en": "45 s"
+            }
+          },
+          {
+            "id": "r14",
+            "amount": {
+              "de": "45 s pro Seite",
+              "en": "45 s per side"
+            }
+          },
+          {
+            "id": "r20",
+            "amount": {
+              "de": "2 Min.",
+              "en": "2 min"
+            }
+          }
+        ]
+      }
+    },
     "24": {
       "day24": {
         "name": {
