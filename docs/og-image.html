@@ -40,7 +40,7 @@
       // 1200 × 630 frame with the sleigh on the right, next to the text.
       .replace('viewBox="0 140 360 360"', 'viewBox="-420 70 780 410"')
       // Snow ground across the whole width (the app's ground starts at x = -200).
-      .replace('M-200 330 Q180 296 560 330 L560 520 L-200 520 Z', 'M-700 340 Q-260 300 180 310 Q380 314 560 330 L560 600 L-700 600 Z');
+      .replace('M-3000 580.5 L-200 330 Q180 296 560 330 L3360 580.5 L3360 700 L-3000 700 Z', 'M-700 340 Q-260 300 180 310 Q380 314 560 330 L560 600 L-700 600 Z');
     document.getElementById('scene').innerHTML = svg;
 
     // A few fixed snowflakes (no randomness, so the image is reproducible).
