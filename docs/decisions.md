@@ -3,7 +3,7 @@
 Copied from the PRD, which lives in the owner's Claude project and isn't reachable from here. If something isn't covered here or in `prototype.html`, ask the owner.
 
 ## Basics
-- Name / repo: **Feliz Navisquad** (`feliz-navisquad`). Final name must be fixed before the link is shared (1 Dec): renaming the repo breaks its GitHub Pages URL (no redirect).
+- Name / repo: **Feliz Navisquad** (`advent-calendar-2026`). Final name must be fixed before the link is shared (1 Dec): renaming the repo breaks its GitHub Pages URL (no redirect).
 - Audience: owner + 2–3 friends; public on GitHub Pages, shared on LinkedIn (link preview only).
 - Content: bodyweight only; two modes per day: **Recovery** (stretching/yoga) and **Moderate**.
 - Story: the elves train and load Santa's sleigh all December; on the 24th the boss (Santa) shows up for his once-a-year workout, the sleigh run.
