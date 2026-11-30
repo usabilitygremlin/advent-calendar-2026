@@ -837,6 +837,435 @@
         ]
       }
     },
+    "9": {
+      "moderate": {
+        "name": {
+          "de": "Liegestütz-Leiter",
+          "en": "Push-up ladder"
+        },
+        "exercises": [
+          {
+            "id": "o3",
+            "amount": {
+              "de": "10 Wdh.",
+              "en": "10 reps"
+            }
+          },
+          {
+            "id": "m24",
+            "amount": {
+              "de": "8 Wdh.",
+              "en": "8 reps"
+            }
+          },
+          {
+            "id": "m25",
+            "amount": {
+              "de": "6 Wdh.",
+              "en": "6 reps"
+            }
+          },
+          {
+            "id": "m14-slow",
+            "amount": {
+              "de": "4 Wdh.",
+              "en": "4 reps"
+            }
+          },
+          {
+            "id": "m28",
+            "amount": {
+              "de": "je 8",
+              "en": "8 of each"
+            }
+          },
+          {
+            "id": "m26",
+            "amount": {
+              "de": "10 Wdh.",
+              "en": "10 reps"
+            }
+          },
+          {
+            "id": "m15",
+            "amount": {
+              "de": "10 pro Seite",
+              "en": "10 per side"
+            }
+          }
+        ]
+      },
+      "recovery": {
+        "name": {
+          "de": "Sternennacht",
+          "en": "Starry night"
+        },
+        "exercises": [
+          {
+            "id": "r3",
+            "amount": {
+              "de": "30 s",
+              "en": "30 s"
+            }
+          },
+          {
+            "id": "r4",
+            "amount": {
+              "de": "30 s pro Seite",
+              "en": "30 s per side"
+            }
+          },
+          {
+            "id": "r11",
+            "amount": {
+              "de": "45 s pro Seite",
+              "en": "45 s per side"
+            }
+          },
+          {
+            "id": "r15",
+            "amount": {
+              "de": "60 s",
+              "en": "60 s"
+            }
+          },
+          {
+            "id": "r16",
+            "amount": {
+              "de": "45 s pro Seite",
+              "en": "45 s per side"
+            }
+          },
+          {
+            "id": "r20",
+            "amount": {
+              "de": "2 Min.",
+              "en": "2 min"
+            }
+          }
+        ]
+      }
+    },
+    "10": {
+      "moderate": {
+        "name": {
+          "de": "Ausfallschritt-Leiter",
+          "en": "Lunge ladder"
+        },
+        "exercises": [
+          {
+            "id": "o4",
+            "amount": {
+              "de": "10 pro Bein",
+              "en": "10 per leg"
+            }
+          },
+          {
+            "id": "m2",
+            "amount": {
+              "de": "8 pro Bein",
+              "en": "8 per leg"
+            }
+          },
+          {
+            "id": "m21",
+            "amount": {
+              "de": "8 pro Bein",
+              "en": "8 per leg"
+            }
+          },
+          {
+            "id": "m21-pulse",
+            "amount": {
+              "de": "15 s pro Bein",
+              "en": "15 s per leg"
+            }
+          },
+          {
+            "id": "m4",
+            "amount": {
+              "de": "12 Wdh.",
+              "en": "12 reps"
+            }
+          },
+          {
+            "id": "m5",
+            "amount": {
+              "de": "15 Wdh.",
+              "en": "15 reps"
+            }
+          },
+          {
+            "id": "m3",
+            "amount": {
+              "de": "8 pro Seite",
+              "en": "8 per side"
+            }
+          }
+        ]
+      },
+      "recovery": {
+        "name": {
+          "de": "Eisblumen",
+          "en": "Frosty window"
+        },
+        "exercises": [
+          {
+            "id": "r5",
+            "amount": {
+              "de": "45 s",
+              "en": "45 s"
+            }
+          },
+          {
+            "id": "r6",
+            "amount": {
+              "de": "30 s pro Seite",
+              "en": "30 s per side"
+            }
+          },
+          {
+            "id": "r12",
+            "amount": {
+              "de": "90 s",
+              "en": "90 s"
+            }
+          },
+          {
+            "id": "r17",
+            "amount": {
+              "de": "45 s",
+              "en": "45 s"
+            }
+          },
+          {
+            "id": "r18",
+            "amount": {
+              "de": "45 s pro Seite",
+              "en": "45 s per side"
+            }
+          },
+          {
+            "id": "r20",
+            "amount": {
+              "de": "2 Min.",
+              "en": "2 min"
+            }
+          }
+        ]
+      }
+    },
+    "11": {
+      "moderate": {
+        "name": {
+          "de": "Eiszapfentag",
+          "en": "Icicle day"
+        },
+        "exercises": [
+          {
+            "id": "o5",
+            "amount": {
+              "de": "30 s",
+              "en": "30 s"
+            }
+          },
+          {
+            "id": "m8",
+            "amount": {
+              "de": "30 s",
+              "en": "30 s"
+            }
+          },
+          {
+            "id": "m17",
+            "amount": {
+              "de": "10 pro Seite",
+              "en": "10 per side"
+            }
+          },
+          {
+            "id": "m19",
+            "amount": {
+              "de": "30 s",
+              "en": "30 s"
+            }
+          },
+          {
+            "id": "m13",
+            "amount": {
+              "de": "30 s, langsam",
+              "en": "30 s, slow"
+            }
+          },
+          {
+            "id": "m20",
+            "amount": {
+              "de": "12 Wdh.",
+              "en": "12 reps"
+            }
+          }
+        ]
+      },
+      "recovery": {
+        "name": {
+          "de": "Wolldecke",
+          "en": "Wool blanket"
+        },
+        "exercises": [
+          {
+            "id": "r1",
+            "amount": {
+              "de": "30 s pro Seite",
+              "en": "30 s per side"
+            }
+          },
+          {
+            "id": "r7",
+            "amount": {
+              "de": "30 s pro Seite",
+              "en": "30 s per side"
+            }
+          },
+          {
+            "id": "r8",
+            "amount": {
+              "de": "45 s pro Seite",
+              "en": "45 s per side"
+            }
+          },
+          {
+            "id": "r13",
+            "amount": {
+              "de": "45 s",
+              "en": "45 s"
+            }
+          },
+          {
+            "id": "r19",
+            "amount": {
+              "de": "45 s",
+              "en": "45 s"
+            }
+          },
+          {
+            "id": "r20",
+            "amount": {
+              "de": "2 Min.",
+              "en": "2 min"
+            }
+          }
+        ]
+      }
+    },
+    "12": {
+      "moderate": {
+        "name": {
+          "de": "Schlitten-Crew",
+          "en": "Sleigh crew"
+        },
+        "exercises": [
+          {
+            "id": "o6",
+            "amount": {
+              "de": "8 pro Seite",
+              "en": "8 per side"
+            }
+          },
+          {
+            "id": "m21",
+            "amount": {
+              "de": "8 pro Bein",
+              "en": "8 per leg"
+            }
+          },
+          {
+            "id": "m6",
+            "amount": {
+              "de": "30 s",
+              "en": "30 s"
+            }
+          },
+          {
+            "id": "m10",
+            "amount": {
+              "de": "20 s pro Seite",
+              "en": "20 s per side"
+            }
+          },
+          {
+            "id": "m17",
+            "amount": {
+              "de": "10 pro Seite",
+              "en": "10 per side"
+            }
+          },
+          {
+            "id": "m24",
+            "amount": {
+              "de": "8 Wdh.",
+              "en": "8 reps"
+            }
+          },
+          {
+            "id": "m28",
+            "amount": {
+              "de": "je 8",
+              "en": "8 of each"
+            }
+          }
+        ]
+      },
+      "recovery": {
+        "name": {
+          "de": "Tannenwald",
+          "en": "Pine forest"
+        },
+        "exercises": [
+          {
+            "id": "r2",
+            "amount": {
+              "de": "45 s",
+              "en": "45 s"
+            }
+          },
+          {
+            "id": "r3",
+            "amount": {
+              "de": "30 s",
+              "en": "30 s"
+            }
+          },
+          {
+            "id": "r9",
+            "amount": {
+              "de": "45 s",
+              "en": "45 s"
+            }
+          },
+          {
+            "id": "r14",
+            "amount": {
+              "de": "45 s pro Seite",
+              "en": "45 s per side"
+            }
+          },
+          {
+            "id": "r15",
+            "amount": {
+              "de": "60 s",
+              "en": "60 s"
+            }
+          },
+          {
+            "id": "r20",
+            "amount": {
+              "de": "2 Min.",
+              "en": "2 min"
+            }
+          }
+        ]
+      }
+    },
     "24": {
       "day24": {
         "name": {
