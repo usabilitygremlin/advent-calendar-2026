@@ -35,7 +35,7 @@ export function menuHtml(view, i18n, now) {
         aria-expanded="${open}" aria-controls="menu-${id}">${icon(ic)}${i18n.t(label)}</button>
       <div id="menu-${id}"${open ? '' : ' hidden'}>${open ? sectionBody(id, i18n, now) : ''}</div>`;
   }).join('');
-  return `<div class="menu-wrap"><div class="fn-menu" id="menu" role="dialog" aria-labelledby="menu-title">
+  return `<div class="menu-wrap"><div class="fn-menu" id="menu" role="dialog" aria-modal="true" aria-labelledby="menu-title">
       <div class="fn-menu__head"><span id="menu-title">Feliz Navisquad</span>
         <button class="fn-link" data-act="menu-close" aria-label="${i18n.t('close')}">${icon('x')}</button></div>
       <div class="fn-menu__item fn-menu__item--static">${icon('globe')}<span id="menu-lang">${i18n.t('language')}</span>

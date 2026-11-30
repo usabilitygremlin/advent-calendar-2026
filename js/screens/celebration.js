@@ -41,7 +41,7 @@ export function renderCelebration(root, view, app) {
   const skip = () => scene.classList.add('end');
   root.onclick = (e) => {
     const act = e.target.closest('[data-act]')?.dataset.act;
-    if (act === 'home') app.go({ name: 'calendar' });
+    if (act === 'home') app.go({ name: 'calendar', focus: '.fn-menu-btn' }); // keep keyboard focus on the page
     else if (act === 'skip') skip();
   };
   root.onkeydown = (e) => {
