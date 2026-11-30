@@ -62,6 +62,33 @@
       ]
     },
     {
+      "id": "o3",
+      "name": {
+        "de": "Kniebeuge mit Strecken",
+        "en": "Squat to reach"
+      },
+      "description": {
+        "de": "In die Kniebeuge gehen, dann aufstehen und dich auf den Zehenspitzen hoch strecken, als würdest du den Stern auf die Baumspitze setzen.",
+        "en": "Squat down, then stand up and reach high onto your toes, as if putting the star on top of the tree."
+      },
+      "images": [
+        {
+          "src": "img/exercises/o3-1.svg",
+          "alt": {
+            "de": "Schritt 1: in die Kniebeuge gehen",
+            "en": "Step 1: squat down"
+          }
+        },
+        {
+          "src": "img/exercises/o3-2.svg",
+          "alt": {
+            "de": "Schritt 2: aufstehen und auf den Zehenspitzen ganz hoch strecken, als würdest du den Stern auf den Baum setzen",
+            "en": "Step 2: stand up and reach high onto your toes, as if putting the star on the tree"
+          }
+        }
+      ]
+    },
+    {
       "id": "m1",
       "name": {
         "de": "Kniebeuge",
@@ -318,15 +345,83 @@
         {
           "src": "img/exercises/m14-1.svg",
           "alt": {
-            "de": "Schritt 1: Hände unter den Schultern, Knie am Boden (oder auf den Zehen)",
-            "en": "Step 1: hands under the shoulders, knees down (or on toes)"
+            "de": "Schritt 1: Hände unter den Schultern, Körper gerade von den Fersen bis zum Kopf (leichter: Knie am Boden)",
+            "en": "Step 1: hands under the shoulders, body straight from heels to head (easier: knees down)"
           }
         },
         {
           "src": "img/exercises/m14-2.svg",
           "alt": {
-            "de": "Schritt 2: Brust Richtung Boden senken, dann wieder hochdrücken",
-            "en": "Step 2: lower the chest towards the floor, then push back up"
+            "de": "Schritt 2: Brust absenken, Ellbogen nach hinten beugen, dann hochdrücken",
+            "en": "Step 2: lower your chest, elbows bending back, then push up"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m15",
+      "name": {
+        "de": "Schulter-Tippen im Stütz",
+        "en": "Plank shoulder taps"
+      },
+      "description": {
+        "de": "Im hohen Stütz (oder auf den Knien) mit einer Hand die andere Schulter antippen. Wechseln.",
+        "en": "In a high plank (or on knees), tap one shoulder with the other hand. Swap."
+      },
+      "images": [
+        {
+          "src": "img/exercises/m15-1.svg",
+          "alt": {
+            "de": "Schritt 1: hoher Stütz, Hände unter den Schultern (oder auf den Knien)",
+            "en": "Step 1: high plank, hands under the shoulders (or on your knees)"
+          }
+        },
+        {
+          "src": "img/exercises/m15-2.svg",
+          "alt": {
+            "de": "Schritt 2: mit einer Hand die andere Schulter antippen, dann wechseln",
+            "en": "Step 2: tap one shoulder with the other hand, then swap"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m16",
+      "name": {
+        "de": "Raupe",
+        "en": "Inchworm"
+      },
+      "description": {
+        "de": "Nach vorn beugen, mit den Händen bis in den Stütz laufen, zurücklaufen, aufrichten.",
+        "en": "Fold forward, walk your hands out to a plank, walk them back, stand up."
+      },
+      "images": [
+        {
+          "src": "img/exercises/m16-1.svg",
+          "alt": {
+            "de": "Schritt 1: aufrecht stehen",
+            "en": "Step 1: stand tall"
+          }
+        },
+        {
+          "src": "img/exercises/m16-2.svg",
+          "alt": {
+            "de": "Schritt 2: nach vorn beugen und die Hände auf den Boden setzen",
+            "en": "Step 2: fold forward and put your hands on the floor"
+          }
+        },
+        {
+          "src": "img/exercises/m16-3.svg",
+          "alt": {
+            "de": "Schritt 3: mit den Händen nach vorn laufen",
+            "en": "Step 3: walk your hands forward"
+          }
+        },
+        {
+          "src": "img/exercises/m16-4.svg",
+          "alt": {
+            "de": "Schritt 4: bis in den Stütz, dann mit den Händen zurücklaufen und aufrichten",
+            "en": "Step 4: reach a plank, then walk the hands back and stand up"
           }
         }
       ]
@@ -361,6 +456,67 @@
           "alt": {
             "de": "Schritt 3: Oberkörper und Hände zur anderen Seite drehen, als würdest du den Schlitten lenken",
             "en": "Step 3: turn your upper body and hands to the other side, as if steering the sleigh"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m26",
+      "name": {
+        "de": "Trizeps-Dips am Boden",
+        "en": "Floor triceps dips"
+      },
+      "description": {
+        "de": "Mit gebeugten Knien sitzen, Hände hinter dir, Finger nach vorn. Hüfte anheben, Ellbogen beugen und strecken.",
+        "en": "Sit with knees bent, hands behind you, fingers forward. Lift your hips, bend and straighten your elbows."
+      },
+      "images": [
+        {
+          "src": "img/exercises/m26-1.svg",
+          "alt": {
+            "de": "Schritt 1: sitzen, Knie gebeugt, Hände hinter dir mit den Fingern nach vorn, Hüfte anheben",
+            "en": "Step 1: sit, knees bent, hands behind you with fingers forward, lift your hips"
+          }
+        },
+        {
+          "src": "img/exercises/m26-2.svg",
+          "alt": {
+            "de": "Schritt 2: Ellbogen beugen und absenken, dann wieder strecken",
+            "en": "Step 2: bend your elbows to lower, then straighten them"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m28",
+      "name": {
+        "de": "Y-T-Heben",
+        "en": "Y-T raises"
+      },
+      "description": {
+        "de": "Bauchlage, Stirn ablegen. Arme zu einem Y anheben, senken; dann seitlich zu einem T anheben, senken.",
+        "en": "On your belly, forehead down. Lift your arms into a Y, lower; then out into a T, lower."
+      },
+      "images": [
+        {
+          "src": "img/exercises/m28-1.svg",
+          "alt": {
+            "de": "Schritt 1: Bauchlage, Stirn ablegen, Arme neben dem Körper",
+            "en": "Step 1: lie on your belly, forehead down, arms by your sides"
+          }
+        },
+        {
+          "src": "img/exercises/m28-2.svg",
+          "alt": {
+            "de": "Schritt 2: Arme zu einem Y anheben, dann senken",
+            "en": "Step 2: lift your arms into a Y, then lower"
+          }
+        },
+        {
+          "src": "img/exercises/m28-3.svg",
+          "alt": {
+            "de": "Schritt 3: Arme seitlich zu einem T anheben, dann senken",
+            "en": "Step 3: lift your arms out into a T, then lower"
           }
         }
       ]
@@ -481,6 +637,60 @@
       ]
     },
     {
+      "id": "r5",
+      "name": {
+        "de": "Vorbeuge im Stand",
+        "en": "Standing forward fold"
+      },
+      "description": {
+        "de": "Knie locker, den Oberkörper langsam und locker nach unten hängen lassen.",
+        "en": "Soft knees, let your upper body hang down slowly and loosely."
+      },
+      "images": [
+        {
+          "src": "img/exercises/r5-1.svg",
+          "alt": {
+            "de": "Schritt 1: aufrecht stehen, Knie locker",
+            "en": "Step 1: stand tall, soft knees"
+          }
+        },
+        {
+          "src": "img/exercises/r5-2.svg",
+          "alt": {
+            "de": "Schritt 2: Oberkörper langsam und locker nach unten hängen lassen, atmen",
+            "en": "Step 2: let your upper body hang down slowly and loosely, breathe"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r6",
+      "name": {
+        "de": "Oberschenkel-Dehnung im Stand",
+        "en": "Standing quad stretch"
+      },
+      "description": {
+        "de": "Einen Fuß hinter dir festhalten, Knie zusammen. Bei Bedarf an der Wand festhalten. Seite wechseln.",
+        "en": "Hold one foot behind you, knees together. Hold a wall if needed. Switch."
+      },
+      "images": [
+        {
+          "src": "img/exercises/r6-1.svg",
+          "alt": {
+            "de": "Schritt 1: einen Fuß hinter dir halten, Knie zusammen, anderer Arm nach vorn zum Ausbalancieren",
+            "en": "Step 1: hold one foot behind you, knees together, other arm forward for balance"
+          }
+        },
+        {
+          "src": "img/exercises/r6-2.svg",
+          "alt": {
+            "de": "Schritt 2: Bein wechseln",
+            "en": "Step 2: switch legs"
+          }
+        }
+      ]
+    },
+    {
       "id": "r8",
       "name": {
         "de": "Hüftbeuger-Dehnung",
@@ -548,7 +758,7 @@
         {
           "src": "img/exercises/r10-1.svg",
           "alt": {
-            "de": "Schritt 1: im Vierfüßlerstand einatmen, Bauch sinken lassen, Blick nach vorn oben",
+            "de": "Schritt 1: im Vierfüßlerstand einatmen, Bauch sinken lassen, nach vorn oben schauen",
             "en": "Step 1: on all fours, breathe in, let the belly sink, look up"
           }
         },
@@ -692,6 +902,60 @@
           "alt": {
             "de": "Schritt 2: einen Knöchel aufs andere Knie legen, Beine sanft heranziehen, dann wechseln",
             "en": "Step 2: cross one ankle over the other knee and gently draw the legs in, then switch"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r17",
+      "name": {
+        "de": "Knie zur Brust",
+        "en": "Knees to chest"
+      },
+      "description": {
+        "de": "In Rückenlage beide Knie zur Brust umarmen, sanft schaukeln.",
+        "en": "On your back, hug both knees to your chest, rock gently."
+      },
+      "images": [
+        {
+          "src": "img/exercises/r17-1.svg",
+          "alt": {
+            "de": "Schritt 1: Rückenlage, Knie angezogen",
+            "en": "Step 1: lie on your back, knees up"
+          }
+        },
+        {
+          "src": "img/exercises/r17-2.svg",
+          "alt": {
+            "de": "Schritt 2: beide Knie zur Brust umarmen und sanft schaukeln",
+            "en": "Step 2: hug both knees to your chest and rock gently"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r18",
+      "name": {
+        "de": "Drehdehnung im Liegen",
+        "en": "Lying twist"
+      },
+      "description": {
+        "de": "In Rückenlage beide Knie zu einer Seite fallen lassen, Arme weit. Seite wechseln.",
+        "en": "On your back, let both knees fall to one side, arms wide. Switch."
+      },
+      "images": [
+        {
+          "src": "img/exercises/r18-1.svg",
+          "alt": {
+            "de": "Schritt 1: Rückenlage, Arme weit, beide Knie zu einer Seite fallen lassen",
+            "en": "Step 1: on your back, arms wide, let both knees fall to one side"
+          }
+        },
+        {
+          "src": "img/exercises/r18-2.svg",
+          "alt": {
+            "de": "Schritt 2: zur anderen Seite wechseln",
+            "en": "Step 2: switch to the other side"
           }
         }
       ]
