@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<!-- Source of img/og-image.png (link preview, 1200 × 630). Not part of the site.
+     Open via the dev server (http://localhost:8000/docs/og-image.html) in a 1200 × 630 window
+     and take a screenshot. The sleigh scene is drawn by the app's own code. -->
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>og-image</title>
+  <link rel="stylesheet" href="../css/tokens.css">
+  <style>
+    html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; background: var(--sky); }
+    body { font-family: var(--font-sans); color: var(--ink); position: relative; }
+    .text { position: absolute; left: 72px; top: 0; bottom: 0; width: 620px; z-index: 1; display: flex; flex-direction: column; justify-content: center; }
+    h1 { font-size: 76px; line-height: 1; font-weight: 800; letter-spacing: -0.02em; margin: 0 0 28px; }
+    .de { font-size: 32px; line-height: 1.25; font-weight: 700; margin: 0 0 14px; color: var(--ink); }
+    .en { font-size: 26px; line-height: 1.3; font-weight: 500; margin: 0; color: var(--ink-secondary); }
+    .scene { position: absolute; inset: 0; }
+    .scene svg { width: 100%; height: 100%; display: block; }
+    .flake { position: absolute; border-radius: 50%; background: var(--moonlight); }
+  </style>
+</head>
+<body>
+  <div id="flakes"></div>
+  <div class="text">
+    <h1>Feliz Navisquad</h1>
+    <p class="de">Ein Adventskalender mit 10&nbsp;Minuten Bewegung pro Tag</p>
+    <p class="en">A bodyweight Advent calendar · 1–24 December</p>
+  </div>
+  <div class="scene" id="scene"></div>
+  <script type="module">
+    import { sceneLayout } from '../js/scene.js';
+    import { sleighSvg } from '../js/screens/calendar.js';
+
+    // Eleven presents on the sleigh; no present waiting, nothing missed.
+    const done = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11];
+    const modes = Object.fromEntries(done.map((d) => [d, d % 3 ? 'moderate' : 'recovery']));
+    const L = { ...sceneLayout(new Date(2026, 11, 12, 18), { done }), today: null };
+    const i18n = { t: (key) => key }; // labels are only aria text here
+    const svg = sleighSvg(i18n, L, modes, null)
+      // 1200 × 630 frame with the sleigh on the right, next to the text.
+      .replace('viewBox="0 140 360 360"', 'viewBox="-420 70 780 410"')
+      // Snow ground across the whole width (the app's ground starts at x = -200).
+      .replace('M-200 330 Q180 296 560 330 L560 520 L-200 520 Z', 'M-700 340 Q-260 300 180 310 Q380 314 560 330 L560 600 L-700 600 Z');
+    document.getElementById('scene').innerHTML = svg;
+
+    // A few fixed snowflakes (no randomness, so the image is reproducible).
+    const flakes = [[90, 60, 4], [300, 110, 3], [520, 40, 5], [690, 90, 3], [860, 30, 4], [1010, 120, 3], [1130, 60, 5], [430, 560, 3], [640, 180, 4], [960, 220, 3], [180, 520, 4], [760, 300, 3]];
+    document.getElementById('flakes').innerHTML = flakes
+      .map(([x, y, s]) => `<div class="flake" style="left:${x}px;top:${y}px;width:${s}px;height:${s}px;opacity:.5"></div>`).join('');
+  </script>
+</body>
+</html>
