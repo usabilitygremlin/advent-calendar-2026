@@ -1520,6 +1520,60 @@
           }
         }
       ]
+    },
+    {
+      "id": "m14-slow",
+      "name": {
+        "de": "Liegestütz, langsam",
+        "en": "Push-up, slow"
+      },
+      "description": {
+        "de": "Wie ein Liegestütz, aber 3 s langsam absenken und in 1 s hochdrücken. Auf den Knien ist okay.",
+        "en": "Like a push-up, but lower slowly for 3 s and push up in 1 s. Knees down is fine."
+      },
+      "images": [
+        {
+          "src": "img/exercises/m14-1.svg",
+          "alt": {
+            "de": "Schritt 1: Hände unter den Schultern, Körper gerade von den Fersen bis zum Kopf (leichter: Knie am Boden)",
+            "en": "Step 1: hands under the shoulders, body straight from heels to head (easier: knees down)"
+          }
+        },
+        {
+          "src": "img/exercises/m14-2.svg",
+          "alt": {
+            "de": "Schritt 2: Brust absenken, Ellbogen nach hinten beugen, dann hochdrücken",
+            "en": "Step 2: lower your chest, elbows bending back, then push up"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m21-pulse",
+      "name": {
+        "de": "Knicks-Pulse",
+        "en": "Curtsy pulse"
+      },
+      "description": {
+        "de": "In der tiefen Knicks-Position bleiben und ein paar Zentimeter auf und ab wippen. Dann Bein wechseln.",
+        "en": "Stay low in the curtsy lunge and move up and down a few centimetres. Then switch legs."
+      },
+      "images": [
+        {
+          "src": "img/exercises/m21-1.svg",
+          "alt": {
+            "de": "Schritt 1: aufrecht stehen, Arme neben dem Körper",
+            "en": "Step 1: stand tall, arms by your sides"
+          }
+        },
+        {
+          "src": "img/exercises/m21-2.svg",
+          "alt": {
+            "de": "Schritt 2: einen Fuß diagonal hinter den anderen setzen und beide Knie beugen, wie bei einem Knicks",
+            "en": "Step 2: step one foot diagonally behind the other and bend both knees, as in a curtsy"
+          }
+        }
+      ]
     }
   ]
 }
