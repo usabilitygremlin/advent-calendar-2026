@@ -77,7 +77,9 @@ export function throwDuration(power) {
 }
 
 /**
- * Line 2 on the snow bank as { key, params } for i18n.
+ * Today's state on the snow bank as { key, params }. On day 24 and after Christmas it is
+ * line 1 (status24Open, status24Done, statusAfter); otherwise only its key picks the
+ * headline (statusPre, statusOpen, statusReady, statusDone have no text of their own).
  * `pending` is the day whose present waits to be thrown (done moment), if any.
  */
 export function statusLine(now, progress, pending = null) {
@@ -108,7 +110,7 @@ export function rideOpen(now, progress) {
  * What the snow bank shows:
  * - 'ride'   : day 24 waits; line 1 is the status ("Santa is here"), plus the "Tap to ride" button, no tagline
  * - 'after24': day 24 is done; line 1 is the status (Merry Christmas…), line 2 invites to repeat any workout
- * - 'normal' : a headline that fits today's state, then the status
+ * - 'normal' : one line, a headline that fits today's state
  */
 export function snowbank(now, progress, pending = null) {
   const status = statusLine(now, progress, pending);

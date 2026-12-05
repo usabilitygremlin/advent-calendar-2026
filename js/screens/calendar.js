@@ -263,20 +263,22 @@ export function renderCalendar(root, view, app) {
   const pending = app.pending ?? null;
   const L = sceneLayout(now, progress);
   const bank = snowbank(now, progress, pending?.day ?? null);
-  const statusText = i18n.t(bank.status.key, bank.status.params);
-  let bankHtml = `<div class="fn-snowbank">
-        <p class="fn-snowbank__tagline">${i18n.t(bank.headline.key)}</p>
-        <p class="fn-snowbank__status">${statusText}</p>
-      </div>`;
+  // Normal days: one line, the headline. Day 24 and after Christmas: the status, then the ride button or the repeat hint.
+  const status = () => i18n.t(bank.status.key, bank.status.params);
+  let bankHtml;
   if (bank.kind === 'ride') {
     bankHtml = `<div class="fn-snowbank fn-snowbank--ride">
-        <p class="fn-snowbank__tagline">${statusText}</p>
+        <p class="fn-snowbank__tagline">${status()}</p>
         <button class="fn-btn fn-btn--day24" data-act="ride">${i18n.t('rideHint')}</button>
       </div>`;
   } else if (bank.kind === 'after24') {
     bankHtml = `<div class="fn-snowbank">
-        <p class="fn-snowbank__tagline">${statusText}</p>
+        <p class="fn-snowbank__tagline">${status()}</p>
         <p class="fn-snowbank__status">${i18n.t('repeatHint')}</p>
+      </div>`;
+  } else {
+    bankHtml = `<div class="fn-snowbank">
+        <p class="fn-snowbank__tagline">${i18n.t(bank.headline.key)}</p>
       </div>`;
   }
 
