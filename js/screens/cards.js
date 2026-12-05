@@ -1,10 +1,12 @@
-// The workout: one card per exercise, swipeable, with Next/Back buttons and no timer
+// The workout: one card per exercise, swipeable, with Next/Back buttons. Timed exercises
+// ("30 s", "2 Min.") get a countdown (start, pause, restart; see js/timer.js).
 // (ported from the prototype's renderCards, onTrackScroll, updateCta and goToCard).
 // The last card's button is "Done for today": it saves the day and goes to the done moment
 // (days 1–23) or the take-off (day 24). Leaving earlier doesn't mark the day done.
 
 import { LAST_DAY } from '../dates.js';
 import { icon } from '../icons.js';
+import { createCountdown, formatTime, parseSeconds } from '../timer.js';
 import { finishDay, readyToThrow, reducedMotion } from './calendar.js';
 
 const MODE_ICON = { moderate: 'flame', recovery: 'leaf', day24: 'star' };
@@ -18,7 +20,7 @@ function cardsFor(app, day, mode) {
   }
   const r = content.routine(day, mode, i18n.lang);
   if (!r) throw new Error(`No ${mode} routine for day ${day} yet`);
-  return { name: r.name, cards: r.exercises.map((ex) => ({ title: ex.name, desc: ex.description, amount: ex.amount, images: ex.images })) };
+  return { name: r.name, cards: r.exercises.map((ex) => ({ title: ex.name, desc: ex.description, amount: ex.amount, secs: parseSeconds(ex.amount), images: ex.images })) };
 }
 
 /** view: { name: 'workout', day, mode } (mode is ignored for day 24). */
@@ -29,6 +31,7 @@ export function renderCards(root, view, app) {
   const { name, cards } = cardsFor(app, day, mode);
   const n = cards.length;
   let index = 0;
+  const timers = cards.map((c) => (c.secs ? createCountdown(c.secs) : null));
 
   const badge = `<span class="fn-badge fn-badge--${mode}">${icon(MODE_ICON[mode])}${mode === 'day24' ? i18n.t('d24Badge') : i18n.t(mode)}</span>`;
   const html = cards.map((c, i) => {
@@ -39,7 +42,12 @@ export function renderCards(root, view, app) {
         ${imgs}
         <h2 class="ex-name">${c.title}</h2>
         ${c.story ? `<p class="story">${c.story}</p>` : ''}
-        ${mode === 'day24' ? '' : `<p class="amt-box amt-box--${mode}">${c.amount}</p>`}
+        ${mode === 'day24' ? '' : `<div class="amt-row"><p class="amt-box amt-box--${mode}">${c.amount}</p>${c.secs ? `
+          <div class="timer timer--${mode}" role="group" aria-label="${i18n.t('timer')}">
+            <span class="timer__time" role="timer">${formatTime(c.secs)}</span>
+            <button class="timer__btn timer__toggle" data-act="timer"></button>
+            <button class="timer__btn timer__restart" data-act="timer-restart" aria-label="${i18n.t('timerRestart')}" hidden>${icon('rotate-ccw')}</button>
+          </div>` : ''}</div>`}
         ${c.desc ? `<p class="fn-desc">${c.desc}</p>` : ''}
         <div class="card-foot">${mode === 'day24' ? `<span class="amt amt--${mode}">${c.amount}</span>` : ''}
           <span class="fn-dots fn-dots--${mode}" aria-hidden="true">${dots}<span class="fn-meta">${i18n.t('of', { current: i + 1, total: n })}</span></span></div>
@@ -63,7 +71,49 @@ export function renderCards(root, view, app) {
   const prev = root.querySelector('.card-back');
   const live = root.querySelector('[aria-live]');
 
+  // Countdown on card i: shows the time and sets the buttons for its state.
+  let tick = null;
+  function paintTimer(i) {
+    const t = timers[i];
+    const el = track.children[i].querySelector('.timer');
+    const state = t.state;
+    el.querySelector('.timer__time').textContent = formatTime(t.remaining);
+    el.dataset.state = state;
+    const toggle = el.querySelector('.timer__toggle');
+    const running = state === 'running';
+    toggle.innerHTML = icon(running ? 'pause' : state === 'done' ? 'rotate-ccw' : 'play');
+    toggle.setAttribute('aria-label', i18n.t(running ? 'timerPause' : state === 'done' ? 'timerRestart' : 'timerStart'));
+    el.querySelector('.timer__restart').hidden = state === 'idle' || state === 'done';
+    return state;
+  }
+  function runTimer(i) {
+    clearInterval(tick);
+    tick = setInterval(() => {
+      if (!track.isConnected) { clearInterval(tick); return; } // screen left
+      if (paintTimer(i) === 'done') {
+        clearInterval(tick);
+        live.textContent = i18n.t('timerDone');
+      }
+    }, 200);
+    paintTimer(i);
+  }
+  function timerAction(act) {
+    const t = timers[index];
+    if (!t) return;
+    if (act === 'timer-restart' || t.state === 'done') t.restart();
+    else if (t.state === 'running') t.pause();
+    else t.start();
+    if (t.state === 'running') runTimer(index);
+    else { clearInterval(tick); paintTimer(index); }
+  }
+  // Leaving a card pauses its countdown.
+  function pauseTimers() {
+    clearInterval(tick);
+    timers.forEach((t, i) => { if (t?.state === 'running') { t.pause(); paintTimer(i); } });
+  }
+
   function update(announce) {
+    pauseTimers();
     const last = index === n - 1;
     next.innerHTML = last ? `${icon('check')}${i18n.t('finish')}` : `${i18n.t('next')}${icon('arrow-right')}`;
     next.dataset.act = last ? 'finish' : 'next';
@@ -98,6 +148,7 @@ export function renderCards(root, view, app) {
 
   root.onclick = (e) => {
     const act = e.target.closest('[data-act]')?.dataset.act;
+    if (act === 'timer' || act === 'timer-restart') timerAction(act);
     if (act === 'back') back();
     if (act === 'prev') goTo(index - 1);
     if (act === 'next') goTo(index + 1);
@@ -121,6 +172,7 @@ export function renderCards(root, view, app) {
     if (e.key === 'Escape') { e.preventDefault(); back(); }
   };
 
+  timers.forEach((t, i) => t && paintTimer(i));
   update(false);
   track.focus({ preventScroll: true });
 }

@@ -30,7 +30,8 @@ Copied from the PRD, which lives in the owner's Claude project and isn't reachab
 - Two-way segmented switch under one square (1:1) illustration. Nothing selected at first (neutral "waiting" elf); a pick changes picture and accent colour, shows routine name / exercises / 10 min, and reveals Start. Illustration hidden on small phones (≤ ~380 × 700). Neutral image area #DDE3EA.
 
 ## Workout
-- Day view: ~5 swipeable cards (name, description, 2–4 stick-figure images); no timer.
+- Day view: ~5 swipeable cards (name, description, 2–4 stick-figure images).
+- **Timer for timed exercises (decided 5 Dec):** amounts in seconds or minutes ("30 s", "45 s pro Seite", "2 Min.") get a countdown next to the amount: start, pause, restart; it ends on 0:00. "Per side" counts down once; restart for the other side. Leaving the card pauses it. Counted amounts ("10 Wdh.") and day 24 have no timer.
 - Exercise library of ~30–40 moves; 46 regular routines (23 days × 2 modes).
 - Day 24: one special routine, "Santa's sleigh run" (story cards, easier/harder option per card, ~12–15 min).
 - Celebration (day 24): **sleigh across the moon**: the loaded sleigh (reindeer leading, left → right) crosses a full moon while snow falls, then the message (~3 s). It comes right after the take-off and plays once after finishing day 24. Skippable. **Not replayable** (decided 15 Nov): there is no replay from the calendar or the intro. Reduced motion: the static end picture (the sleigh in front of the moon, the message below).
