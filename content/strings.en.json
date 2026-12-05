@@ -50,6 +50,10 @@
     "recovery": "Recovery elf, meditating"
   },
   "modeMeta": "{mode} · {count} exercises · 10 min",
+  "stretchTitle": "Strong work!",
+  "stretchQ": "Stretch for 10 more minutes? Then your present gets both colours.",
+  "stretchYes": "Yes, stretch",
+  "stretchNo": "Done for today",
   "d24Title": "Santa’s sleigh run",
   "d24Badge": "Sleigh run",
   "d24Line": "Ready for the big finale?",

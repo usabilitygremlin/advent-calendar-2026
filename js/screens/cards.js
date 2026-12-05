@@ -5,7 +5,7 @@
 
 import { LAST_DAY } from '../dates.js';
 import { icon } from '../icons.js';
-import { finishDay, reducedMotion } from './calendar.js';
+import { finishDay, readyToThrow, reducedMotion } from './calendar.js';
 
 const MODE_ICON = { moderate: 'flame', recovery: 'leaf', day24: 'star' };
 
@@ -80,7 +80,10 @@ export function renderCards(root, view, app) {
     if (target !== index) { index = target; update(true); }
     track.scrollTo({ left: target * track.clientWidth, behavior: reducedMotion() ? 'auto' : 'smooth' });
   }
-  const back = () => app.go(day === LAST_DAY ? { name: 'day24' } : { name: 'mode', day, pick: mode });
+  // The optional stretch after Moderate (view.after === 'moderate') goes back to its offer, not to the mode choice.
+  const back = () => app.go(day === LAST_DAY ? { name: 'day24' }
+    : view.after === 'moderate' ? { name: 'stretch', day, isNew: view.isNew }
+      : { name: 'mode', day, pick: mode });
 
   // Swiping: the card that has snapped into view becomes current.
   let settle = null;
@@ -99,8 +102,17 @@ export function renderCards(root, view, app) {
     if (act === 'prev') goTo(index - 1);
     if (act === 'next') goTo(index + 1);
     if (act === 'finish') {
-      finishDay(app, day, mode === 'day24' ? undefined : mode);
-      app.go(day === LAST_DAY ? { name: 'celebration' } : { name: 'calendar', focusDay: day });
+      if (mode === 'moderate') {
+        // Saved right away; then the offer to stretch with the day's Recovery routine.
+        app.go({ name: 'stretch', day, isNew: app.storage.markDone(day, 'moderate') });
+      } else if (view.after === 'moderate') {
+        app.storage.markDone(day, 'both'); // the stretch is done too: two-colour present
+        if (view.isNew) readyToThrow(app, day);
+        app.go({ name: 'calendar', focusDay: day });
+      } else {
+        finishDay(app, day, mode === 'day24' ? undefined : mode);
+        app.go(day === LAST_DAY ? { name: 'celebration' } : { name: 'calendar', focusDay: day });
+      }
     }
   };
   root.onkeydown = (e) => {

@@ -26,7 +26,11 @@ export function flakes(n, o) {
 const MODE_GIFT = {
   moderate: ['var(--elf-moderate)', 'var(--character-white)'],
   recovery: ['var(--elf-recovery)', 'var(--character-white)'],
+  both: ['url(#gift-both)', 'var(--character-white)'], // left half orange, right half lavender (see GIFT_DEFS)
 };
+// The two-colour box: one gradient with a hard stop at 50 %, in the box's own coordinates.
+const GIFT_DEFS = `<defs><linearGradient id="gift-both" x1="0" x2="1" y1="0" y2="0">
+      <stop offset=".5" style="stop-color: var(--elf-moderate)"/><stop offset=".5" style="stop-color: var(--elf-recovery)"/></linearGradient></defs>`;
 function giftColors(day, state, modes) {
   if (state === 'today') return ['var(--moonlight)', 'var(--ink-secondary)'];
   if (state === 'missed') return ['var(--window-missed)', 'var(--window-missed-frame)'];
@@ -110,6 +114,7 @@ export function sleighSvg(i18n, L, modes, pending, opts = {}) {
   if (ride && !takeoff) front = `<g class="ride-santa" data-act="ride">${santaBig(262, 378, 46)}</g>`;
   return `<svg class="sl-svg" viewBox="0 140 360 360" preserveAspectRatio="xMidYMax meet" role="group" aria-label="${i18n.t('tagline')}">
       <!-- Ground: the hill continues along its slope past the viewBox so it fills wide screens. -->
+      ${GIFT_DEFS}
       <path d="M-3000 580.5 L-200 330 Q180 296 560 330 L3360 580.5 L3360 700 L-3000 700 Z" fill="var(--track)"/>
       ${FIRS.map(([x, b, h]) => firSvg(x, b, h)).join('')}
       <g class="sl-ride${ride ? ' ride' : ''}"${rideAttrs}>
@@ -137,10 +142,14 @@ function countdown(i18n, now) {
  * sleigh (`app.pending`). Leaving the calendar drops `pending`; the present is loaded anyway.
  */
 export function finishDay(app, day, mode) {
-  const from = [...READY_POS]; // today's or a missed present: it always waits big in the middle
-  const scale = READY_SCALE;
   const isNew = app.storage.markDone(day, day < LAST_DAY ? mode : undefined);
-  app.pending = isNew && day < LAST_DAY ? { day, from, scale } : null;
+  app.pending = null;
+  if (isNew && day < LAST_DAY) readyToThrow(app, day);
+}
+
+/** The present of `day` waits to be thrown when the calendar shows next (today's or a missed one: always big in the middle). */
+export function readyToThrow(app, day) {
+  app.pending = { day, from: [...READY_POS], scale: READY_SCALE };
 }
 
 function puffAt(root, cx, cy) {
@@ -295,9 +304,11 @@ export function renderCalendar(root, view, app) {
     </div>`;
 
   // Re-doing a done day starts the workout in the mode chosen before; Back leads to the mode choice.
+  // A day done as 'both' opens the mode choice (there's no single workout to repeat).
   const open = (el) => {
     const day = Number(el.dataset.day);
-    app.go(modes[day] ? { name: 'workout', day, mode: modes[day] } : { name: 'mode', day });
+    const m = modes[day];
+    app.go(m && m !== 'both' ? { name: 'workout', day, mode: m } : { name: 'mode', day });
   };
   const ride = () => app.go({ name: 'day24' });
   root.onclick = (e) => {

@@ -12,7 +12,7 @@ const ART = { neutral: 'img/elves/neutral.svg', moderate: 'img/elves/moderate.sv
  * Sizes the square illustration so the screen fills the height (prototype's fitModes).
  * Hidden by CSS on small phones; hidden here too if there's less than 72 px for it.
  */
-function fitArt(root) {
+export function fitArt(root) {
   const body = root.querySelector('.mode__body');
   const img = body?.querySelector('.mode-img');
   if (!img) return;

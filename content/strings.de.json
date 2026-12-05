@@ -50,6 +50,10 @@
     "recovery": "Recovery-Elf, meditiert"
   },
   "modeMeta": "{mode} · {count} Übungen · 10 Min.",
+  "stretchTitle": "Stark gemacht!",
+  "stretchQ": "Noch 10 Minuten dehnen? Dann bekommt dein Geschenk beide Farben.",
+  "stretchYes": "Ja, dehnen",
+  "stretchNo": "Fertig für heute",
   "d24Title": "Das Weihnachts-Workout",
   "d24Badge": "Weihnachts-Workout",
   "d24Line": "Bereit für das große Finale?",

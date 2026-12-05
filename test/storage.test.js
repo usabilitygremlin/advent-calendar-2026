@@ -36,6 +36,19 @@ test('re-doing a loaded day keeps its position and counts once', () => {
   assert.equal(s.modes[1], 'recovery'); // the present takes the colour of the latest mode
 });
 
+test('Moderate plus the optional stretch saves "both", which is never downgraded', () => {
+  const ls = fakeLocalStorage();
+  const s = createStorage(ls);
+  assert.equal(s.markDone(5, 'moderate'), true);
+  assert.equal(s.markDone(5, 'both'), false); // same day, now two colours; counts once
+  assert.deepEqual(s.done, [5]);
+  assert.equal(s.modes[5], 'both');
+  s.markDone(5, 'recovery'); // re-doing one workout later keeps the two-colour present
+  assert.equal(s.modes[5], 'both');
+  assert.deepEqual(createStorage(ls).modes, { 5: 'both' }); // survives a reload
+  assert.throws(() => s.markDone(24, 'both'), TypeError);
+});
+
 test('progress survives a reload', () => {
   const ls = fakeLocalStorage();
   const first = createStorage(ls);
