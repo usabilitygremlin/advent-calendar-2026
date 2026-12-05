@@ -77,7 +77,9 @@ export function throwDuration(power) {
 }
 
 /**
- * Line 2 on the snow bank as { key, params } for i18n.
+ * Today's state on the snow bank as { key, params }. On day 24 and after Christmas it is
+ * line 1 (status24Open, status24Done, statusAfter); otherwise only its key picks the
+ * headline (statusPre, statusOpen, statusReady, statusDone have no text of their own).
  * `pending` is the day whose present waits to be thrown (done moment), if any.
  */
 export function statusLine(now, progress, pending = null) {
@@ -108,11 +110,21 @@ export function rideOpen(now, progress) {
  * What the snow bank shows:
  * - 'ride'   : day 24 waits; line 1 is the status ("Santa is here"), plus the "Tap to ride" button, no tagline
  * - 'after24': day 24 is done; line 1 is the status (Merry Christmas…), line 2 invites to repeat any workout
- * - 'normal' : tagline, then the status
+ * - 'normal' : one line, a headline that fits today's state
  */
 export function snowbank(now, progress, pending = null) {
   const status = statusLine(now, progress, pending);
   if (rideOpen(now, progress)) return { kind: 'ride', status };
   if (progress.done.includes(LAST_DAY)) return { kind: 'after24', status };
-  return { kind: 'normal', status };
+  return { kind: 'normal', headline: { key: headlineKey(status.key, progress, pending) }, status };
+}
+
+// Line 1 of the normal snow bank. The tagline explains the idea, so it shows only on a
+// first visit (before 1 Dec, or nothing done yet); after that, line 1 says what's next today.
+const HEADLINES = { statusOpen: 'headlineOpen', statusReady: 'headlineReady', statusDone: 'headlineDone' };
+function headlineKey(statusKey, progress, pending) {
+  const firstVisit = statusKey === 'statusPre' || (progress.done.length === 0 && pending === null);
+  if (firstVisit) return 'tagline';
+  if (!HEADLINES[statusKey]) throw new Error(`No snow-bank headline for status "${statusKey}"`);
+  return HEADLINES[statusKey];
 }

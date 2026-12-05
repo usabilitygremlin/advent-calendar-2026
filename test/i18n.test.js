@@ -39,7 +39,7 @@ test('copy never ties exercise to food, calories or earning', () => {
 });
 
 test('translate fills placeholders and resolves nested keys', () => {
-  assert.equal(translate(strings.en, 'statusOpen', { day: 7, count: 4 }), 'Present 7 is waiting · 4 loaded');
+  assert.equal(translate(strings.en, 'statusAfter', { count: 4 }), 'Merry Christmas · 4 present(s) on the sleigh');
   assert.equal(translate(strings.de, 'statusAfter', { count: 20 }), 'Frohe Weihnachten · 20 Geschenk(e) auf dem Schlitten');
   assert.equal(translate(strings.de, 'state.missed'), 'liegt in der Werkstatt: hole das Workout nach');
 });
@@ -47,7 +47,7 @@ test('translate fills placeholders and resolves nested keys', () => {
 test('translate fails loudly on a missing key or parameter', () => {
   assert.throws(() => translate(strings.en, 'nope'), /Missing string "nope"/);
   assert.throws(() => translate(strings.en, 'state'), /Missing string "state"/);
-  assert.throws(() => translate(strings.en, 'statusOpen', { day: 7 }), /needs the parameter \{count\}/);
+  assert.throws(() => translate(strings.en, 'statusAfter', {}), /needs the parameter \{count\}/);
 });
 
 test('language: saved choice wins, else the browser language, else English', () => {

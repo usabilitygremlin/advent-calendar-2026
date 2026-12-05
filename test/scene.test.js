@@ -113,3 +113,15 @@ test('snow bank: ride, after day 24 and normal', async () => {
   assert.equal(snowbank(at(12, 7), progress([1])).kind, 'normal');
   assert.equal(snowbank(at(11, 30), progress()).kind, 'normal');
 });
+
+test('snow bank headline: tagline on a first visit, then what is next today', async () => {
+  const { snowbank } = await import('../js/scene.js');
+  const h = (now, done, pending = null) => snowbank(now, progress(done), pending).headline.key;
+  assert.equal(h(at(11, 30), []), 'tagline', 'before 1 Dec');
+  assert.equal(h(at(12, 5), []), 'tagline', 'nothing done yet');
+  assert.equal(h(at(12, 5), [], 5), 'headlineReady', 'first workout just finished');
+  assert.equal(h(at(12, 5), [1, 2]), 'headlineOpen', 'workout to do');
+  assert.equal(h(at(12, 5), [1, 5], 5), 'headlineReady', 'present waits to be thrown');
+  assert.equal(h(at(12, 5), [1, 5]), 'headlineDone', 'nothing more today');
+  assert.equal(snowbank(at(12, 24), progress([1])).headline, undefined, 'day 24 keeps its own lines');
+});
