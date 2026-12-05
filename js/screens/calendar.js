@@ -265,7 +265,7 @@ export function renderCalendar(root, view, app) {
   const bank = snowbank(now, progress, pending?.day ?? null);
   const statusText = i18n.t(bank.status.key, bank.status.params);
   let bankHtml = `<div class="fn-snowbank">
-        <p class="fn-snowbank__tagline">${i18n.t('tagline')}</p>
+        <p class="fn-snowbank__tagline">${i18n.t(bank.headline.key)}</p>
         <p class="fn-snowbank__status">${statusText}</p>
       </div>`;
   if (bank.kind === 'ride') {

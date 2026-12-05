@@ -1,5 +1,8 @@
 {
   "tagline": "Train with the elves and get the presents ready.",
+  "headlineOpen": "Today’s workout is waiting in the workshop.",
+  "headlineReady": "Done! Now get the present onto the sleigh.",
+  "headlineDone": "That’s it for today. Nice of you to show up!",
   "swipeHint": "Swipe up",
   "rideHint": "Tap to ride",
   "status24Open": "Santa is here",
