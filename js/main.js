@@ -11,6 +11,7 @@ import { renderMode } from './screens/mode.js';
 import { renderCards } from './screens/cards.js';
 import { renderDay24Intro } from './screens/day24.js';
 import { renderCelebration } from './screens/celebration.js';
+import { renderStretch } from './screens/stretch.js';
 
 const root = document.getElementById('screen');
 
@@ -43,7 +44,7 @@ async function start() {
     // pending: the present that waits to be thrown onto the sleigh (done moment), or null.
     const app = { storage, i18n, content: content.value, now: () => currentDate(location), pending: null };
     const router = createRouter(root, {
-      calendar: renderCalendar, mode: renderMode, day24: renderDay24Intro, workout: renderCards, celebration: renderCelebration,
+      calendar: renderCalendar, mode: renderMode, day24: renderDay24Intro, workout: renderCards, celebration: renderCelebration, stretch: renderStretch,
     }, app);
     app.go = (view) => {
       if (view.name !== 'calendar') app.pending = null; // leaving the calendar loads it anyway

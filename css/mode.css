@@ -11,6 +11,11 @@
 .mode__title { font: var(--type-screen-title); color: var(--moonlight); }
 .mode__badge { margin-top: 10px; }
 
+/* The optional stretch after Moderate (js/screens/stretch.js): same layout, one question, two answers. */
+.stretch__q { font: var(--type-body-strong); color: var(--ink); margin-bottom: var(--space-2); }
+.stretch__yes { margin-top: var(--space-4); }
+.stretch__no { align-self: center; margin-top: var(--space-3); }
+
 .mode-tile { display: flex; flex-direction: column; margin-top: var(--space-4); padding: clamp(16px, 2.4cqw, 28px); }
 /* The art is square, as large as fits (--art is set by fitArt in js/screens/mode.js) */
 .mode-img { height: var(--art, 0px); margin-bottom: clamp(12px, 1.8cqw, 20px); display: flex; justify-content: center; }

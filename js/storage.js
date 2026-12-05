@@ -1,12 +1,15 @@
 // Progress and language, saved per device in localStorage (keys prefixed fn-).
 //   fn-done  : JSON array of day numbers in loading order (= order on the sleigh)
-//   fn-modes : JSON object { "<day>": "moderate" | "recovery" } for days 1–23
+//   fn-modes : JSON object { "<day>": "moderate" | "recovery" | "both" } for days 1–23
+//              ("both": Moderate, then the optional stretch with that day's Recovery routine)
 //   fn-lang  : "de" | "en"
 // If localStorage is unavailable (private mode, blocked, quota), everything still works
 // for this visit from memory, and `available` is false so the UI can show the note.
 
 export const KEYS = Object.freeze({ done: 'fn-done', modes: 'fn-modes', lang: 'fn-lang' });
 export const MODES = Object.freeze(['moderate', 'recovery']);
+/** What a finished day can be saved as: one mode, or both (Moderate plus the optional stretch). */
+export const DAY_MODES = Object.freeze([...MODES, 'both']);
 export const LANGS = Object.freeze(['de', 'en']);
 const LAST_DAY = 24;
 
@@ -55,7 +58,7 @@ function cleanModes(value) {
   if (!value || typeof value !== 'object' || Array.isArray(value)) return out;
   for (const [k, m] of Object.entries(value)) {
     const d = Number(k);
-    if (isDay(d) && d < LAST_DAY && MODES.includes(m)) out[d] = m;
+    if (isDay(d) && d < LAST_DAY && DAY_MODES.includes(m)) out[d] = m;
   }
   return out;
 }
@@ -83,23 +86,24 @@ export function createStorage(backend = defaultBackend()) {
     /** Finished days in loading order. */
     get done() { return [...done]; },
 
-    /** Mode per finished day 1–23, e.g. { 3: 'recovery' }. */
+    /** Mode per finished day 1–23, e.g. { 3: 'recovery', 4: 'both' }. */
     get modes() { return { ...modes }; },
 
     isDone(day) { return done.includes(day); },
 
     /**
      * Mark a day as done. Counts once per day: re-doing a day keeps its place in the loading order
-     * and only updates its mode. Days 1–23 need a mode; day 24 (the sleigh run) has none.
+     * and only updates its mode; a day saved as 'both' stays 'both'. Days 1–23 need a mode
+     * (moderate, recovery or both); day 24 (the sleigh run) has none.
      * Returns true if the day was newly loaded.
      */
     markDone(day, mode) {
       if (!isDay(day)) throw new RangeError(`Day must be an integer from 1 to ${LAST_DAY}, got ${day}`);
-      if (day < LAST_DAY && !MODES.includes(mode)) throw new TypeError(`Mode must be one of ${MODES.join(', ')}, got ${mode}`);
+      if (day < LAST_DAY && !DAY_MODES.includes(mode)) throw new TypeError(`Mode must be one of ${DAY_MODES.join(', ')}, got ${mode}`);
       if (day === LAST_DAY && mode !== undefined) throw new TypeError(`Day ${LAST_DAY} has no mode, got ${mode}`);
       const isNew = !done.includes(day);
       if (isNew) done = [...done, day];
-      if (day < LAST_DAY) modes = { ...modes, [day]: mode };
+      if (day < LAST_DAY && modes[day] !== 'both') modes = { ...modes, [day]: mode }; // never lose the two-colour present
       write(KEYS.done, JSON.stringify(done));
       write(KEYS.modes, JSON.stringify(modes));
       return isNew;
